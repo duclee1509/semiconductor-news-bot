@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Đào tạo nhân lực, hỗ trợ doanh nghiệp Việt làm chủ công nghệ bán dẫn",
-    "title_vietnamese": "",
-    "summary_org": "Bộ Khoa học và Công nghệ đang khẩn trương triển khai các nhiệm vụ phát triển công nghệ lõi trong ngành điện tử và bán dẫn. Trọng tâm của chiến lược này là làm chủ công nghệ thiết kế vi mạch, vật liệu bán dẫn, cùng với các công đoạn đóng gói và kiểm thử nhằm hỗ trợ doanh nghiệp Việt Nam.",
-    "summary_vietnamese": "",
-    "source": "Báo Tuổi Trẻ",
-    "url": "https://tuoitre.vn/dao-tao-nhan-luc-ho-tro-doanh-nghiep-viet-lam-chu-cong-nghe-ban-dan-100260915144922227.htm",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/9/15/123-1727663633834855220283-1789458108306819832930-36-0-418-730-crop-17894582259651449938339.jpg",
-    "author": "Trọng Nhân",
-    "createdAt": "2026-09-15T09:09:07.802839+00:00",
-    "publishedAt": "2026-09-15T15:35:00+00:00"
-  },
-  {
     "title_org": "AI Data Centers Have A Stranded Power Problem",
     "title_vietnamese": "Trung tâm dữ liệu AI đang đối mặt với vấn đề lãng phí điện năng",
     "summary_org": "AI data centers use redundant power feeds to protect uptime, which inadvertently strands available capacity that could otherwise support additional hardware. This power hoarding prevents facilities from maximizing their operational efficiency for heavy workloads.",
@@ -6998,5 +6984,19 @@
     "author": "Thu Thảo",
     "createdAt": "2026-11-28T16:34:46.720691+00:00",
     "publishedAt": "2026-11-28T09:10:12+00:00"
+  },
+  {
+    "title_org": "Ưu tiên hỗ trợ doanh nghiệp trong nước nghiên cứu, làm chủ công nghệ ngành điện tử",
+    "title_vietnamese": "",
+    "summary_org": "Nhà nước đặt ưu tiên hàng đầu trong việc hỗ trợ các doanh nghiệp nội địa nghiên cứu và làm chủ các công nghệ lõi, công nghệ nền. Trọng tâm hướng đến các lĩnh vực chiến lược bao gồm bán dẫn, vi mạch, vật liệu điện tử và tự động hóa.",
+    "summary_vietnamese": "",
+    "source": "Báo Chính phủ ",
+    "url": "https://baochinhphu.vn/uu-tien-ho-tro-doanh-nghiep-trong-nuoc-nghien-cuu-lam-chu-cong-nghe-nganh-dien-tu-102260914155701987.htm",
+    "category": "VietNam",
+    "isPolicy": true,
+    "thumbnail": "https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/9/14/quy-trinh-san-xuat-linh-kien-dien-tu97298-1789375632168108580913-28-0-459-690-crop-17893756510941069700750.jpg",
+    "author": "Phương Nhi",
+    "createdAt": "2026-11-29T01:00:20.392435+00:00",
+    "publishedAt": "2026-09-14T17:00:00+00:00"
   }
 ]
