@@ -1,0 +1,29 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/376959-tsmcs-active-local-silicon-interconnect-patent-could-reshape-advanced-packaging-and-hbm-integration/
+Title: TSMC’s Active Local Silicon Interconnect Patent Could Reshape Advanced Packaging and HBM Integration
+Summary: <p>Taiwan Semiconductor Manufacturing Company (TSMC) is exploring innovative semiconductor packaging architectures that could significantly improve the integration of high-bandwidth memory (HBM) wi...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Crimson-AI-interconnect.jpg
+Author: Daniel Nenni
+Published date: Sun, 29 Nov 2026 18:00:57 +0000
+
+Article: https://semiwiki.com/ceo-interviews/376695-ceo-interview-with-hector-gonzalez-of-sparxity/
+Title: CEO Interview with Hector Gonzalez of Sparxity
+Summary: <p>Hector is co-founder and CEO of Sparxity, a deep-tech company providing brain-inspired microchips and systems for the new generation of sparse AI models. With a vision of disrupting computing vi...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Sparxity-QA_-Building-sparse-AI-chips.jpg
+Author: Daniel Nenni
+Published date: Sun, 29 Nov 2026 18:00:31 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/intel/376946-intel-plans-to-revive-its-tick-tock-strategy/
+Title: Intel Plans to Revive Its Tick-Tock Strategy
+Summary: <p>Lip-Bu Tan has always been an engaging speaker, sharing his extensive experience, insights, and perspectives on a wide range of topics across the semiconductor ecosystem. His interview with inve...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Intels-141-Person-CPU-Comeback-Team.jpg
+Author: Daniel Nenni
+Published date: Sun, 29 Nov 2026 16:00:39 +0000
+
+Article: https://semiwiki.com/ceo-interviews/376772-ceo-interview-with-sudhanshu-misra-of-chempower/
+Title: CEO Interview with Sudhanshu Misra of ChEmpower
+Summary: <p>Sudhanshu Misra is an experienced executive with over 25 years of experience in the semiconductor industry with a focus on advanced materials innovation and commercialization. He has held leader...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Abrasive-Free-CMP-With-Sudhanshu-Misra.jpg
+Author: Daniel Nenni
+Published date: Sun, 29 Nov 2026 14:00:50 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
