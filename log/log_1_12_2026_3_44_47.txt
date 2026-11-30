@@ -1,0 +1,64 @@
+Article: https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/
+Title: Tuning Opto-Memristive Dynamics For Reservoir Computing Through Wafer-Scale WS2 Atomic-Layer Control
+Summary: <p>Researchers at Korea Institute of Machinery and Materials (KIMM), Hanyang University, Sungkyunkwan University et al. published “Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scal...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 18:03:47 +0000
+
+Article: https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/
+Title: Optimizing Analog Circuits With Reinforcement-Tuned Small Language Models (MIT, ADI, IBM)
+Summary: <p>Researchers at MIT, Analog Devices, and IBM Research published “SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization.” Abstract excerpt “Analog integrated circuit...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-turquoise-chip-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 17:48:31 +0000
+
+Article: https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/
+Title: Direct Integration Of Mott Neurons And Spintronic Memory For Spiking Neural Networks (Max Planck)
+Summary: <p>Researchers at the Max Planck Institute of Microstructure Physics published “Integration of Mott neurons and spintronic memories for event-driven spiking neural networks.” Abstract Excerpt “Spik...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_183604209-Neural-Network-01-24-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 17:31:09 +0000
+
+Article: https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/
+Title: Multi-Agent RTL Generation, Repair And Optimization With Verifier-Gated Memory (imec)
+Summary: <p>Researchers at imec published “ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory.” Abstract Excerpt &#8220;Register-transfer level (RTL) code must...
+Thumbnail: https://semiengineering.com/wp-content/uploads/wafer-AdobeStock_416615365-06-21-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 17:15:07 +0000
+
+Article: https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/
+Title: Bypassing On-Die ECC To Characterize DDR5 Rowhammer (ETH Zurich, Google)
+Summary: <p>Researchers at ETH Zurich and Google published “ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5.” Abstract Excerpt &#8220;Rowhammer has been threatening system security for...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 17:06:39 +0000
+
+Article: https://semiwiki.com/photonics/376767-jesd264-and-silicon-photonics-when-does-reliability-evidence-become-product-qualification/
+Title: JESD264 and Silicon Photonics: When Does Reliability Evidence Become Product Qualification?
+Summary: <p>Silicon photonics is entering a more demanding phase of industrialization. Optical devices that were once evaluated primarily as individual components are becoming elements of heterogeneous opti...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/AI-Accelerator-Power-Delivery-1.jpg
+Author: Moh Kolb
+Published date: Mon, 30 Nov 2026 18:00:18 +0000
+
+Article: https://semiwiki.com/ip/agile-analog/376814-agile-analog-powers-aspeeds-pqc-ready-security-platform-with-ip/
+Title: Agile Analog Powers ASPEED’s PQC-Ready Security Platform with IP
+Summary: <p>ASPEED Technology has integrated six Agile Analog circuit blocks into its AST1080, a second-generation Platform Root of Trust (PRoT) system-on-chip for servers and data center accelerators. The ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/PQC-ready-security-platform-on-server-PCB.jpg
+Author: Daniel Nenni
+Published date: Mon, 30 Nov 2026 16:00:48 +0000
+
+Article: https://semiwiki.com/eda/cadence/376940-inference-aware-fine-tuning-for-llms-innovation-in-verification/
+Title: Inference-Aware Fine Tuning for LLMs. Innovation in Verification
+Summary: <p>Inference accuracy can be improved by sampling for a best response over multiple attempts, potentially expensive unless mitigated by fine-tuning LLM weights in direct support of this strategy. P...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Innovation-New.jpeg
+Author: Bernard Murphy
+Published date: Mon, 30 Nov 2026 14:00:05 +0000
+
+Article: https://vnexpress.net/nhung-nha-dau-tu-thang-lon-nho-bat-day-co-phieu-nvidia-5150520.html
+Title: Những nhà đầu tư thắng lớn nhờ 'bắt đáy' cổ phiếu Nvidia
+Summary: Ngược dòng bán tháo Nvidia, nhiều nhà đầu tư "bắt đáy" trước khi Jensen Huang trở lại, hiện lãi bình quân 11%, cá biệt người giao dịch quyền chọn lãi gần 2.000%.
+Thumbnail: https://i1-kinhdoanh.vnecdn.net/2026/11/30/nvidia-vnexpress-1796016743-1577-1796018384.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Xjfm4OwpVD-yBDiOL9y15A
+Author: Phiên An
+Published date: Mon, 30 Nov 2026 06:54:39 +0000
+
+Completed! Added a total of 9 new news items to Firebase.
