@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Enhancing AI Inference Efficiency with Cadence LPDDR Memory IP Solutions",
-    "title_vietnamese": "Nâng cao hiệu suất suy luận AI với các giải pháp IP bộ nhớ LPDDR của Cadence",
-    "summary_org": "Cadence's next-generation LPDDR6 and LPDDR5x memory controller and PHY IP are designed to overcome the memory wall in AI inference. These solutions empower AI inference infrastructure across cloud, edge, and physical AI tiers.",
-    "summary_vietnamese": "Bộ điều khiển bộ nhớ LPDDR6 và LPDDR5x thế hệ tiếp theo cùng với PHY IP của Cadence được thiết kế nhằm khắc phục nút thắt cổ chai về bộ nhớ trong quá trình suy luận AI. Các giải pháp này hỗ trợ hạ tầng suy luận AI trên mọi cấp độ bao gồm cloud, edge và physical AI.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/enhancing-ai-inference-efficiency-with-cadence-lpddr-memory-ip-solutions/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-turquoise-chip-scaled.jpeg?fit=2560%2C1440&ssl=1",
-    "author": "Cadence",
-    "createdAt": "2026-09-16T09:00:44.509998+00:00",
-    "publishedAt": "2026-09-16T07:03:33+00:00"
-  },
-  {
-    "title_org": "Arm targets the agentic AI era with new edge, cloud and robotics platforms",
-    "title_vietnamese": "Arm hướng tới kỷ nguyên AI tác tử với các nền tảng mới dành cho biên, đám mây và robot",
-    "summary_org": "Arm is expanding its computing platform to support the rise of continuous AI agents across phones, data centers, and robotics. The new edge, cloud, and robotics platforms are designed to help these intelligent systems perceive surroundings, reason about objectives, and operate autonomously.",
-    "summary_vietnamese": "Arm đang mở rộng nền tảng điện toán của mình để hỗ trợ sự trỗi dậy của các AI agent hoạt động liên tục trên điện thoại, trung tâm dữ liệu và robot. Các nền tảng mới dành cho biên, đám mây và robot được thiết kế để giúp các hệ thống thông minh này nhận thức môi trường xung quanh, suy luận về mục tiêu và vận hành một cách tự động.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/ip/373258-arm-targets-the-agentic-ai-era-with-new-edge-cloud-and-robotics-platforms/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/Arm-targets-the-agentic-AI-era-with-new-edge-cloud-and-robotics-platforms-1200x675.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-09-16T15:59:31.947073+00:00",
-    "publishedAt": "2026-09-16T15:00:26+00:00"
-  },
-  {
-    "title_org": "Rethinking AI Chips: How VSORA Redesigned the Hardware That Runs AI",
-    "title_vietnamese": "Tư duy lại về chip AI: VSORA đã thiết kế lại phần cứng chạy AI như thế nào",
-    "summary_org": "VSORA designed a new AI chip completely from scratch rather than modifying existing architectures. Their primary focus was resolving the fundamental bottleneck of moving data quickly enough to maintain high utilization of math circuits. This approach challenges conventional startup narratives in the semiconductor industry.",
-    "summary_vietnamese": "VSORA đã thiết kế một con chip AI hoàn toàn mới từ đầu thay vì sửa đổi các kiến trúc hiện có. Trọng tâm chính của họ là giải quyết nút thắt cổ chai cơ bản trong việc di chuyển dữ liệu đủ nhanh để duy trì hiệu suất cao cho các mạch tính toán. Cách tiếp cận này thách thức những câu chuyện gọi vốn thông thường của các startup trong ngành công nghiệp bán dẫn.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-manufacturers/vsora/373568-rethinking-ai-chips-how-vsora-redesigned-the-hardware-that-runs-ai/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/image001-1-1200x518.png",
-    "author": "Lauro Rizzatti",
-    "createdAt": "2026-09-16T15:59:36.298052+00:00",
-    "publishedAt": "2026-09-16T13:00:11+00:00"
-  },
-  {
     "title_org": "Từ gần 300 hồ sơ, 27 sinh viên được chọn học thiết kế chip cùng 'ông lớn' Mỹ",
     "title_vietnamese": "",
     "summary_org": "Có 27 sinh viên xuất sắc được chọn từ gần 300 hồ sơ để tham gia chương trình đào tạo chuyên sâu về thiết kế vi mạch kéo dài 13 tuần. Chương trình này là sự hợp tác giữa tập đoàn công nghệ lớn của Mỹ Synopsys và Trường Đại học Khoa học tự nhiên nhằm phát triển nguồn nhân lực chất lượng cao cho ngành bán dẫn.",
@@ -6998,5 +6956,47 @@
     "author": "Phiên An",
     "createdAt": "2026-11-30T20:45:34.597308+00:00",
     "publishedAt": "2026-11-30T06:54:39+00:00"
+  },
+  {
+    "title_org": "Chip Industry Technical Paper Roundup: Dec. 1",
+    "title_vietnamese": "Điểm tin bài báo kỹ thuật ngành công nghiệp vi mạch: Ngày 1 tháng 12",
+    "summary_org": "This roundup highlights cutting-edge semiconductor research, including fine-pitch TSVs for 3D HBM-on-GPU integration, beyond-EUV lithography masks, and AI-driven methodologies like multi-agent RTL generation and SLMs for analog circuit design. Additionally, it covers advanced topics such as DDR5 Rowhammer characterization, Mott neurons, spintronic memory, and wafer-scale WS2 opto-memristive reservoir computing.",
+    "summary_vietnamese": "Bản tổng hợp này điểm qua các nghiên cứu bán dẫn tiên tiến, bao gồm TSV bước pin nhỏ cho tích hợp 3D HBM-on-GPU, mặt nạ quang khắc thế hệ sau EUV, cùng các phương pháp điều khiển bởi AI như tạo mã RTL đa tác nhân và SLM cho thiết kế mạch tương tự. Ngoài ra, bài viết cũng đề cập đến các chủ đề nâng cao như đặc tính hóa DDR5 Rowhammer, noron Mott, bộ nhớ spintronic và điện toán hồ chứa quang-memristive vật liệu WS2 quy mô wafer.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-tgreen-scaled.jpeg?fit=2560%2C1280&ssl=1",
+    "author": "Linda Christensen",
+    "createdAt": "2026-12-01T13:54:34.254403+00:00",
+    "publishedAt": "2026-12-01T08:01:06+00:00"
+  },
+  {
+    "title_org": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+    "title_vietnamese": "Truy cập dữ liệu hạt thô trong HBM xếp chồng 3D trên GPU với TSV bước nhảy tinh (imec, SK hynix)",
+    "summary_org": "Researchers from imec and SK hynix have published a study on coarse-grained data access for 3D-stacked HBM-on-GPU architectures utilizing fine-pitch TSVs and DTCO. The research addresses the growing bottleneck caused by the mismatch between GPU compute throughput and achievable memory bandwidth in future high-performance systems.",
+    "summary_vietnamese": "Các nhà nghiên cứu từ imec và SK hynix đã công bố một nghiên cứu về truy cập dữ liệu hạt thô cho kiến trúc HBM xếp chồng 3D trên GPU sử dụng TSV bước nhảy tinh và DTCO. Nghiên cứu này giải quyết nút cổ chai ngày càng trầm trọng do sự mất cân bằng giữa thông lượng tính toán của GPU và băng thông bộ nhớ đạt được trong các hệ thống hiệu năng cao tương lai.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_532528757-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-01T13:54:40.060620+00:00",
+    "publishedAt": "2026-11-30T21:57:15+00:00"
+  },
+  {
+    "title_org": "Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography",
+    "title_vietnamese": "Phân tích quang học các loại mặt nạ và gương cho công nghệ quang khắc Beyond-EUV",
+    "summary_org": "Researchers at the University of Hyogo's LASTI have published a technical paper investigating nitride-based beyond-EUV (BEUV) optics. The study focuses on controlling kinetic roughness during gas-reactive deposition to identify promising BEUV masks for improved optical performance.",
+    "summary_vietnamese": "Các nhà nghiên cứu tại LASTI thuộc Đại học Hyogo đã công bố một bài báo kỹ thuật nghiên cứu các thiết bị quang học dựa trên vật liệu nitride cho công nghệ beyond-EUV (BEUV). Nghiên cứu tập trung vào việc kiểm soát độ nhám động học trong quá trình lắng đọng phản ứng khí nhằm xác định các loại mặt nạ BEUV đầy hứa hẹn giúp cải thiện hiệu suất quang học.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/wafer-06-26-AdobeStock_414995950-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-01T13:54:44.784380+00:00",
+    "publishedAt": "2026-11-30T21:40:51+00:00"
   }
 ]

@@ -1,0 +1,22 @@
+Article: https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/
+Title: Chip Industry Technical Paper Roundup: Dec. 1
+Summary: <p>Fine-pitch TSVs for 3D HBM-on-GPU; beyond-EUV masks and mirrors; multi-agent RTL generation and optimization; SLMs for analog circuit optimization; DDR5 Rowhammer characterization; Mott neurons ...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-tgreen-scaled.jpeg?fit=2560%2C1280&ssl=1
+Author: Linda Christensen
+Published date: Tue, 01 Dec 2026 08:01:06 +0000
+
+Article: https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/
+Title: Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)
+Summary: <p>Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mism...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_532528757-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 21:57:15 +0000
+
+Article: https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/
+Title: Optical Analysis Of Masks And Mirrors For Beyond-EUV Lithography
+Summary: <p>Researchers at the University of Hyogo&#8216;s LASTI, Center for EUV Lithography, NewSUBARU Synchrotron Radiation Facility published “Optical study of beyond EUV mask and mirrors.” Abstract Exce...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/wafer-06-26-AdobeStock_414995950-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 30 Nov 2026 21:40:51 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
