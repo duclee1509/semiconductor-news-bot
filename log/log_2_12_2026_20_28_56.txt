@@ -1,0 +1,78 @@
+Article: https://semiengineering.com/prepared-for-the-quantum-age/
+Title: Prepared For The Quantum Age
+Summary: <p>The role of semiconductors in scaling and commercializing quantum computing, quantum sensing, and post-quantum cryptography, including market opportunities, industrial applications, and policy c...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_354894191-Quantum-11-21-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: Infineon
+Published date: Wed, 02 Dec 2026 08:03:17 +0000
+
+Article: https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios/
+Title: Confidence-Aware Radar Vital Sign Monitoring In Dynamic Scenarios
+Summary: <p>Reliable radar-based vital sign monitoring in dynamic automotive environments requires a fundamental shift from detection-centric to coherence-preserving processing. </p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/car-06-26-AdobeStock_433893893-scaled.jpeg?fit=2560%2C779&ssl=1
+Author: Cadence
+Published date: Wed, 02 Dec 2026 08:02:29 +0000
+
+Article: https://semiengineering.com/blog-review-dec-2-3/
+Title: Blog Review: Dec. 2
+Summary: <p>Securing PCIe traffic; multi-die design; functional safety language; cryptography and AI; data center bottlenecks; satellite signal acquisition; microarchitecture analysis.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_594956379-data-center-MARch-26-2025-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: Jesse Allen
+Published date: Wed, 02 Dec 2026 08:01:58 +0000
+
+Article: https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design/
+Title: What It Will Take To Trust AI In Chip Design
+Summary: <p>EDA companies are becoming watchdogs of trust as AI agents take on more aspects of design.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_209586518-10-07-25-scaled.jpeg?fit=2560%2C1149&ssl=1
+Author: Ann Mutschler
+Published date: Wed, 02 Dec 2026 08:01:49 +0000
+
+Article: https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems/
+Title: Engineering The Software-Defined Vehicle (SDV) From Silicon to Systems
+Summary: <p>How to support silicon-to-systems engineering across the full vehicle lifecycle.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_310321486-11-7-24-Car-scaled.jpeg?fit=2560%2C1384&ssl=1
+Author: Synopsys
+Published date: Wed, 02 Dec 2026 08:01:28 +0000
+
+Article: https://spectrum.ieee.org/glenn-zorpette-retires
+Title: Glenn Zorpette: The Editor Who Went to See for Himself
+Summary: <img src="https://spectrum.ieee.org/media-library/journalist-in-helmet-and-body-armor-vest-with-camera-talks-to-soldiers-and-local-men-in-street.png?id=68752144&amp;width=1245&amp;height=700&amp;co...
+Thumbnail: https://spectrum.ieee.org/media-library/image.png?id=68752144&width=1200&height=600&coordinates=0%2C166%2C0%2C166
+Author: Harry Goldstein
+Published date: Tue, 01 Dec 2026 14:00:01 +0000
+
+Article: https://semiwiki.com/semiconductor-services/tuple-technologies/376884-cto-interview-with-ashok-mehta-of-avestra/
+Title: CTO Interview with Ashok Mehta of Avestra
+Summary: <p>Ashok Mehta is the Founder of Avestra, developer of a multi-agent AI system that generates sign-off-quality SystemVerilog Assertions and coverage from design specifications and RTL. He holds 22 ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/AI-driven-chip-verification_-Ashok-Mehta.jpg
+Author: Daniel Nenni
+Published date: Tue, 01 Dec 2026 18:00:49 +0000
+
+Article: https://semiwiki.com/ip/analog-bits/377042-analog-bits-expands-access-to-advanced-mixed-signal-ip-through-the-eu-chips-design-platform/
+Title: Analog Bits Expands Access to Advanced Mixed-Signal IP Through the EU Chips Design Platform
+Summary: <p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Analog-Bits-expands-mixed-signal-IP-access.jpg
+Author: Daniel Nenni
+Published date: Tue, 01 Dec 2026 16:00:22 +0000
+
+Article: https://semiwiki.com/eda/376832-from-power-traces-to-engineering-decisions-using-ai-to-analyze-power-measurements-during-edvt-electrical-design-validation-testing-post-silicon-validation/
+Title: From Power Traces to Engineering Decisions: Using AI to Analyze Power Measurements During EDVT (Electrical Design Validation Testing) post-silicon validation
+Summary: <p>A data center switch undergoes rigorous checks across supply voltage, ambient temperature, network traffic, optics settings, and OS configuration after product design and before manufacturing. P...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/power-measurement.jpg
+Author: Admin
+Published date: Tue, 01 Dec 2026 14:00:13 +0000
+
+Article: https://tuoitre.vn/tu-thang-12-cao-dang-co-them-nganh-dao-tao-ai-robot-ban-dan-va-uav-100261202134726.htm
+Title: Từ tháng 12, cao đẳng có thêm ngành đào tạo AI, robot, bán dẫn và UAV
+Summary: Từ ngày 1-12, danh mục đào tạo cao đẳng có thêm các ngành, nghề về AI, bán dẫn, thiết bị bay không người lái, trạm sạc xe điện và đường sắt tốc độ cao...
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/2/cao-dang-ky-nghe-ii-1788575897981115805103-189-0-947-1448-crop-17961937506301992239945.png
+Author: Trọng Nhân
+Published date: Wed, 02 Dec 2026 14:37:00 +0000
+
+Article: https://tuoitre.vn/tu-gan-300-ho-so-27-sinh-vien-duoc-chon-hoc-thiet-ke-chip-cung-ong-lon-my-100260916185550301.htm
+Title: Từ gần 300 hồ sơ, 27 sinh viên được chọn học thiết kế chip cùng 'ông lớn' Mỹ
+Summary: Từ gần 300 hồ sơ ứng tuyển, 27 sinh viên được chọn học chuyên sâu về thiết kế vi mạch trong 13 tuần cùng Synopsys và Trường đại học Khoa học tự nhiên.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/9/16/8418988097400168283461898809740016828346f0993da5eb0b27cd12da785bd82d49a5-17895593515951140100612-1789562250195908062172-244-155-1029-1654-crop-17895622898511150411897.jpg
+Author: Trọng Nhân
+Published date: Wed, 16 Sep 2026 19:34:00 +0000
+
+Completed! Added a total of 11 new news items to Firebase.
