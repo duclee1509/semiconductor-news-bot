@@ -1,0 +1,85 @@
+Article: https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/
+Title: Designing Automotive SoCs For The AI-Defined Vehicle
+Summary: <p>Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_1463858537-10-7-25-car-scaled.jpeg
+Author: Zoe Zhang
+Published date: Thu, 03 Dec 2026 08:06:29 +0000
+
+Article: https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/
+Title: Securing Ethernet All The Way To The Automotive Edge
+Summary: <p>Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Rambus_Securing-Ethernet-Automotive-Edge-fig1.webp
+Author: Vincent van der Leest
+Published date: Thu, 03 Dec 2026 08:05:01 +0000
+
+Article: https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/
+Title: Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0
+Summary: <p>A rich set of building blocks for specialized components for high-performance computing and AI applications.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Siemens_chiplet-innovation-UCIe-4-fig1.webp
+Author: Kartik Sahajpal
+Published date: Thu, 03 Dec 2026 08:04:06 +0000
+
+Article: https://semiengineering.com/the-peripheral-challenge-of-physical-ai/
+Title: The Peripheral Challenge Of Physical AI
+Summary: <p>Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Cadence_Peripheral-Challenge-Physical-AI-fig1.webp?fit=1201%2C805&ssl=1
+Author: Joe Chen
+Published date: Thu, 03 Dec 2026 08:03:36 +0000
+
+Article: https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/
+Title: Data Center Power Systems Become A Cybersecurity Battleground
+Summary: <p>Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_849607826-data-center-08-26-scaled.jpeg
+Author: Brendan Heffernan
+Published date: Thu, 03 Dec 2026 08:02:58 +0000
+
+Article: https://semiwiki.com/ip/risc-v/376986-risc-v-everyone-knows-it-but-no-one-knows-what-its-for/
+Title: RISC-V: Everyone Knows It, but No One Knows What It’s For
+Summary: <p>Like many 20th-century computing breakthroughs, the reduced instruction set computer, or RISC, began at IBM, which kept its first RISC machine in-house. In the early 1980s, David Patterson and C...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/RISC-Vs-search-for-a-killer-app.jpg
+Author: Jonah McLeod
+Published date: Thu, 03 Dec 2026 16:00:46 +0000
+
+Article: https://semiwiki.com/ip/quadric/376927-kyocera-speeds-soc-design-time-by-porting-entire-ai-signal-chains-to-quadrics-chimera-gpnpu/
+Title: Kyocera Speeds SoC Design Time by Porting Entire AI Signal Chains to Quadric’s Chimera GPNPU
+Summary: <div>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Violet-to-cyan-printer-banner.jpg
+Author: Daniel Nenni
+Published date: Thu, 03 Dec 2026 14:00:15 +0000
+
+Article: https://semiwiki.com/ip/weebit-nano/376860-cto-interview-with-ilan-sever-of-weebit-nano/
+Title: CTO Interview with Ilan Sever of Weebit Nano
+Summary: <p>As Chief Memory Architect, Ilan has over 30 years of design &#38; project-management expertise in the field of Non-Volatile-Memory, Semiconductor IP and SOC design. Prior to joining Weebit-Nano,...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Ilan-Sever_-ReRAM-and-Edge-AI.png
+Author: Daniel Nenni
+Published date: Wed, 02 Dec 2026 18:00:16 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/376734-z2ram-targets-near-sram-speeds-at-five-times-the-density/
+Title: Z2RAM Targets Near-SRAM Speeds at Five Times the Density
+Summary: <p><em>Startup Nagare Labs sees a role for its vertically stacked memory in data center accelerators and robots that process sensor data in real time.</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Copper-silicon-memory-stack-over-a-processor.jpg
+Author: Admin
+Published date: Wed, 02 Dec 2026 16:00:23 +0000
+
+Article: https://semiwiki.com/ip/376122-small-chips-broad-reach-cevas-bluetooth-business-hits-a-milestone/
+Title: Small Chips, Broad Reach, CEVA’s Bluetooth Business Hits a Milestone
+Summary: <p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/unnamed-11-1200x628.png
+Author: Daniel Nenni
+Published date: Wed, 02 Dec 2026 14:00:18 +0000
+
+Article: https://baochinhphu.vn/phat-trien-he-sinh-thai-ban-dan-nang-cao-vi-the-viet-nam-trong-chuoi-gia-tri-toan-cau-102261203124851916.htm
+Title: Phát triển hệ sinh thái bán dẫn, nâng cao vị thế Việt Nam trong chuỗi giá trị toàn cầu
+Summary: (Chinhphu.vn) - Sáng 3/12, tại TPHCM, Phó Thủ tướng Hồ Quốc Dũng dự Lễ khai mạc Triển lãm ngành Công nghiệp bán dẫn SEMIEXPO Việt Nam 2026 với chủ đề "Vượt trên khát vọng, kiến tạo tương lai ngành ...
+Thumbnail: https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/12/3/base64-1796276888930443807005.png
+Author: Gia Huy
+Published date: Thu, 03 Dec 2026 12:50:00 +0000
+
+Article: https://tuoitre.vn/hon-50-ong-lon-cong-nghe-den-tphcm-ban-luong-xanh-cho-ban-dan-100261203185237964.htm
+Title: Hơn 50 'ông lớn' công nghệ đến TP.HCM, bàn 'luồng xanh' cho bán dẫn
+Summary: Với doanh thu dự kiến vượt 23 tỉ USD trong năm 2026, ngành bán dẫn Việt Nam đứng trước cơ hội đón làn sóng dịch chuyển chuỗi cung ứng toàn cầu.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/edit-business-leaders-discuss-secure-storage-technology-1796298499752418885310-15-0-711-1329-crop-17962985257161652698863.png
+Author: Nghi Vũ
+Published date: Thu, 03 Dec 2026 19:18:00 +0000
+
+Completed! Added a total of 11 new news items to Firebase.
