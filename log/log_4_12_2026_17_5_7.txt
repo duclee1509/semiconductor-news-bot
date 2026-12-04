@@ -1,0 +1,29 @@
+Article: https://semiengineering.com/chip-industry-week-in-review-166/
+Title: Chip Industry Week In Review
+Summary: <p>Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog desig...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/final-Chip-Industry-Week-in-Review-1-1024x576.png
+Author: The SE Staff
+Published date: Fri, 04 Dec 2026 08:01:46 +0000
+
+Article: https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/
+Title: CTO Interview with Anirudh Kothur of Tuple Technologies
+Summary: <p>Anirudh Kothur is the CTO of Tuple Technologies, where he leads the engineering of Stratos, an AI-driven enterprise infrastructure platform designed for semiconductor development organizations. ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/anirudh-kothur-cto-banner.png
+Author: Daniel Nenni
+Published date: Thu, 03 Dec 2026 18:00:29 +0000
+
+Article: https://baochinhphu.vn/phat-trien-he-sinh-thai-ban-dan-nang-cao-vi-the-viet-nam-trong-chuoi-gia-tri-toan-cau-102261203124851916.htm
+Title: Phát triển hệ sinh thái bán dẫn, nâng cao vị thế Việt Nam trong chuỗi giá trị toàn cầu
+Summary: (Chinhphu.vn) - Sáng 3/12, tại TPHCM, Phó Thủ tướng Hồ Quốc Dũng dự Lễ khai mạc Triển lãm ngành Công nghiệp bán dẫn SEMIEXPO Việt Nam 2026 với chủ đề "Vượt trên khát vọng, kiến tạo tương lai ngành ...
+Thumbnail: https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/12/3/base64-1796276888930443807005.png
+Author: Gia Huy
+Published date: Thu, 03 Dec 2026 12:50:00 +0000
+
+Article: https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm
+Title: Đón cơ hội bán dẫn tỉ USD, Việt Nam cần thêm nhiều nữ kỹ sư
+Summary: Năng lực chuyên môn của đội ngũ kỹ sư sẽ là lợi thế cạnh tranh của Việt Nam trong thu hút đầu tư bán dẫn. Trong đó, nữ giới là nguồn nhân lực cần được khuyến khích tham gia nhiều hơn.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/4/anh-man-hinh-2026-12-04-luc-105903-17963569950431014335238-285-0-1625-2560-crop-1796357237043639961604.png
+Author: Nghi Vũ
+Published date: Fri, 04 Dec 2026 15:49:00 +0000
+
+Completed! Added a total of 3 new news items to Firebase.

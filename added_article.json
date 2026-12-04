@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "How Robotics And Intelligent Equipment Control Drive Next-Gen Fab Productivity",
-    "title_vietnamese": "Robot và hệ thống điều khiển thiết bị thông minh thúc đẩy năng suất nhà máy fab thế hệ mới như thế nào",
-    "summary_org": "Behind the scenes in semiconductor manufacturing, advanced equipment control and robotics are playing a crucial role. These technologies enable higher levels of repeatability, tool uptime, and overall yield in modern fabs.",
-    "summary_vietnamese": "Đằng sau hậu trường sản xuất chất bán dẫn, hệ thống điều khiển thiết bị tiên tiến và công nghệ robot đang đóng vai trò quan trọng. Các công nghệ này giúp nâng cao độ lặp lại, thời gian hoạt động của thiết bị và năng suất tổng thể trong các fab hiện đại.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/how-robotics-and-intelligent-equipment-control-drive-next-gen-fab-productivity/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/09/Screenshot-2026-09-18-at-3.51.25-PM.png?fit=724%2C590&ssl=1",
-    "author": "Laura Peters",
-    "createdAt": "2026-09-21T09:32:12.131188+00:00",
-    "publishedAt": "2026-09-21T07:01:36+00:00"
-  },
-  {
-    "title_org": "Agentic AI Is Reshaping Semiconductor Design",
-    "title_vietnamese": "AI chủ động đang định hình lại thiết kế vi mạch",
-    "summary_org": "Artificial intelligence is rapidly transitioning from an experimental tool to a core component of semiconductor engineering. Industry leaders from ChipAgents and Analog Devices explain that agentic AI will help chipmakers tackle growing design complexity, speed up product development, and enhance overall efficiency.",
-    "summary_vietnamese": "Trí tuệ nhân tạo đang chuyển mình nhanh chóng từ một công nghệ thử nghiệm thành thành phần cốt lõi trong kỹ thuật bán dẫn. Các chuyên gia đầu ngành từ ChipAgents và Analog Devices giải thích rằng AI chủ động sẽ giúp các nhà sản xuất vi mạch giải quyết độ phức tạp ngày càng tăng trong thiết kế, đẩy nhanh quá trình phát triển sản phẩm và nâng cao hiệu quả tổng thể.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/eda/chipagents-ai/373561-agentic-ai-is-reshaping-semiconductor-design/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/ChipAgents-DAC2026-1200x619.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-09-21T17:43:55.924781+00:00",
-    "publishedAt": "2026-09-21T17:00:10+00:00"
-  },
-  {
-    "title_org": "The Future of CPO May Be a Glass Integration Platform",
-    "title_vietnamese": "Tương lai của CPO có thể là nền tảng tích hợp bằng thủy tinh",
-    "summary_org": "Co-packaged optics is traditionally viewed as a proximity problem, where moving the optical engine closer to the switch ASIC or XPU reduces electrical paths, lowers SerDes power, and increases bandwidth density. However, simply bringing optics closer to compute does not eliminate all integration challenges, pointing towards potential advanced solutions like glass integration platforms.",
-    "summary_vietnamese": "Quang học đóng gói chung (Co-packaged optics) trước đây thường được xem là bài toán khoảng cách, trong đó việc di chuyển động cơ quang học lại gần chip ASIC chuyển mạch hoặc XPU giúp rút ngắn đường dẫn điện, giảm công suất SerDes và tăng mật độ băng thông. Mặc dù vậy, việc đưa quang học lại gần các bộ phận tính toán hơn không thể loại bỏ hoàn toàn các thách thức tích hợp, mở ra hướng đi tiềm năng với các giải pháp tiên tiến như nền tảng tích hợp bằng thủy tinh.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/3dic/373619-the-future-of-cpo-may-be-a-glass-integration-platform/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/CPO_on_a_glass_patfrom-1200x799.jpg",
-    "author": "Moh Kolb",
-    "createdAt": "2026-09-21T17:44:00.325592+00:00",
-    "publishedAt": "2026-09-21T15:00:10+00:00"
-  },
-  {
     "title_org": "Analog Bits Targets the Power Challenge at the Heart of Next-Generation Chips",
     "title_vietnamese": "Analog Bits giải quyết bài toán năng lượng cốt lõi trong các con chip thế hệ mới",
     "summary_org": "Analog Bits is expanding its advanced semiconductor design portfolio with new intellectual property focused on delivering, monitoring, and managing power in complex chips. The company announced that its power-management IP will soon be utilized in an upcoming customer test-chip tapeout.",
@@ -6998,5 +6956,47 @@
     "author": "Nghi Vũ",
     "createdAt": "2026-12-03T17:47:26.860094+00:00",
     "publishedAt": "2026-12-03T19:18:00+00:00"
+  },
+  {
+    "title_org": "Chip Industry Week In Review",
+    "title_vietnamese": "Điểm tin tuần ngành công nghiệp vi mạch",
+    "summary_org": "This week's review covers Nvidia's engagement in Washington, advancements in high-NA EUV, and manufacturing capacity expansions alongside new AI inference architectures. It also highlights optical interconnects, small language models for analog design, opposition to the MATCH Act, post-quantum cryptography research, and WSTS's forecast for record market growth.",
+    "summary_vietnamese": "Điểm tin tuần này bao gồm các hoạt động của Nvidia tại Washington, những tiến bộ về công nghệ high-NA EUV, việc mở rộng năng lực sản xuất cùng các kiến trúc suy luận AI mới. Bản tin cũng nhấn mạnh các kết nối quang học, mô hình ngôn ngữ nhỏ cho thiết kế analog, sự phản đối Đạo luật MATCH, nghiên cứu mật mã hậu lượng tử và dự báo tăng trưởng thị trường kỷ lục từ WSTS.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/12/final-Chip-Industry-Week-in-Review-1-1024x576.png",
+    "author": "The SE Staff",
+    "createdAt": "2026-12-04T10:05:13.853052+00:00",
+    "publishedAt": "2026-12-04T08:01:46+00:00"
+  },
+  {
+    "title_org": "Phát triển hệ sinh thái bán dẫn, nâng cao vị thế Việt Nam trong chuỗi giá trị toàn cầu",
+    "title_vietnamese": "",
+    "summary_org": "Phó Thủ tướng Hồ Quốc Dũng đã tham dự Lễ khai mạc Triển lãm ngành Công nghiệp bán dẫn SEMIEXPO Việt Nam 2026 do Trung tâm Đổi mới sáng tạo quốc gia (NIC) và Hiệp hội Bán dẫn toàn cầu (SEMI) phối hợp tổ chức tại TPHCM. Sự kiện tập trung phát triển hệ sinh thái bán dẫn nhằm nâng cao vị thế của Việt Nam trong chuỗi giá trị toàn cầu. Triển lãm hướng tới mục tiêu vượt trên khát vọng và kiến tạo tương lai cho ngành công nghiệp bán dẫn trong nước.",
+    "summary_vietnamese": "",
+    "source": "Báo Chính phủ ",
+    "url": "https://baochinhphu.vn/phat-trien-he-sinh-thai-ban-dan-nang-cao-vi-the-viet-nam-trong-chuoi-gia-tri-toan-cau-102261203124851916.htm",
+    "category": "VietNam",
+    "isPolicy": true,
+    "thumbnail": "https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/12/3/base64-1796276888930443807005.png",
+    "author": "Gia Huy",
+    "createdAt": "2026-12-04T10:05:25.055953+00:00",
+    "publishedAt": "2026-12-03T12:50:00+00:00"
+  },
+  {
+    "title_org": "Đón cơ hội bán dẫn tỉ USD, Việt Nam cần thêm nhiều nữ kỹ sư",
+    "title_vietnamese": "",
+    "summary_org": "Việt Nam đang đứng trước cơ hội lớn để thu hút đầu tư vào ngành công nghiệp bán dẫn tỉ USD. Để nâng cao lợi thế cạnh tranh, năng lực chuyên môn của đội ngũ kỹ sư là yếu tố then chốt. Trong đó, việc khuyến khích nguồn nhân lực nữ tham gia nhiều hơn vào lĩnh vực này đóng vai trò rất quan trọng.",
+    "summary_vietnamese": "",
+    "source": "Báo Tuổi Trẻ",
+    "url": "https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/4/anh-man-hinh-2026-12-04-luc-105903-17963569950431014335238-285-0-1625-2560-crop-1796357237043639961604.png",
+    "author": "Nghi Vũ",
+    "createdAt": "2026-12-04T10:05:39.020247+00:00",
+    "publishedAt": "2026-12-04T15:49:00+00:00"
   }
 ]
