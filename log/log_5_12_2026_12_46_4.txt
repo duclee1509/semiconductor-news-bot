@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/
+Title: Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC
+Summary: <p>Microsoft is preparing to expand its custom-designed Azure Maia artificial intelligence (AI) accelerator platform to multi-gigawatt deployments starting in 2027, strengthening its collaboration ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Azure-Maia-chip-and-data-center-TSMC.jpg
+Author: Daniel Nenni
+Published date: Fri, 04 Dec 2026 14:00:16 +0000
+
+Article: https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/
+Title: CTO Interview with Anirudh Kothur of Tuple Technologies
+Summary: <p>Anirudh Kothur is the CTO of Tuple Technologies, where he leads the engineering of Stratos, an AI-driven enterprise infrastructure platform designed for semiconductor development organizations. ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/anirudh-kothur-cto-banner.png
+Author: Daniel Nenni
+Published date: Thu, 03 Dec 2026 18:00:29 +0000
+
+Completed! Added a total of 1 new news items to Firebase.
