@@ -1,0 +1,8 @@
+Article: https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/
+Title: CTO Interview with Anirudh Kothur of Tuple Technologies
+Summary: <p>Anirudh Kothur is the CTO of Tuple Technologies, where he leads the engineering of Stratos, an AI-driven enterprise infrastructure platform designed for semiconductor development organizations. ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/anirudh-kothur-cto-banner.png
+Author: Daniel Nenni
+Published date: Thu, 03 Dec 2026 18:00:29 +0000
+
+Completed! Added a total of 1 new news items to Firebase.

@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Chip Industry Technical Paper Roundup: Sept. 22",
-    "title_vietnamese": "Điểm tin bài báo kỹ thuật ngành công nghiệp vi mạch: Ngày 22 tháng 9",
-    "summary_org": "This article provides a weekly roundup of technical papers focusing on advanced semiconductor technologies. Key topics include AI thermal modeling for 2.5D/3D ICs, chiplet and AI accelerator co-design, agentic DRC repair, and LLM orchestration for digital EDA.",
-    "summary_vietnamese": "Bài viết cung cấp bản tổng hợp hàng tuần về các bài báo kỹ thuật tập trung vào công nghệ bán dẫn tiên tiến. Các chủ đề chính bao gồm mô hình nhiệt AI cho vi mạch 2.5D/3D, đồng thiết kế chiplet và bộ tăng tốc AI, sửa lỗi DRC tự trị, điều phối LLM cho EDA kỹ thuật số.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-sept-22/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-turquoise-chip-scaled.jpeg?fit=2560%2C1440&ssl=1",
-    "author": "Linda Christensen",
-    "createdAt": "2026-09-22T08:58:20.633947+00:00",
-    "publishedAt": "2026-09-22T07:01:29+00:00"
-  },
-  {
     "title_org": "Wafer-Scale Sub-5nm Channel Monolayer MoS2 Transistors (CMU, UF, MIT et al.)",
     "title_vietnamese": "Transistor MoS2 một lớp kênh dưới 5nm cỡ wafer (CMU, UF, MIT và cộng sự)",
     "summary_org": "Researchers from Carnegie Mellon University, University of Florida, MIT, Texas A&M, and other institutions have published a paper on monolayer MoS2 transistors. These devices feature physical channel lengths below 5 nm and demonstrate a subthreshold swing of 88 mV/dec, pushing performance beyond traditional silicon limits on a wafer scale.",
@@ -6998,5 +6984,19 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-05T05:46:12.672567+00:00",
     "publishedAt": "2026-12-04T14:00:16+00:00"
+  },
+  {
+    "title_org": "CTO Interview with Anirudh Kothur of Tuple Technologies",
+    "title_vietnamese": "Phỏng vấn CTO Anirudh Kothur của Tuple Technologies",
+    "summary_org": "Anirudh Kothur, CTO of Tuple Technologies, discusses Stratos, an AI-driven enterprise infrastructure platform built for semiconductor development organizations. The platform integrates essential operations such as EDA licensing, identity management, security, infrastructure monitoring, cost optimization, and workflow management.",
+    "summary_vietnamese": "Anirudh Kothur, Giám đốc Công nghệ (CTO) của Tuple Technologies, thảo luận về Stratos, một nền tảng cơ sở hạ tầng doanh nghiệp định hướng bởi AI được xây dựng cho các tổ chức phát triển vi mạch bán dẫn. Nền tảng này tích hợp các hoạt động thiết yếu như cấp phép EDA, quản lý danh tính, bảo mật, giám sát cơ sở hạ tầng, tối ưu hóa chi phí và quản lý quy trình làm việc.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-services/tuple-technologies/376922-cto-interview-with-anirudh-kothur-of-tuple-tech/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/11/anirudh-kothur-cto-banner.png",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-05T16:46:08.230114+00:00",
+    "publishedAt": "2026-12-03T18:00:29+00:00"
   }
 ]
