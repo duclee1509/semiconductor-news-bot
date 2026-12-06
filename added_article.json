@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Wafer-Scale Sub-5nm Channel Monolayer MoS2 Transistors (CMU, UF, MIT et al.)",
-    "title_vietnamese": "Transistor MoS2 một lớp kênh dưới 5nm cỡ wafer (CMU, UF, MIT và cộng sự)",
-    "summary_org": "Researchers from Carnegie Mellon University, University of Florida, MIT, Texas A&M, and other institutions have published a paper on monolayer MoS2 transistors. These devices feature physical channel lengths below 5 nm and demonstrate a subthreshold swing of 88 mV/dec, pushing performance beyond traditional silicon limits on a wafer scale.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Carnegie Mellon, Đại học Florida, MIT, Đại học Texas A&M và các tổ chức khác đã công bố một bài báo kỹ thuật về transistor MoS2 một lớp. Các thiết bị này có chiều dài kênh vật lý dưới 5 nm và đạt độ dốc dưới ngưỡng (subthreshold swing) là 88 mV/dec, vượt qua giới hạn của silicon truyền thống trên quy mô wafer.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/wafer-scale-sub-5nm-channel-monolayer-mos2-transistors-cmu-uf-mit-et-al/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_617037143-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-09-22T22:39:55.636798+00:00",
-    "publishedAt": "2026-09-22T17:51:42+00:00"
-  },
-  {
-    "title_org": "Designing Multi-kW Power Delivery In 3D Heterogeneously Integrated Systems (U. of Minnesota)",
-    "title_vietnamese": "Thiết kế hệ thống phân phối nguồn điện đa kilowatt trong hệ thống tích hợp dị thể 3D (ĐH Minnesota)",
-    "summary_org": "Researchers at the University of Minnesota published a technical paper on methodologies for multi-kW power delivery in advanced 3D heterogeneous integration. The paper addresses critical challenges such as high power densities and pin count bottlenecks in computationally powerful systems. It provides an overview of innovative approaches to ensure reliable and robust power delivery for next-generation chiplet architectures.",
-    "summary_vietnamese": "Các nhà nghiên cứu tại Đại học Minnesota đã công bố một bài báo kỹ thuật về các phương pháp phân phối nguồn điện đa kilowatt trong tích hợp dị thể 3D tiên tiến. Bài báo giải quyết các thách thức quan trọng như mật độ công suất cao và nút thắt số lượng chân cắm trong các hệ thống tính toán hiệu năng cao. Nghiên cứu này cung cấp cái nhìn tổng quan về các cách tiếp cận đổi mới nhằm đảm bảo việc phân phối nguồn điện đáng tin cậy và ổn định cho kiến trúc chiplet thế hệ mới.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/designing-multi-kw-power-delivery-for-advanced-3d-chiplet-systems/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-09-22T22:40:01.059740+00:00",
-    "publishedAt": "2026-09-22T17:09:41+00:00"
-  },
-  {
-    "title_org": "High-Intensity Rowhammer Attack On GPUs Leveraging Non-uniform Hammering (U. of Toronto)",
-    "title_vietnamese": "Tấn công Rowhammer cường độ cao trên GPU tận dụng kỹ thuật gõ không đồng đều từ Đại học Toronto",
-    "summary_org": "Researchers at the University of Toronto introduced GPUThor, a high-intensity Rowhammer attack that exploits NVIDIA GPUs using non-uniform hammering patterns. The technique reverse engineers memory-access coalescing behavior to effectively activate aggressor rows despite ECC protection.",
-    "summary_vietnamese": "Các nhà nghiên cứu tại Đại học Toronto đã giới thiệu GPUThor, một cuộc tấn công Rowhammer cường độ cao khai thác các GPU của NVIDIA bằng cách sử dụng các mẫu gõ không đồng đều. Kỹ thuật này đảo ngược kỹ thuật hành vi gom nhóm truy cập bộ nhớ để kích hoạt hiệu quả các hàng tấn công bất chấp bảo vệ ECC.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/high-intensity-rowhammer-attack-on-gpus-leveraging-non-uniform-hammering-u-of-toronto/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_193815747-lock-mar23-23-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-09-22T22:40:04.870417+00:00",
-    "publishedAt": "2026-09-22T16:30:25+00:00"
-  },
-  {
     "title_org": "From Test Compression To Hierarchical Connectivity: Scaling SoC Test For AI And HPC Devices",
     "title_vietnamese": "Từ nén dữ liệu kiểm tra đến kết nối phân cấp: Mở rộng quy mô kiểm tra SoC cho các thiết bị AI và HPC",
     "summary_org": "While test data compression helps reduce data volume, the efficient distribution of this data across complex SoC architectures remains critically important. This article discusses the evolution from traditional test compression to hierarchical connectivity to effectively scale testing for modern AI and HPC devices.",
@@ -6998,5 +6956,47 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-05T16:46:08.230114+00:00",
     "publishedAt": "2026-12-03T18:00:29+00:00"
+  },
+  {
+    "title_org": "CEO Interview with Cameron Khorsandi of Bucket Labs",
+    "title_vietnamese": "Phỏng vấn CEO Cameron Khorsandi của Bucket Labs",
+    "summary_org": "Cameron Khorsandi is the Co-Founder and CEO of Bucket Labs, a company developing AI solutions for single crystal growth, which marks the foundational step in the semiconductor supply chain. With nearly a decade of experience in enterprise software and AI, he helps industries translate artificial intelligence into measurable business results.",
+    "summary_vietnamese": "Cameron Khorsandi là Đồng sáng lập kiêm CEO của Bucket Labs, công ty chuyên phát triển AI cho quá trình nuôi cấy đơn tinh thể, bước khởi đầu trong chuỗi cung ứng chất bán dẫn. Với gần một thập kỷ kinh nghiệm trong lĩnh vực phần mềm doanh nghiệp và AI, ông giúp các ngành công nghiệp biến trí tuệ nhân tạo thành kết quả kinh doanh đo lường được.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/AI-for-Single-Crystal-Growth.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-06T22:36:14.234147+00:00",
+    "publishedAt": "2026-12-06T18:00:00+00:00"
+  },
+  {
+    "title_org": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
+    "title_vietnamese": "Intel tuyên bố đi đầu ngành đúc vi mạch với gói chip AI chín reticle",
+    "summary_org": "Intel Foundry has started initial production of a massive 120 x 120 mm chip package in the nine-reticle class. This advanced packaging format integrates multiple processors and high-bandwidth memory (HBM) into a single assembly. Intel claims to be the only foundry currently capable of mass-producing such complex multi-die systems.",
+    "summary_vietnamese": "Intel Foundry đã bắt đầu sản xuất sơ bộ gói chip kích thước lớn 120 x 120 mm thuộc phân khúc chín reticle. Định dạng packaging tiên tiến này tích hợp nhiều bộ vi xử lý và bộ nhớ băng thông cao (HBM) vào một cụm duy nhất. Intel tuyên bố là xưởng đúc duy nhất hiện nay có khả năng sản xuất hàng loạt các hệ thống đa die phức tạp như vậy.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Intel-AI-Packaging_-Two-Scale-Concepts.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-06T22:36:19.066102+00:00",
+    "publishedAt": "2026-12-06T16:00:26+00:00"
+  },
+  {
+    "title_org": "CEO Interview with Niroj Sri of Helppli",
+    "title_vietnamese": "Phỏng vấn CEO Niroj Sri của Helppli",
+    "summary_org": "Niroj Sri, CEO of Helppli, discusses his company's AI agents and growth tools platform, which ranked 23rd on the AFR's 2026 Fast Starters list. He shares insights from his entrepreneurial journey, including founding and exiting the childcare technology company KinderM8 before moving into software engineering and AI.",
+    "summary_vietnamese": "Niroj Sri, CEO của Helppli, thảo luận về nền tảng AI agents và công cụ tăng trưởng của công ty, hiện đứng thứ 23 trong danh sách AFR Fast Starters 2026. Ông chia sẻ những góc nhìn từ hành trình khởi nghiệp của mình, bao gồm việc thành lập và chuyển nhượng công ty công nghệ chăm sóc trẻ em KinderM8 trước khi chuyển sang lĩnh vực kỹ thuật phần mềm và AI.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/11/Niroj-Sri_-AI-Agents-and-Business-Growth.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-06T22:36:22.390810+00:00",
+    "publishedAt": "2026-12-06T14:00:28+00:00"
   }
 ]

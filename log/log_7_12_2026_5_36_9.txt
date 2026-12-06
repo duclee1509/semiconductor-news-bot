@@ -1,0 +1,22 @@
+Article: https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/
+Title: CEO Interview with Cameron Khorsandi of Bucket Labs
+Summary: <p>Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise so...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/AI-for-Single-Crystal-Growth.jpg
+Author: Daniel Nenni
+Published date: Sun, 06 Dec 2026 18:00:00 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/
+Title: Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package
+Summary: <p>Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Intel-AI-Packaging_-Two-Scale-Concepts.jpg
+Author: Daniel Nenni
+Published date: Sun, 06 Dec 2026 16:00:26 +0000
+
+Article: https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/
+Title: CEO Interview with Niroj Sri of Helppli
+Summary: <p>Niroj Sri is the CEO of Helppli, which ranked number 23 on the AFR&#8217;s 2026 Fast Starters list. Its HelppliX platform builds AI agents and growth tools for businesses in Australia, New Zeala...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Niroj-Sri_-AI-Agents-and-Business-Growth.jpg
+Author: Daniel Nenni
+Published date: Sun, 06 Dec 2026 14:00:28 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
