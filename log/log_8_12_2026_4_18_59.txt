@@ -1,0 +1,29 @@
+Article: https://semiengineering.com/speculative-decoding-in-ai-chips/
+Title: Speculative Decoding In AI Chips
+Summary: <p>Maximizing throughput and efficiency in AI ICs.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.27.58-AM.png
+Author: Ann Mutschler
+Published date: Mon, 07 Dec 2026 08:01:49 +0000
+
+Article: https://semiengineering.com/what-happened-to-high-level-synthesis/
+Title: What Happened To High-Level Synthesis?
+Summary: <p>Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first?</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_621801039-10-7-25-scaled.jpeg?fit=2560%2C1435&ssl=1
+Author: Brian Bailey
+Published date: Mon, 07 Dec 2026 08:01:02 +0000
+
+Article: https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/
+Title: Find Your Path from Silicon to Intelligent Systems at Microelectronics US
+Summary: <p style="font-weight: 400;">It’s clear that chip design is now a critical part of system design. AI has certainly accelerated this trend. Every system now has an array of enabling silicon technolo...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Find-Your-Path-from-Silicon-to-Intelligent-Systems-at-Microelectronics-US.png
+Author: Mike Gianfagna
+Published date: Mon, 07 Dec 2026 18:00:26 +0000
+
+Article: https://tuoitre.vn/nhap-246-ti-usd-viet-nam-noi-len-thanh-cu-diem-ban-dan-cua-han-quoc-10026120712264764.htm
+Title: Nhập 24,6 tỉ USD, Việt Nam nổi lên thành cứ điểm bán dẫn của Hàn Quốc
+Summary: Việt Nam hiện chiếm hơn 14% kim ngạch xuất khẩu bán dẫn của Hàn Quốc, chỉ sau Trung Quốc và Đài Loan, trong bối cảnh các doanh nghiệp nước này mở rộng mạng lưới sản xuất tại Đông Nam Á.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/7/anh-man-hinh-2026-12-07-luc-115254-17966191885691521339492-219-0-1559-2560-crop-17966192389222013354762.png
+Author: Nghi Vũ
+Published date: Mon, 07 Dec 2026 13:20:00 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
