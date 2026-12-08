@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/
+Title: Extending Advanced Inspection and Metrology Into Front-End Process Control
+Summary: <p>Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_660575817-08-26-wafers-scaled.jpeg?fit=2560%2C1709&ssl=1
+Author: Yong Gao
+Published date: Tue, 08 Dec 2026 08:06:41 +0000
+
+Article: https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/
+Title: Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology
+Summary: <p>Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Nordson_Keeping-Pace-Adv-Packaging-fig1.webp?fit=1056%2C594&ssl=1
+Author: Ben Peecock
+Published date: Tue, 08 Dec 2026 08:04:45 +0000
+
+Article: https://semiengineering.com/photonics-qualification-faces-high-volume-test/
+Title: Photonics Qualification Faces High-Volume Test
+Summary: <p>Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-9.51.24-AM.png?fit=512%2C496&ssl=1
+Author: Gregory Haley
+Published date: Tue, 08 Dec 2026 08:03:54 +0000
+
+Article: https://semiengineering.com/new-frontiers-in-multimodal-analytics/
+Title: New Frontiers In Multimodal Analytics
+Summary: <p>Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. </p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/iStock-1441278907-11-29-23.jpeg?fit=1365%2C768&ssl=1
+Author: Laura Peters
+Published date: Tue, 08 Dec 2026 08:02:25 +0000
+
+Article: https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/
+Title: Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine
+Summary: <p>A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. </p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_514793347-05-21-24-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: Christophe Begue
+Published date: Tue, 08 Dec 2026 08:02:23 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
