@@ -1,0 +1,22 @@
+Article: https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/
+Title: PQShield Opens Early Access to PQInsight for Post-Quantum Migration
+Summary: <p>PQShield has opened early access to PQInsight, an enterprise platform that assesses where organizations rely on vulnerable cryptography, how quickly they could replace it and which systems they ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/PQInsight_-Mapping-post-quantum-migration.jpg
+Author: Daniel Nenni
+Published date: Tue, 08 Dec 2026 18:00:43 +0000
+
+Article: https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/
+Title: WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?
+Summary: <p>Choosing the wrong approach to integrating chiplets in a package can unnecessarily drive up costs through overdesign, or put schedules at risk and add respin costs if margins fall out of specifi...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Structures-in-chiplet-design-scaled.png
+Author: Don Dingee
+Published date: Tue, 08 Dec 2026 14:00:47 +0000
+
+Article: https://vnexpress.net/chip-nvidia-gop-mat-trong-nhung-san-pham-nao-5153430.html
+Title: Chip Nvidia góp mặt trong những sản phẩm nào?
+Summary: Nvidia là một trong những công ty nổi tiếng nhất thế giới với sản phẩm hiện diện trong nhiều thiết bị và công nghệ, từ ôtô đến mô hình AI.
+Thumbnail: https://i2-vnexpress.vnecdn.net/2026/12/07/20260624t002647z233179107rc2ke-9551-4275-1796644849.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aP9Kk-QY9RPdC03MzS5aSw
+Author: Thu Thảo
+Published date: Tue, 08 Dec 2026 22:00:25 +0000
+
+Completed! Added a total of 3 new news items to Firebase.

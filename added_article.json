@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Make Your Interface Work For Your AI  SoC—A 10 Step Program: Verification With Simulation",
-    "title_vietnamese": "Tối ưu hóa giao tiếp cho SoC AI của bạn - Chương trình 10 bước: Xác minh bằng mô phỏng",
-    "summary_org": "This article discusses best practices for reducing integration risk, shortening verification schedules, and improving productivity when deploying third-party interface IP in AI and heterogeneous SoC architectures. It highlights essential verification methodologies using simulation to ensure seamless integration in advanced semiconductor designs.",
-    "summary_vietnamese": "Bài viết thảo luận về các phương pháp hay nhất nhằm giảm thiểu rủi ro tích hợp, rút ngắn lịch trình xác minh và nâng cao năng suất khi triển khai IP giao diện của bên thứ ba trong kiến trúc SoC AI và dị thể. Nội dung nhấn mạnh các phương pháp xác minh thiết yếu bằng cách sử dụng mô phỏng để đảm bảo tích hợp liền mạch trong các thiết kế bán dẫn tiên tiến.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/make-your-interface-work-for-your-ai-soc-a-10-step-program-verification-with-simulation/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_621801039-10-7-25-scaled.jpeg?fit=2560%2C1435&ssl=1",
-    "author": "Synopsys",
-    "createdAt": "2026-09-23T09:01:18.548142+00:00",
-    "publishedAt": "2026-09-23T07:01:33+00:00"
-  },
-  {
-    "title_org": "EU Tech Push Boosts Ultrafast Laser Startups",
-    "title_vietnamese": "Sự thúc đẩy công nghệ của EU tạo lực đẩy cho các startup laser siêu nhanh",
-    "summary_org": "European startups specializing in ultrafast lasers are experiencing a surge in growth and funding, driven by the EU's push for technological sovereignty and upcoming initiatives like Chips Act 2.0. Companies like Litlit, RayVen Laser, and Menhir Photonics are scaling up production facilities to meet rising demands in advanced chip manufacturing, 3D packaging, and telecom infrastructure.",
-    "summary_vietnamese": "Các startup châu Âu chuyên về laser siêu nhanh đang chứng kiến sự bùng nổ về tăng trưởng và nguồn vốn, nhờ vào nỗ lực thúc đẩy tự chủ công nghệ của EU và các sáng kiến sắp tới như Chips Act 2.0. Các công ty như Litlit, RayVen Laser và Menhir Photonics đang mở rộng quy mô cơ sở sản xuất để đáp ứng nhu cầu ngày càng tăng trong lĩnh vực sản xuất chip tiên tiến, advanced packaging và cơ sở hạ tầng viễn thông.",
-    "source": "IEEE Spectrum - Semiconductors",
-    "url": "https://spectrum.ieee.org/ultrafast-lasers-europe",
-    "category": "International",
-    "isPolicy": true,
-    "thumbnail": "https://spectrum.ieee.org/media-library/a-middle-aged-man-in-a-cleanroom-suit-posing-next-to-a-robotic-arm-with-a-laser-attachment.jpg?id=67811594&width=1200&height=600&coordinates=0%2C304%2C0%2C946",
-    "author": "Rachel Berkowitz",
-    "createdAt": "2026-09-23T15:58:54.995274+00:00",
-    "publishedAt": "2026-09-23T13:00:04+00:00"
-  },
-  {
-    "title_org": "Silicon Valley, à la Française – One Year On",
-    "title_vietnamese": "Thung lũng Silicon theo phong cách Pháp – Một năm nhìn lại",
-    "summary_org": "One year after its initial publication, VSORA has proven its bold architecture as a quiet outsider making significant strides. In January 2026, the company welcomed former Altera CEO and long-time Intel veteran Sandra Rivera, validating its growth trajectory and industry thesis.",
-    "summary_vietnamese": "Một năm sau khi bài viết được đăng tải lần đầu, VSORA đã chứng minh kiến trúc táo bạo của mình dù là một cái tên lặng lẽ vươn lên. Vào tháng 1 năm 2026, công ty đã chào đón cựu CEO Altera và người có thâm niên lâu năm tại Intel là Sandra Rivera, qua đó củng cố thêm quỹ đạo tăng trưởng và nhận định về tiềm năng của hãng.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-manufacturers/vsora/373731-silicon-valley-a-la-francaise-one-year-on/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/image003-1.jpg",
-    "author": "Lauro Rizzatti",
-    "createdAt": "2026-09-23T16:00:19.990797+00:00",
-    "publishedAt": "2026-09-23T15:00:50+00:00"
-  },
-  {
     "title_org": "SEMICON West’s “Bridging design and Manufacturing with AI” Design Session Explores AI as Practical Lever Across Entire Lifecycle",
     "title_vietnamese": "Phiên thảo luận thiết kế \"Kết nối thiết kế và sản xuất bằng AI\" tại SEMICON West khám phá AI như một đòn bẩy thực tế xuyên suốt vòng đời vi mạch",
     "summary_org": "The article announces the upcoming 'Bridging Design and Manufacturing with AI' design session at SEMICON West 2026, scheduled for October 13 at the Moscone Center in San Francisco. Organized by the Electronic System Design Alliance, the full-day session will explore artificial intelligence as a practical lever across the entire semiconductor lifecycle.",
@@ -6998,5 +6956,47 @@
     "author": "Christophe Begue",
     "createdAt": "2026-12-08T09:34:26.908214+00:00",
     "publishedAt": "2026-12-08T08:02:23+00:00"
+  },
+  {
+    "title_org": "PQShield Opens Early Access to PQInsight for Post-Quantum Migration",
+    "title_vietnamese": "PQShield mở quyền truy cập sớm vào PQInsight phục vụ quá trình chuyển đổi hậu lượng tử",
+    "summary_org": "PQShield has launched early access to PQInsight, an enterprise platform designed to help organizations identify vulnerable cryptography and prioritize their migration efforts. Based in London, the company integrates system evidence with intelligence to guide businesses through post-quantum transitions. This tool helps enterprises efficiently assess replacement timelines and target critical systems first.",
+    "summary_vietnamese": "PQShield đã ra mắt quyền truy cập sớm vào PQInsight, một nền tảng doanh nghiệp được thiết kế để giúp các tổ chức xác định các hệ thống mật mã dễ bị tổn thương và ưu tiên nỗ lực chuyển đổi. Công ty có trụ sở tại Luân Đôn này tích hợp dữ liệu hệ thống với thông tin tình báo nhằm hướng dẫn các doanh nghiệp vượt qua giai đoạn chuyển đổi hậu lượng tử. Công cụ này giúp các doanh nghiệp đánh giá hiệu quả thời gian thay thế và nhắm mục tiêu vào các hệ thống quan trọng trước tiên.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/PQInsight_-Mapping-post-quantum-migration.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-08T22:58:49.714621+00:00",
+    "publishedAt": "2026-12-08T18:00:43+00:00"
+  },
+  {
+    "title_org": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
+    "title_vietnamese": "HỘI THẢO TRỰC TUYẾN: Liệu Interposer hữu cơ có đáp ứng được tốc độ 32 GT/s UCIe?",
+    "summary_org": "Choosing the wrong chiplet integration approach can increase costs or delay schedules, making packaging architecture crucial as interconnect speeds rise. Keysight EDA hosts a webinar discussing whether organic interposers can successfully support 32 GT/s UCIe standards.",
+    "summary_vietnamese": "Việc lựa chọn sai phương pháp tích hợp chiplet có thể làm tăng chi phí hoặc chậm tiến độ, khiến kiến trúc packaging trở nên vô cùng quan trọng khi tốc độ kết nối gia tăng. Keysight EDA tổ chức một buổi hội thảo trực tuyến thảo luận về việc liệu các interposer hữu cơ có thể hỗ trợ thành công chuẩn UCIe 32 GT/s hay không.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Structures-in-chiplet-design-scaled.png",
+    "author": "Don Dingee",
+    "createdAt": "2026-12-08T22:58:53.938918+00:00",
+    "publishedAt": "2026-12-08T14:00:47+00:00"
+  },
+  {
+    "title_org": "Chip Nvidia góp mặt trong những sản phẩm nào?",
+    "title_vietnamese": "",
+    "summary_org": "Nvidia là tập đoàn công nghệ hàng đầu với các dòng chip bán dẫn hiện diện trong nhiều lĩnh vực quan trọng. Sản phẩm của hãng đóng vai trò cốt lõi trong các thiết bị hiện đại từ ngành công nghiệp ôtô cho đến các mô hình trí tuệ nhân tạo (AI).",
+    "summary_vietnamese": "",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/chip-nvidia-gop-mat-trong-nhung-san-pham-nao-5153430.html",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://i2-vnexpress.vnecdn.net/2026/12/07/20260624t002647z233179107rc2ke-9551-4275-1796644849.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aP9Kk-QY9RPdC03MzS5aSw",
+    "author": "Thu Thảo",
+    "createdAt": "2026-12-08T22:59:04.094841+00:00",
+    "publishedAt": "2026-12-08T22:00:25+00:00"
   }
 ]
