@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/
+Title: Signal And Power Integrity In The Era Of AI And Chiplets
+Summary: <p>Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1661858452-08-26-scaled.jpeg?fit=2560%2C1280&ssl=1
+Author: Cadence
+Published date: Wed, 09 Dec 2026 08:03:20 +0000
+
+Article: https://semiengineering.com/rethinking-humanoid-control/
+Title: Rethinking Humanoid Control
+Summary: <p>Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms control budget</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg?fit=2560%2C1378&ssl=1
+Author: Arm
+Published date: Wed, 09 Dec 2026 08:02:43 +0000
+
+Article: https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/
+Title: Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance
+Summary: <p>How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-11.25.24-AM.png?fit=746%2C387&ssl=1
+Author: Rambus
+Published date: Wed, 09 Dec 2026 08:02:34 +0000
+
+Article: https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem/
+Title: Efficient Computer: A Data Flow Approach To Edge AI’s Energy Problem
+Summary: <p>A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-7.24.42-PM.png?fit=1076%2C996&ssl=1
+Author: Brendan Heffernan
+Published date: Wed, 09 Dec 2026 08:01:37 +0000
+
+Article: https://semiengineering.com/chimera-gpnpu-versus-simt-for-edge-inference/
+Title: Chimera GPNPU Versus SIMT For Edge Inference
+Summary: <p>Where the difference is measurable.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-9.27.56-AM.png?fit=1504%2C1950&ssl=1
+Author: Quadric.io
+Published date: Wed, 09 Dec 2026 08:01:27 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
