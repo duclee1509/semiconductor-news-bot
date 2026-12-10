@@ -1,0 +1,64 @@
+Article: https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/
+Title: The Future Of Memory: Where HBM Goes Next
+Summary: <p>cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Rambus_Where-HBM-Goes-Next-Fig2_cHBM.webp
+Author: Zachi Friedman
+Published date: Thu, 10 Dec 2026 08:08:02 +0000
+
+Article: https://semiengineering.com/closing-the-silicon-photonics-verification-gap/
+Title: Closing The Silicon Photonics Verification Gap
+Summary: <p>Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Siemens_SiPho-verification-gap-fig1-dfm-shape-recognize.jpg
+Author: Elven Huang
+Published date: Thu, 10 Dec 2026 08:06:36 +0000
+
+Article: https://semiengineering.com/a-little-ai-goes-a-long-way/
+Title: A Little AI Goes A Long Way
+Summary: <p>Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other end.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Quadric_Little-AI-Goes-Long-Way-fig1.webp
+Author: Lee Vick
+Published date: Thu, 10 Dec 2026 08:04:39 +0000
+
+Article: https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/
+Title: Scaling Data Centers Exposes An Interconnect Gap
+Summary: <p>Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, bandwidth, cost, and reliability.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/pyramidal-microLED.png
+Author: Bryon Moyer
+Published date: Thu, 10 Dec 2026 08:02:49 +0000
+
+Article: https://semiengineering.com/introduction-to-fp8-formats-part-2/
+Title: Introduction To FP8 Formats: Part 2
+Summary: <p>8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/11/Arm_Introduction-To-FP8-Formats-part2-fig1.webp?fit=2066%2C1034&ssl=1
+Author: Siyu Mou
+Published date: Thu, 10 Dec 2026 08:02:49 +0000
+
+Article: https://semiwiki.com/eda/vinci/377271-cto-interview-with-sarah-osentoski-of-vinci/
+Title: CTO Interview with Sarah Osentoski of Vinci
+Summary: <p>Sarah Osentoski is co-founder and CTO of Vinci, which is building a foundation model for physics that brings deterministic, solver-accurate simulation into modern engineering workflows. She has ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Sarahs-Continuous-Physics-Reasoning.jpg
+Author: Daniel Nenni
+Published date: Thu, 10 Dec 2026 18:00:45 +0000
+
+Article: https://semiwiki.com/artificial-intelligence/377005-the-ai-spending-boom-seen-from-inside-semiconductors/
+Title: The AI Spending Boom, Seen from Inside Semiconductors
+Summary: <p>Big Tech will spend close to a trillion dollars a year on AI infrastructure by 2027. Most of that money ends up with our industry, in GPUs, memory, networking chips and advanced packaging. The q...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/AI_Spending_Boom_Infographic.png
+Author: Admin
+Published date: Thu, 10 Dec 2026 16:00:19 +0000
+
+Article: https://semiwiki.com/ip/chipsmedia/377316-can-ai-preprocessing-improve-video-without-an-encoder-redesign/
+Title: Can AI Preprocessing Improve Video Without an Encoder Redesign?
+Summary: <p>Chips&#38;Media has unveiled Perceptual Image Enhancing, or PIE, a new intellectual property block designed to improve how compressed video looks. The company plans to let customers evaluate the...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/PIE-AI-video-preprocessing-chip.jpg
+Author: Daniel Nenni
+Published date: Thu, 10 Dec 2026 14:00:29 +0000
+
+Article: https://tuoitre.vn/singapore-dat-tham-vong-tro-thanh-cuong-quoc-nganh-cong-nghiep-ban-dan-toan-cau-100260925162435135.htm
+Title: Singapore đặt tham vọng trở thành cường quốc ngành công nghiệp bán dẫn toàn cầu
+Summary: Một quốc gia không có tài nguyên khoáng sản, diện tích khiêm tốn, song Singapore từ lâu đã đóng vai trò quan trọng trong chuỗi cung ứng vi mạch toàn cầu khi chiếm khoảng 1/10 sản lượng chip và cung...
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/9/25/ban-dan-1790327825801890737422-685-442-1353-1719-crop-17903293500511621015502.jpg
+Author: Ngọc Hiển
+Published date: Fri, 25 Sep 2026 16:40:00 +0000
+
+Completed! Added a total of 9 new news items to Firebase.
