@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/moving-compute-to-the-data/
+Title: Moving Compute To The Data
+Summary: <p>Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abound.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Fig_1_Near_data_processing_spans_the_entire_compute_memory_hierarchy.jpg
+Author: Liz Allan
+Published date: Wed, 09 Dec 2026 08:10:36 +0000
+
+Article: https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/
+Title: Signal And Power Integrity In The Era Of AI And Chiplets
+Summary: <p>Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1661858452-08-26-scaled.jpeg?fit=2560%2C1280&ssl=1
+Author: Cadence
+Published date: Wed, 09 Dec 2026 08:03:20 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/globalfoundries/376989-fefet-based-time-domain-in-memory-computing-achieves-1887-tops-w-in-28nm-cmos/
+Title: FeFET-based time-domain in-memory computing achieves 1,887 TOPS/W in 28nm CMOS
+Summary: <p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/FeFET-Time-Domain-Computing-at-1887-TOPS_W.jpg
+Author: Admin
+Published date: Wed, 09 Dec 2026 18:00:08 +0000
+
+Article: https://semiwiki.com/eda/pdf-solutions/377112-cto-interview-with-said-akar-of-pdf-solutions/
+Title: CTO Interview with Said Akar of PDF Solutions
+Summary: <p>Said Akar, joined the PDF Solutions executive management team in 2003 when his company, IDS Software Systems Inc. (IDS) was acquired. IDS, much like PDF’s early solutions, provided yield managem...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/AI-for-Semiconductor-Manufacturing.jpg
+Author: Daniel Nenni
+Published date: Wed, 09 Dec 2026 16:00:17 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/377171-nanometer-precision-at-production-speed/
+Title: Nanometer Precision at Production Speed
+Summary: <p><strong><em>By Dev Gulati. </em></strong><br />
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Nanometer-Piezo-Positioning-for-Wafer-Metrology-1.jpg
+Author: Admin
+Published date: Wed, 09 Dec 2026 14:00:32 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
