@@ -1,0 +1,15 @@
+Article: https://semiengineering.com/chip-industry-week-in-review-167/
+Title: Chip Industry Week In Review
+Summary: <p>Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photo...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_2043350125-08-26-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: The SE Staff
+Published date: Fri, 11 Dec 2026 08:01:36 +0000
+
+Article: https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/
+Title: From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow
+Summary: <p>Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2017/05/semi_fb_thumb.jpg?fit=250%2C250&ssl=1
+Author: Siemens EDA
+Published date: Fri, 11 Dec 2026 08:01:00 +0000
+
+Completed! Added a total of 1 new news items to Firebase.
