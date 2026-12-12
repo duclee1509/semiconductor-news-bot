@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/
+Title: Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race
+Summary: <p>An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Movin...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Semiconductor-Packaging-Is-Becoming-a-Bigger-Part-of-the-Chip-Innovation-Race.jpg
+Author: Daniel Nenni
+Published date: Fri, 11 Dec 2026 16:00:55 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/
+Title: Panther Lake: Intel’s First Chip on 18A
+Summary: <p>A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Panther-Lake-processor-reveal.jpg
+Author: Daniel Nenni
+Published date: Fri, 11 Dec 2026 14:00:26 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Giáo dục nghề nghiệp thêm nghề AI, bán dẫn, UAV, đường sắt tốc độ cao",
-    "title_vietnamese": "",
-    "summary_org": "Giáo dục nghề nghiệp đang bổ sung các ngành nghề công nghệ cao trọng điểm như Trí tuệ nhân tạo (AI), vi mạch bán dẫn, robot và lái tàu cao tốc. Động thái này nhằm đáp ứng nhu cầu nhân lực chất lượng cao cho thị trường lao động trong giai đoạn phát triển mới.",
-    "summary_vietnamese": "",
-    "source": "Báo Tuổi Trẻ",
-    "url": "https://tuoitre.vn/giao-duc-nghe-nghiep-them-nghe-ai-ban-dan-uav-duong-sat-toc-do-cao-100260927104606119.htm",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/9/27/robot-dao-tao-nghe-179048061123966965441-65-0-869-1536-crop-17904806891821226283240.png",
-    "author": "Trọng Nhân",
-    "createdAt": "2026-09-27T09:45:59.497762+00:00",
-    "publishedAt": "2026-09-27T11:13:00+00:00"
-  },
-  {
-    "title_org": "CEO Interview with Dr. Stefan Pastine of Thintronics",
-    "title_vietnamese": "Phỏng vấn CEO: Tiến sĩ Stefan Pastine từ Thintronics",
-    "summary_org": "Dr. Stefan Pastine is an accomplished American chemist and entrepreneur who previously founded Connora Technologies, a pioneer in recyclable epoxy thermoset technology. Connora was successfully acquired by Aditya Birla Chemicals in 2019, paving the way for his subsequent ventures.",
-    "summary_vietnamese": "Tiến sĩ Stefan Pastine là một nhà hóa học và doanh nhân người Mỹ tài năng, người từng sáng lập Connora Technologies, công ty tiên phong trong công nghệ nhựa nhiệt rắn epoxy có thể tái chế. Connora đã được Aditya Birla Chemicals mua lại thành công vào năm 2019, tạo tiền đề cho các dự án tiếp theo của ông.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/ceo-interviews/373713-ceo-interview-with-dr-stefan-pastine-of-thintronics/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/Stefan-Pastine.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-09-27T16:17:01.338108+00:00",
-    "publishedAt": "2026-09-27T15:00:39+00:00"
-  },
-  {
     "title_org": "CEO Interview With Nick Kurayev of ScienceSoft",
     "title_vietnamese": "Phỏng vấn CEO Nick Kurayev của ScienceSoft",
     "summary_org": "This article features an interview with Nick Kurayev, the CEO of ScienceSoft, an AI transformation and software development company established in 1989. The company specializes in delivering AI software solutions and supporting AI hardware implementation for regulated industries like healthcare, insurance, and investment.",
@@ -6998,5 +6970,33 @@
     "author": "Siemens EDA",
     "createdAt": "2026-12-11T09:57:32.925436+00:00",
     "publishedAt": "2026-12-11T08:01:00+00:00"
+  },
+  {
+    "title_org": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
+    "title_vietnamese": "Đóng gói bán dẫn đang trở thành một phần quan trọng hơn trong cuộc đua đổi mới chip",
+    "summary_org": "While shrinking transistors enhances compute engines, advanced semiconductor packaging like moving memory closer and providing wider connections is crucial for determining how efficiently AI accelerators utilize data. Packaging is now taking center stage in the semiconductor innovation race.",
+    "summary_vietnamese": "Trong khi việc thu nhỏ transistor giúp cải thiện cỗ máy tính toán, các công nghệ packaging tiên tiến như đặt bộ nhớ lại gần hơn và mở rộng kết nối đóng vai trò cốt lõi trong việc tối ưu hóa hiệu suất xử lý dữ liệu của các bộ tăng tốc AI. Đang dần trở thành tâm điểm trong cuộc đua đổi mới chất bán dẫn.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Semiconductor-Packaging-Is-Becoming-a-Bigger-Part-of-the-Chip-Innovation-Race.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-12T04:59:53.950775+00:00",
+    "publishedAt": "2026-12-11T16:00:55+00:00"
+  },
+  {
+    "title_org": "Panther Lake: Intel’s First Chip on 18A",
+    "title_vietnamese": "Panther Lake: Con chip đầu tiên của Intel trên tiến trình 18A",
+    "summary_org": "Intel Technology’s documentary 'The Making of Panther Lake' chronicles the journey of the company's upcoming Intel Core Ultra Series 3 processor. The film follows the chip from initial product planning through to its first customer shipment, featuring interviews recorded starting in 2025.",
+    "summary_vietnamese": "Bộ phim tài liệu 'The Making of Panther Lake' của Intel Technology ghi lại hành trình phát triển dòng vi xử lý Intel Core Ultra Series 3 sắp ra mắt của hãng. Phim theo dõi con chip từ giai đoạn lập kế hoạch sản phẩm cho đến đợt giao hàng đầu tiên cho khách hàng, với các cuộc phỏng vấn được ghi hình từ năm 2025.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Panther-Lake-processor-reveal.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-12T04:59:58.024732+00:00",
+    "publishedAt": "2026-12-11T14:00:26+00:00"
   }
 ]
