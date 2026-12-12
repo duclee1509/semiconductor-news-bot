@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "CEO Interview With Nick Kurayev of ScienceSoft",
-    "title_vietnamese": "Phỏng vấn CEO Nick Kurayev của ScienceSoft",
-    "summary_org": "This article features an interview with Nick Kurayev, the CEO of ScienceSoft, an AI transformation and software development company established in 1989. The company specializes in delivering AI software solutions and supporting AI hardware implementation for regulated industries like healthcare, insurance, and investment.",
-    "summary_vietnamese": "Bài viết này đề cập đến cuộc phỏng vấn với Nick Kurayev, CEO của ScienceSoft, một công ty phát triển phần mềm và chuyển đổi AI được thành lập từ năm 1989. Công ty chuyên cung cấp các giải pháp phần mềm AI và hỗ trợ triển khai phần cứng AI cho các ngành công nghiệp được quản lý chặt chẽ như y tế, bảo hiểm và đầu tư.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/ceo-interviews/374075-ceo-interview-with-nick-kurayev-of-sciencesoft/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/CEO-Interview-With-Nick-Kurayev-of-ScienceSoft.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-09-27T16:17:36.747564+00:00",
-    "publishedAt": "2026-09-27T13:00:37+00:00"
-  },
-  {
     "title_org": "PDF Solutions CONNECT, the Premier Event for Semiconductor Analytics and AI, October 15 and 16 in San Francisco",
     "title_vietnamese": "PDF Solutions CONNECT, sự kiện hàng đầu về Phân tích và AI trong ngành bán dẫn, diễn ra vào ngày 15 và 16 tháng 10 tại San Francisco",
     "summary_org": "PDF Solutions will host the CONNECT event on October 15 and 16, 2026, in San Francisco, focusing on semiconductor analytics and AI. The event is scheduled right after SEMICON WEST 2026 near the Moscone Center, offering a key networking opportunity for leading semiconductor and equipment companies.",
@@ -6998,5 +6984,19 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-12T04:59:58.024732+00:00",
     "publishedAt": "2026-12-11T14:00:26+00:00"
+  },
+  {
+    "title_org": "Chip Industry Week In Review",
+    "title_vietnamese": "Điểm tin tuần ngành công nghiệp vi mạch",
+    "summary_org": "This week's review covers major advancements in semiconductor technology, including next-gen TCAD, Intel's 14A progress, SiC expansion, and low-temp hybrid bonding. It also highlights growing scrutiny on Nvidia, substrate capacity expansions, photonics investments, and record chip equipment sales.",
+    "summary_vietnamese": "Bản tin tuần này điểm lại những bước tiến lớn trong công nghệ bán dẫn, bao gồm TCAD thế hệ mới, tiến độ tiến trình 14A của Intel, việc mở rộng sản xuất SiC và kỹ thuật bonding lai nhiệt độ thấp. Ngoài ra, bản tin cũng đề cập đến sự soi xét ngày càng tăng đối với Nvidia, việc mở rộng năng lực sản xuất substrate, các khoản đầu tư vào quang tử (photonics) và doanh số thiết bị chip đạt mức kỷ lục.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/chip-industry-week-in-review-167/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_2043350125-08-26-scaled.jpeg",
+    "author": "The SE Staff",
+    "createdAt": "2026-12-12T23:38:02.977818+00:00",
+    "publishedAt": "2026-12-11T08:01:36+00:00"
   }
 ]
