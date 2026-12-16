@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/
+Title: Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)
+Summary: <p>Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memo...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 14 Dec 2026 21:36:42 +0000
+
+Article: https://semiwiki.com/events/377500-iedm-2026-highlights-in-advanced-logic-memory-and-3d-integration/
+Title: IEDM 2026 Highlights in Advanced Logic, Memory, and 3D Integration
+Summary: <p>The 72nd International Electron Devices Meeting accepted 275 of a record 931 submissions, plus one late-news paper, across 42 sessions. The December 14 press briefing highlighted research on log...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/IEDM-2026_-Logic-memory-and-3D-integration.jpg
+Author: Daniel Nenni
+Published date: Wed, 16 Dec 2026 18:00:42 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/377291-what-do-the-typical-or-maximum-network-switch-power-consumption-figures-actually-mean-in-reality/
+Title: What do the ‘typical’ or ‘maximum’ network switch power consumption figures actually mean in reality?
+Summary: <p>In a data center, network hardware accounts for around 10% of total power consumption. When hyperscalers source data center switches, one of the key things they look at is the power consumption-...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/switch-power-figures.jpg
+Author: Piyush Bag
+Published date: Wed, 16 Dec 2026 16:00:59 +0000
+
+Article: https://semiwiki.com/eda/synopsys/377394-synopsys-sentaurus-ii-links-transistor-physics-with-package-simulation/
+Title: Synopsys Sentaurus II Links Transistor Physics With Package Simulation
+Summary: <p>Synopsys announced Sentaurus II on December 10, pairing its semiconductor process and device simulators with Ansys multiphysics analysis, GPU acceleration, and AI-assisted workflows. The technol...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Sentaurus-II_-Multiphysics-from-device-to-package-1.jpg
+Author: Daniel Nenni
+Published date: Wed, 16 Dec 2026 14:00:22 +0000
+
+Article: https://tuoitre.vn/bang-oregon-my-mang-sang-kien-ban-dan-hon-160-trieu-usd-den-tphcm-10026121617235713.htm
+Title: Bang Oregon, Mỹ mang sáng kiến bán dẫn hơn 160 triệu USD đến TP.HCM
+Summary: Bang Oregon (Mỹ) muốn kết nối trường đại học, doanh nghiệp TP.HCM để phát triển nhân lực và hệ sinh thái bán dẫn từ khoản tài trợ hơn 160 triệu USD.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/truong-minh-huy-vu-16122026-edit-1797418769443829856409-63-0-1403-2560-crop-17974188727741288245831.jpg
+Author: Thanh Hiệp
+Published date: Wed, 16 Dec 2026 17:55:00 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
