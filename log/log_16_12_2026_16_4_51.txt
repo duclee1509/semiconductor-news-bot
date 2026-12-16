@@ -1,0 +1,57 @@
+Article: https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/
+Title: Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash
+Summary: <p>Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/imec_Z-pitch-scaling-3D-NAND-fig1.jpg?fit=919%2C634&ssl=1
+Author: Imec
+Published date: Wed, 16 Dec 2026 08:01:28 +0000
+
+Article: https://semiengineering.com/blog-review-dec-16-3/
+Title: Blog Review: Dec. 16
+Summary: <p>ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/01/AdobeStock_196160897-car-Jan-2026-scaled.jpeg?fit=2560%2C1945&ssl=1
+Author: Jesse Allen
+Published date: Wed, 16 Dec 2026 08:01:20 +0000
+
+Article: https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/
+Title: Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)
+Summary: <p>Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memo...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 14 Dec 2026 21:36:42 +0000
+
+Article: https://semiwiki.com/eda/siemens-eda/377277-building-confidence-in-parasitic-extraction-through-netlist-verification/
+Title: Building confidence in parasitic extraction through netlist verification
+Summary: <p>An extraction run has finished, and the parasitic netlist is ready for simulation. But how do you know the data is ready to trust? A file that loads successfully can still contain connectivity i...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Parasitic-netlist-verification-workflow.jpg
+Author: Admin
+Published date: Tue, 15 Dec 2026 18:00:49 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/377550-how-tsmc-boosted-2-nm-sram-cell-current-by-7-without-sacrificing-yield/
+Title: How TSMC Boosted 2 nm SRAM Cell Current by 7% Without Sacrificing Yield
+Summary: <p>At IEDM 2026, TSMC reported that it raised the maximum operating voltage of its 2 nm nanosheet SRAM by more than 100 mV and increased bitcell current by 7%. In paper 3-4, YuKuan Lin and colleagu...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/TSMC-expands-the-2-nm-SRAM-window.jpg
+Author: Daniel Nenni
+Published date: Tue, 15 Dec 2026 18:00:03 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/377363-the-places-where-silicon-valley-was-born-then-and-now/
+Title: The Places Where Silicon Valley Was Born: Then and Now
+Summary: <p><strong>Part 1: From Shockley to Fairchild</strong></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2027/01/13.-Fairchild-vintage-photos-interior.jpg
+Author: Sunil Mehta
+Published date: Tue, 15 Dec 2026 16:00:31 +0000
+
+Article: https://vnexpress.net/nvidia-huong-dan-cach-doc-ten-cong-ty-5156525.html
+Title: Nvidia hướng dẫn cách đọc tên công ty
+Summary: Hãng chip lớn nhất thế giới Nvidia cho biết tên công ty phải được phát âm là "en-VID-ee-uh" thay vì "nuh-VID-ee-uh".
+Thumbnail: https://i2-vnexpress.vnecdn.net/2026/12/15/dsc02217jpg-1797335031-8561-1797335335.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jeKc4s09pdWuS1_JX386ZQ
+Author: Thu Thảo
+Published date: Wed, 16 Dec 2026 01:00:00 +0000
+
+Article: https://tuoitre.vn/nganh-ban-dan-viet-nam-dung-de-doanh-nghiep-nho-ket-ngoai-cong-nha-may-100261212191903274.htm
+Title: Ngành bán dẫn Việt Nam: Đừng để doanh nghiệp nhỏ kẹt ngoài cổng nhà máy
+Summary: Thiếu vốn cho khâu đo kiểm, chạy thử khiến doanh nghiệp nhỏ khó trở thành nhà cung ứng cho các nhà máy bán dẫn. Chính sách cần chia sẻ rủi ro ngay từ lần thử đầu tiên.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/12/chip-2-17970767023931434123076-43-0-502-877-crop-1797078546473699050700.png
+Author: Đào Trung Thành
+Published date: Wed, 16 Dec 2026 08:46:00 +0000
+
+Completed! Added a total of 7 new news items to Firebase.
