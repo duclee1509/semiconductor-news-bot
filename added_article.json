@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Memory At The Edge: Non-Volatile Memory Challenges And Requirements For Humanoid Robots",
-    "title_vietnamese": "Bộ nhớ tại biên: Thách thức và yêu cầu đối với bộ nhớ không bay hơi trong robot hình người",
-    "summary_org": "Distributed non-volatile memory (NVM) plays a crucial role in humanoid robots by supporting high-endurance telemetry logging, functional safety, and time-sensitive networking. These capabilities are essential in edge computing environments where system resilience and reliability are critical.",
-    "summary_vietnamese": "Bộ nhớ không bay hơi (NVM) phân tán đóng vai trò quan trọng trong robot hình người bằng cách hỗ trợ ghi nhận dữ liệu từ xa có độ bền cao, an toàn chức năng và mạng nhạy cảm thời gian. Các tính năng này là thiết yếu trong môi trường điện toán biên, nơi tính kiên cường và độ tin cậy của hệ thống đóng vai trò quyết định.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/memory-at-the-edge-non-volatile-memory-challenges-and-requirements-for-humanoid-robots/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Infineon_NVM-for-humanoid-robots-fig3.webp",
-    "author": "Karthik Rangarajan",
-    "createdAt": "2026-10-01T10:40:24.444995+00:00",
-    "publishedAt": "2026-10-01T07:08:12+00:00"
-  },
-  {
     "title_org": "Open Security Foundations Are Only The Beginning: Deploying Caliptra Hardware in Production",
     "title_vietnamese": "Nền tảng bảo mật mở mới chỉ là khởi điểm: Triển khai phần cứng Caliptra vào sản xuất",
     "summary_org": "Roots of trust are evolving to take on a broader and more critical role as platform security orchestrators in modern semiconductor designs. This article discusses the transition of open security foundations, specifically deploying Caliptra hardware into production environments.",
@@ -6998,5 +6984,19 @@
     "author": "Thanh Hiệp",
     "createdAt": "2026-12-16T20:43:30.359201+00:00",
     "publishedAt": "2026-12-16T17:55:00+00:00"
+  },
+  {
+    "title_org": "Hai quốc gia hút Intel và bài học cho Việt Nam trong cuộc đua bán dẫn",
+    "title_vietnamese": "",
+    "summary_org": "Bài viết phân tích bài học từ Malaysia và Costa Rica trong việc thu hút tập đoàn Intel và chuỗi cung ứng bán dẫn toàn cầu. Kết quả cho thấy các ưu đãi thuế hay đất sạch mới chỉ là điều kiện cần để cạnh tranh trong ngành công nghiệp bán dẫn.",
+    "summary_vietnamese": "",
+    "source": "Báo Tuổi Trẻ",
+    "url": "https://tuoitre.vn/hai-quoc-gia-hut-intel-va-bai-hoc-cho-viet-nam-trong-cuoc-dua-ban-dan-100261206084504208.htm",
+    "category": "VietNam",
+    "isPolicy": true,
+    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/6/cover-intel-reuters-17965209235271655541990-0-0-1340-2560-crop-1796530821367570897036.jpg",
+    "author": "Trường Sơn",
+    "createdAt": "2026-12-17T04:25:32.814790+00:00",
+    "publishedAt": "2026-12-17T08:14:00+00:00"
   }
 ]
