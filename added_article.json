@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Open Security Foundations Are Only The Beginning: Deploying Caliptra Hardware in Production",
-    "title_vietnamese": "Nền tảng bảo mật mở mới chỉ là khởi điểm: Triển khai phần cứng Caliptra vào sản xuất",
-    "summary_org": "Roots of trust are evolving to take on a broader and more critical role as platform security orchestrators in modern semiconductor designs. This article discusses the transition of open security foundations, specifically deploying Caliptra hardware into production environments.",
-    "summary_vietnamese": "Các gốc tin cậy (Roots of trust) đang phát triển để đảm nhận vai trò rộng lớn và quan trọng hơn với tư cách là các bộ điều phối bảo mật nền tảng trong thiết kế bán dẫn hiện đại. Bài viết thảo luận về quá trình chuyển đổi của các nền tảng bảo mật mở, cụ thể là việc triển khai phần cứng Caliptra vào môi trường sản xuất.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/open-security-foundations-are-only-the-beginning-deploying-caliptra-hardware-in-production/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/09/Rambus_Open-Security-Deploying-Caliptra-fig1.webp",
-    "author": "Vincent van der Leest",
-    "createdAt": "2026-10-01T10:40:28.170356+00:00",
-    "publishedAt": "2026-10-01T07:07:44+00:00"
-  },
-  {
-    "title_org": "Triển lãm bán dẫn 2026: Kết nối doanh nghiệp Việt và chuỗi cung ứng toàn cầu",
-    "title_vietnamese": "",
-    "summary_org": "SEMI Expo Vietnam 2026 sẽ diễn ra từ ngày 3-4/12 tại Thành phố Hồ Chí Minh. Sự kiện này được kỳ vọng đóng vai trò là cầu nối quan trọng giúp các doanh nghiệp Việt Nam kết nối sâu hơn với hệ sinh thái và chuỗi cung ứng bán dẫn toàn cầu.",
-    "summary_vietnamese": "",
-    "source": "Báo Chính phủ ",
-    "url": "https://baochinhphu.vn/trien-lam-ban-dan-2026-ket-noi-doanh-nghiep-viet-va-chuoi-cung-ung-toan-cau-102261001140852959.htm",
-    "category": "VietNam",
-    "isPolicy": false,
-    "thumbnail": "https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/10/1/screenshot-2026-10-01-140431-179083829249264923709-22-0-486-742-crop-1790838297601630793939.png",
-    "author": "media.chinhphu.vn",
-    "createdAt": "2026-10-01T10:40:42.155653+00:00",
-    "publishedAt": "2026-10-01T14:57:00+00:00"
-  },
-  {
-    "title_org": "TSMC’s AI Design Kit: Bringing Agentic AI Into Chip Design",
-    "title_vietnamese": "Bộ công cụ thiết kế AI của TSMC: Đưa AI tự trị vào thiết kế vi mạch",
-    "summary_org": "TSMC is introducing an AI Design Kit (ADK) to integrate its semiconductor manufacturing expertise with artificial intelligence tools. This foundation helps AI agents optimize chip designs for performance, power, and area targets while reducing manual intervention.",
-    "summary_vietnamese": "TSMC đang giới thiệu Bộ công cụ thiết kế AI (ADK) nhằm tích hợp chuyên môn sản xuất bán dẫn của mình với các công cụ trí tuệ nhân tạo. Nền tảng này giúp các tác nhân AI tối ưu hóa thiết kế vi mạch nhằm đạt các mục tiêu về hiệu năng, công suất và diện tích (PPA) với ít sự can thiệp thủ công hơn.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/374098-tsmcs-ai-design-kit-bringing-agentic-ai-into-chip-design/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/TSMCs-AI-Design-Kit-Bringing-Agentic-AI-Into-Chip-Design-1200x675.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-01T17:54:26.046671+00:00",
-    "publishedAt": "2026-10-01T17:00:24+00:00"
-  },
-  {
     "title_org": "OpenAI and Synopsys Announce GPT-Synopsys: Why AI-Powered Chip Design Matters",
     "title_vietnamese": "OpenAI và Synopsys công bố GPT-Synopsys: Lý do thiết kế vi mạch tích hợp AI đóng vai trò quan trọng",
     "summary_org": "OpenAI and Synopsys have announced a multiyear partnership to develop GPT-Synopsys, a specialized AI model for semiconductor design. This collaboration combines OpenAI's frontier models with Synopsys' EDA software and engineering expertise to assist engineers in chip design.",
@@ -6998,5 +6956,47 @@
     "author": "Trường Sơn",
     "createdAt": "2026-12-17T04:25:32.814790+00:00",
     "publishedAt": "2026-12-17T08:14:00+00:00"
+  },
+  {
+    "title_org": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+    "title_vietnamese": "Phả hệ kỹ thuật số của một chất bán dẫn: Từ tọa độ Wafer X,Y đến Substrate Panel X,Y",
+    "summary_org": "This article discusses the importance of using a unique 2D ID to trace a finished semiconductor device back to its complete manufacturing history. By linking test results to specific coordinates on a wafer and substrate panel, manufacturers can achieve end-to-end digital genealogy.",
+    "summary_vietnamese": "Bài viết thảo luận về tầm quan trọng của việc sử dụng mã ID 2D độc nhất để truy xuất nguồn gốc lịch sử sản xuất hoàn chỉnh của một thiết bị bán dẫn thành phẩm. Bằng cách liên kết kết quả kiểm tra với các tọa độ cụ thể trên wafer và substrate panel, các nhà sản xuất có thể đạt được phả hệ kỹ thuật số từ đầu đến cuối.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/wafer-06-26-AdobeStock_569552758-scaled.jpeg",
+    "author": "Gerard John",
+    "createdAt": "2026-12-17T14:49:59.450707+00:00",
+    "publishedAt": "2026-12-17T08:06:08+00:00"
+  },
+  {
+    "title_org": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+    "title_vietnamese": "Sentaurus II: TCAD đa tỷ lệ, đa vật lý, điều khiển bởi AI từ Silicon đến Hệ thống",
+    "summary_org": "Sentaurus II combines GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis. It is designed to expand design space exploration, accelerate process development, and co-optimize device and package performance from silicon to systems.",
+    "summary_vietnamese": "Sentaurus II kết hợp mô phỏng TCAD tăng tốc bằng GPU, quy trình làm việc điều khiển bởi AI và phân tích đa vật lý đa tỷ lệ. Công nghệ này được thiết kế để mở rộng việc khám phá không gian thiết kế, đẩy nhanh quá trình phát triển quy trình và đồng tối ưu hóa hiệu suất linh kiện và packaging từ silicon đến hệ thống.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-9.47.25-AM.png?fit=1802%2C532&ssl=1",
+    "author": "Synopsys",
+    "createdAt": "2026-12-17T14:50:21.716990+00:00",
+    "publishedAt": "2026-12-17T08:01:54+00:00"
+  },
+  {
+    "title_org": "Could Hardwired Hardware Pause Frontier AI Development?",
+    "title_vietnamese": "Liệu phần cứng đóng cứng (Hardwired) có thể tạm dừng sự phát triển của AI thế hệ mới?",
+    "summary_org": "A group of researchers from UC Berkeley has proposed a hardwired pause on frontier AI development by controlling, tracking, and limiting the production of chips capable of training massive models. While the plan focuses on restricting training-capable silicon and replacing existing stocks with inference-only chips, it faces significant political, technical, and enforcement challenges.",
+    "summary_vietnamese": "Một nhóm các nhà nghiên cứu từ Đại học UC Berkeley đã đề xuất giải pháp tạm dừng phát triển AI thế hệ mới thông qua việc kiểm soát, theo dõi và hạn chế sản xuất các loại chip có khả năng huấn luyện các mô hình lớn. Mặc dù kế hoạch này tập trung vào việc hạn chế phần cứng huấn luyện và thay thế nguồn dự trữ hiện có bằng các con chip chỉ chuyên dùng để chạy mô hình (inference-only), nó vẫn phải đối mặt với những thách thức lớn về chính trị, kỹ thuật và thực thi.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://spectrum.ieee.org/media-library/could-hardware-hardwire-a-pause-on-frontier-ai.jpg?id=68770359&width=1200&height=600&coordinates=0%2C302%2C0%2C531",
+    "author": "Jackie Snow",
+    "createdAt": "2026-12-17T14:50:31.886857+00:00",
+    "publishedAt": "2026-12-17T14:00:01+00:00"
   }
 ]
