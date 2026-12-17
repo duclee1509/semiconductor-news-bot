@@ -1,0 +1,57 @@
+Article: https://semiengineering.com/high-na-euv-up-in-stitches/
+Title: High-NA EUV: Up In Stitches
+Summary: <p>New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Synopsys_High-NA-EUV-Up-in-Stitches-fig1.webp
+Author: Al Blais
+Published date: Thu, 17 Dec 2026 08:07:26 +0000
+
+Article: https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/
+Title: Breaking The Memory Wall: How HBM Powers AI Data Centers
+Summary: <p>AI workloads are pushing system performance limits, making memory bandwidth a bottleneck.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_224616096-data-center-03-09-22-1-scaled.jpeg?fit=2560%2C1416&ssl=1
+Author: Xiaohuan Fu
+Published date: Thu, 17 Dec 2026 08:03:18 +0000
+
+Article: https://semiengineering.com/does-photonics-have-a-moores-law/
+Title: Does Photonics Have a Moore’s Law?
+Summary: <p>Electronics has scaled feature sizes. What can photonics scale?</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_482095378-08-06-24.jpeg?fit=1200%2C672&ssl=1
+Author: Bryon Moyer
+Published date: Thu, 17 Dec 2026 08:02:12 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/teradyne/375899-optical-testing-becomes-critical-to-scaling-ai-infrastructure/
+Title: Scaling Optical Interconnects: The Production Test Challenge
+Summary: <p>AI infrastructure depends on moving data between accelerators, memory and switches. As those connections demand more bandwidth, their power consumption becomes an increasingly important constrai...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/Optical-Testing-for-AI-Scale.jpg
+Author: Daniel Nenni
+Published date: Thu, 17 Dec 2026 18:00:49 +0000
+
+Article: https://semiwiki.com/eda/377577-cto-interview-with-wuxi-li-of-agentrys/
+Title: CTO Interview with Wuxi Li of Agentrys
+Summary: <p>Dr. Wuxi Li is a founding member of Agentrys. His career has focused on EDA, designing optimization algorithms and building large-scale systems for chip implementation.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Agentrys-CTO-Interview-Wuxi-Li.jpg
+Author: Daniel Nenni
+Published date: Thu, 17 Dec 2026 18:00:11 +0000
+
+Article: https://semiwiki.com/eda/undo/377429-what-ai-means-for-chip-design-before-the-first-silicon/
+Title: What AI Means for Chip Design Before the First Silicon
+Summary: <p>In SemiWiki’s panel on whether AI is ready to transform pre-silicon modeling, engineers and toolmakers described how they are using it to build and test virtual representations of chips before f...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Pre-silicon-AI-modeling.jpg
+Author: Daniel Nenni
+Published date: Thu, 17 Dec 2026 16:00:11 +0000
+
+Article: https://semiwiki.com/eda/376871-two-models-one-blind-spot/
+Title: Two Models One Blind Spot
+Summary: <p><em>Why two AI models agreeing on a verification summary is not yet evidence that the claim was checked</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/11/AI-Consensus-Meets-Human-Evidence-Review.jpg
+Author: Andreas Ehstand
+Published date: Thu, 17 Dec 2026 14:00:31 +0000
+
+Article: https://baochinhphu.vn/trien-lam-ban-dan-2026-ket-noi-doanh-nghiep-viet-va-chuoi-cung-ung-toan-cau-102261001140852959.htm
+Title: Triển lãm bán dẫn 2026: Kết nối doanh nghiệp Việt và chuỗi cung ứng toàn cầu
+Summary: (Chinhphu.vn) - SEMI Expo Vietnam 2026, diễn ra từ ngày 3-4/12 tại Thành phố Hồ Chí Minh, được kỳ vọng trở thành cầu nối giữa doanh nghiệp Việt Nam với hệ sinh thái bán dẫn.
+Thumbnail: https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/10/1/screenshot-2026-10-01-140431-179083829249264923709-22-0-486-742-crop-1790838297601630793939.png
+Author: media.chinhphu.vn
+Published date: Thu, 01 Oct 2026 14:57:00 +0000
+
+Completed! Added a total of 7 new news items to Firebase.
