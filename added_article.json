@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Formal Automotive Security Analysis Of CAN XL  (Georgia Tech, QCRI, Purdue)",
-    "title_vietnamese": "Phân tích bảo mật chính thức về CAN XL (Georgia Tech, QCRI, Purdue)",
-    "summary_org": "Researchers from Georgia Tech, QCRI, and Purdue University published a technical paper titled 'A Formal Security Analysis of CAN XL.' The study examines security vulnerabilities in the next-generation Controller Area Network (CAN XL) as modern vehicles integrate advanced components like cameras, LiDARs, and AI. This research highlights critical security challenges that need to be addressed in upcoming automotive communication architectures.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Georgia Tech, QCRI và Đại học Purdue đã công bố một bài báo kỹ thuật mang tên 'Phân tích bảo mật chính thức về CAN XL'. Nghiên cứu này kiểm tra các lỗ hổng bảo mật trong mạng lưới giao tiếp vùng điều khiển thế hệ mới (CAN XL) khi các phương tiện hiện đại tích hợp thêm các linh kiện tiên tiến như camera, LiDAR và AI. Nghiên cứu này nhấn mạnh những thách thức bảo mật quan trọng cần được giải quyết trong các kiến trúc truyền thông ô tô sắp tới.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/formal-analysis-uncovers-security-flaws-in-can-xl-georgia-tech-qcri-purdue/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_58591465-Car-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-02T23:31:19.384965+00:00",
-    "publishedAt": "2026-10-02T19:05:52+00:00"
-  },
-  {
-    "title_org": "Sinh viên ở TP HCM có thể nhận hỗ trợ tới 7 triệu đồng/tháng",
-    "title_vietnamese": "",
-    "summary_org": "TP.HCM đề xuất chính sách hỗ trợ tài chính hấp dẫn dành cho sinh viên và học viên theo học các ngành công nghệ cao như AI và bán dẫn. Mức hỗ trợ học phí dự kiến từ 3,2 đến 7 triệu đồng mỗi tháng nhằm thu hút nguồn nhân lực chất lượng cao. Chính sách này áp dụng cho cả hệ đại học và học nghề.",
-    "summary_vietnamese": "",
-    "source": "VnExpress",
-    "url": "https://vnexpress.net/sinh-vien-o-tp-hcm-co-the-nhan-ho-tro-toi-7-trieu-dong-thang-5127894.html",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://i2-vnexpress.vnecdn.net/2026/10/03/233a9306-1790992346-3575-1790992433.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ObWksmGcAy_IlC_vEN870Q",
-    "author": "Lê Tuyết",
-    "createdAt": "2026-10-03T09:36:52.396752+00:00",
-    "publishedAt": "2026-10-03T04:05:55+00:00"
-  },
-  {
     "title_org": "AI-EDA Agents Can Prove Their Value",
     "title_vietnamese": "Các tác nhân AI-EDA có thể chứng minh giá trị thực tế của mình",
     "summary_org": "AI is entering semiconductor engineering through various approaches, ranging from broad agentic design environments to targeted solutions for specific bottlenecks like timing closure. Before EDA becomes fully AI-native, these focused agents have a crucial window to demonstrate measurable engineering value within existing design flows.",
@@ -6998,5 +6970,33 @@
     "author": "The SE Staff",
     "createdAt": "2026-12-18T10:16:25.275272+00:00",
     "publishedAt": "2026-12-18T08:01:34+00:00"
+  },
+  {
+    "title_org": "The Backside of Future Chips Will Do More Than Deliver Power",
+    "title_vietnamese": "Mặt sau của các con chip tương lai sẽ làm được nhiều việc hơn là chỉ cung cấp nguồn điện",
+    "summary_org": "Researchers at the IEEE International Electron Devices Meeting are exploring ways to utilize the backside of semiconductor wafers beyond current power-delivery networks. Companies like Intel and Samsung are already implementing backside power delivery, while academic teams are demonstrating advanced concepts like backside logic circuits, clock routing, and even memory integration to enhance performance and energy efficiency for future AI workloads.",
+    "summary_vietnamese": "Các nhà nghiên cứu tại hội nghị IEDM đang khám phá các cách tận dụng mặt sau của wafer bán dẫn ngoài mạng lưới cấp nguồn hiện tại. Các công ty như Intel và Samsung đã bắt đầu thương mại hóa việc cấp nguồn mặt sau, trong khi các nhóm học thuật đang thử nghiệm các khái niệm tiên tiến như mạch logic mặt sau, định tuyến xung nhịp và tích hợp bộ nhớ để nâng cao hiệu suất và tiết kiệm năng lượng cho các tác vụ AI trong tương lai.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://spectrum.ieee.org/media-library/a-dual-sided-complementary-metal-oxide-semiconductor.jpg?id=68952175&width=1200&height=600&coordinates=0%2C177%2C0%2C423",
+    "author": "Katherine Bourzac",
+    "createdAt": "2026-12-18T17:17:50.837624+00:00",
+    "publishedAt": "2026-12-17T19:26:05+00:00"
+  },
+  {
+    "title_org": "Beyond Moore’s Law: The Emerging Architecture of AI Computing at IEDM 2026",
+    "title_vietnamese": "Vượt qua Định luật Moore: Kiến trúc mới nổi của điện toán AI tại IEDM 2026",
+    "summary_org": "For decades, semiconductor innovation focused primarily on shrinking transistors and increasing density to boost performance. However, the rise of artificial intelligence is fundamentally changing this trajectory, requiring entirely new computing architectures beyond traditional scaling. While advanced transistor architectures remain vital, the industry must now adapt to workloads driven by AI.",
+    "summary_vietnamese": "Trong nhiều thập kỷ, đổi mới chất bán dẫn chủ yếu tập trung vào việc thu nhỏ bóng bán dẫn và tăng mật độ để nâng cao hiệu suất. Tuy nhiên, sự trỗi dậy của trí tuệ nhân tạo đang thay đổi hoàn toàn quỹ đạo này, đòi hỏi các kiến trúc điện toán hoàn toàn mới vượt ra ngoài giới hạn thu nhỏ truyền thống. Mặc dù các kiến trúc bóng bán dẫn tiên tiến vẫn rất quan trọng, ngành công nghiệp giờ đây phải thích ứng với các khối lượng công việc do AI thúc đẩy.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377698-beyond-moores-law-the-emerging-architecture-of-ai-computing-at-iedm-2026/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Beyond-transistor-scaling-for-AI.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-18T17:17:56.691840+00:00",
+    "publishedAt": "2026-12-18T16:00:03+00:00"
   }
 ]
