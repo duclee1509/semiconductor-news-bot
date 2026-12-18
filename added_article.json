@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Tracing Hardware Design From Physical Devices to RTL (Infineon, TU Munich)",
-    "title_vietnamese": "Truy vết thiết kế phần cứng từ linh kiện vật lý đến cấp độ RTL (Infineon, TU Munich)",
-    "summary_org": "Researchers from Infineon Technologies and the Technical University of Munich have published a technical paper exploring the foundational principles of hardware engineering models. The paper emphasizes that abstraction is the defining characteristic of hardware engineering, though it inherently omits certain physical details.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Infineon Technologies và Đại học Kỹ thuật Munich đã công bố một bài báo kỹ thuật khám phá các nguyên tắc nền tảng của mô hình kỹ thuật phần cứng. Bài báo nhấn mạnh rằng tính trừu tượng là đặc điểm xác định của kỹ thuật phần cứng, mặc dù nó vốn dĩ bỏ qua một số chi tiết vật lý nhất định.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/tracing-hardware-design-from-physical-devices-to-rtl-infineon-tu-munich/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-02T23:31:10.396084+00:00",
-    "publishedAt": "2026-10-02T22:46:46+00:00"
-  },
-  {
     "title_org": "HBF for High-Throughput LLM Serving (UC Berkeley, FuriosaAI)",
     "title_vietnamese": "HBF phục vụ LLM thông lượng cao (UC Berkeley, FuriosaAI)",
     "summary_org": "Researchers from UC Berkeley and FuriosaAI published a paper on 'High Bandwidth Flash' to address memory and bandwidth bottlenecks in Large Language Model (LLM) serving. As models grow larger and contexts become longer, utilizing HBF helps improve serving performance for demanding workloads like agentic AI.",
@@ -6998,5 +6984,19 @@
     "author": "Andreas Ehstand",
     "createdAt": "2026-12-17T20:15:25.200602+00:00",
     "publishedAt": "2026-12-17T14:00:31+00:00"
+  },
+  {
+    "title_org": "Triển lãm bán dẫn 2026: Kết nối doanh nghiệp Việt và chuỗi cung ứng toàn cầu",
+    "title_vietnamese": "",
+    "summary_org": "SEMI Expo Vietnam 2026 sẽ diễn ra từ ngày 3-4/12 tại Thành phố Hồ Chí Minh. Sự kiện này được kỳ vọng đóng vai trò là cầu nối quan trọng giữa các doanh nghiệp Việt Nam và chuỗi cung ứng bán dẫn toàn cầu.",
+    "summary_vietnamese": "",
+    "source": "Báo Chính phủ ",
+    "url": "https://baochinhphu.vn/trien-lam-ban-dan-2026-ket-noi-doanh-nghiep-viet-va-chuoi-cung-ung-toan-cau-102261001140852959.htm",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://bcp2.cdnchinhphu.vn/zoom/1200_630/334894974524682240/2026/10/1/screenshot-2026-10-01-140431-179083829249264923709-22-0-486-742-crop-1790838297601630793939.png",
+    "author": "media.chinhphu.vn",
+    "createdAt": "2026-12-18T03:43:25.106201+00:00",
+    "publishedAt": "2026-10-01T14:57:00+00:00"
   }
 ]
