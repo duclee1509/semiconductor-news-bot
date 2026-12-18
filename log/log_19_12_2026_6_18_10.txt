@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/
+Title: Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)
+Summary: <p>Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: &#8220;Model checking can provide formal guarantees abou...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1661858452-08-26-scaled.jpeg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 22:53:25 +0000
+
+Article: https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/
+Title: Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)
+Summary: <p>A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Her...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_183702829-scaled.jpeg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 22:37:50 +0000
+
+Article: https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/
+Title: Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)
+Summary: <p>Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a signi...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_362074973-security-07-23-scaled.jpeg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 22:04:56 +0000
+
+Article: https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/
+Title: Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)
+Summary: <p>Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with ...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2019/03/iStock-512892492-blocks.jpg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 21:49:00 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/377503-tsmcs-a14-at-iedm-2026-smaller-sram-and-finer-pitch-3d-integration/
+Title: TSMC’s A14 at IEDM 2026: Smaller SRAM and Finer-Pitch 3D Integration
+Summary: <p>TSMC’s late-news paper at IEDM 2026 detailed A14, its 1.4 nm-class CMOS platform for high-performance computing, AI accelerators, and mobile systems-on-chip. In paper 3.2, Shien-Yang Wu and Chih...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/TSMC-A14-at-IEDM-2026.jpg
+Author: Daniel Nenni
+Published date: Fri, 18 Dec 2026 14:00:32 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
