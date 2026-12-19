@@ -1,0 +1,15 @@
+Article: https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/
+Title: BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)
+Summary: <p>Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abst...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 23:39:30 +0000
+
+Article: https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/
+Title: Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)
+Summary: <p>Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt ...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1869795320-08-26-black-and-white-scaled.jpeg
+Author: Technical Paper Link
+Published date: Fri, 18 Dec 2026 23:20:02 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

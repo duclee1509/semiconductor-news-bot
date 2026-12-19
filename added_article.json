@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Extreme Environments Push Chips To Their Breaking Point",
-    "title_vietnamese": "Môi trường khắc nghiệt đẩy giới hạn của vi mạch đến bờ vực",
-    "summary_org": "Extreme operating environments such as orbital data centers, defense systems, and quantum computing are placing unprecedented demands on modern semiconductors. Consequently, these challenges are driving the need for advanced simulation, testing, and laboratory tools to ensure chip reliability.",
-    "summary_vietnamese": "Các môi trường hoạt động khắc nghiệt như trung tâm dữ liệu trên quỹ đạo, hệ thống quốc phòng và điện toán lượng tử đang đặt ra những yêu cầu chưa từng có đối với chất bán dẫn hiện đại. Do đó, những thách thức này thúc đẩy nhu cầu về các công cụ mô phỏng, thử nghiệm và phòng thí nghiệm tiên tiến để đảm bảo độ tin cậy của vi mạch.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/extreme-environments-push-chips-to-their-breaking-point/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/extreme1.jpg?fit=1203%2C748&ssl=1",
-    "author": "Liz Allan",
-    "createdAt": "2026-10-05T11:07:05.758950+00:00",
-    "publishedAt": "2026-10-05T07:01:21+00:00"
-  },
-  {
-    "title_org": "Backside Clock Meshes Cut Skew and Power in 2nm Nanosheets (UCSC)",
-    "title_vietnamese": "Lưới xung nhịp mặt sau giúp giảm độ lệch và công suất trong cấu trúc Nanosheet 2nm (UCSC)",
-    "summary_org": "Researchers at the University of California, Santa Cruz published a paper exploring the design space of backside clock meshes for 2nm GAAFET BSPDN technology. The study demonstrates how utilizing backside routing for clock meshes helps minimize skew and reduce power consumption while saving scarce premium metal layers.",
-    "summary_vietnamese": "Các nhà nghiên cứu tại Đại học California, Santa Cruz đã công bố một bài báo nghiên cứu không gian thiết kế lưới xung nhịp mặt sau cho công nghệ GAAFET BSPDN 2nm. Nghiên cứu chứng minh rằng việc tận dụng định tuyến mặt sau cho lưới xung nhịp giúp giảm thiểu độ lệch, tiết kiệm điện năng và bảo tồn các lớp kim loại cao cấp vốn rất khan hiếm.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/backside-clock-meshes-cut-skew-and-power-in-2nm-nanosheets-ucsc/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1748350067-08-26-tgreen-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-06T04:30:43.258313+00:00",
-    "publishedAt": "2026-10-05T18:07:21+00:00"
-  },
-  {
     "title_org": "Reducing Contact Resistance Pushes 2D Transistors Toward Advanced CMOS (HUST, PolyU, UCSB, NUS)",
     "title_vietnamese": "Giảm điện trở tiếp xúc đưa transistor 2D tiến gần hơn tới công nghệ CMOS tiên tiến (HUST, PolyU, UCSB, NUS)",
     "summary_org": "Researchers from multiple prestigious universities published a study on achieving low contact resistance and high current density in ballistic p-type transistors using oxygen-doped WSe2 monolayers. This breakthrough addresses a critical challenge in developing high-performance p-type monolayer transistors for advanced CMOS technology. The advancement paves the way for integrating 2D materials into next-generation semiconductor devices.",
@@ -6998,5 +6970,33 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-18T23:18:47.024299+00:00",
     "publishedAt": "2026-12-18T14:00:32+00:00"
+  },
+  {
+    "title_org": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+    "title_vietnamese": "Tích hợp 3D tương thích BEOL của quang điện tử Perovskite (ETH Zurich, Empa, Emory)",
+    "summary_org": "Researchers from ETH Zurich, Empa, and Emory University published a paper on the three-dimensional integration of thin-film semiconductors for monolithic vertically stacked optoelectronic devices. This approach aims to overcome current fabrication limitations for compact, multifunctional architectures used in photodetectors, LEDs, and memory devices.",
+    "summary_vietnamese": "Các nhà nghiên cứu từ ETH Zurich, Empa và Đại học Emory đã công bố một bài báo kỹ thuật về việc tích hợp ba chiều các chất bán dẫn màng mỏng cho các thiết bị quang điện tử xếp chồng dọc nguyên khối. Phương pháp này nhằm vượt qua các giới hạn chế tạo hiện tại đối với các kiến trúc nhỏ gọn, đa chức năng được sử dụng trong các thiết bị quang dò, đèn LED và thiết bị nhớ.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-19T03:39:10.515626+00:00",
+    "publishedAt": "2026-12-18T23:39:30+00:00"
+  },
+  {
+    "title_org": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+    "title_vietnamese": "AI Tác nhân cho Phân tích Nguyên nhân gốc rễ trong Sản xuất Bán dẫn (Google, Micron)",
+    "summary_org": "Researchers from Google and Micron Technology have published a technical paper on a multi-agent prover-verifier framework designed for root cause analysis in semiconductor manufacturing. This framework helps engineers quickly trace downstream yield or metrology excursions back to the specific upstream tools and sensors responsible.",
+    "summary_vietnamese": "Các nhà nghiên cứu từ Google và Micron Technology đã công bố một bài báo kỹ thuật về khung xác thực-chứng minh đa tác nhân được thiết kế để phân tích nguyên nhân gốc rễ trong sản xuất bán dẫn. Khung này giúp các kỹ sư nhanh chóng truy nguyên các hiện tượng sụt giảm độ lợi hoặc sai lệch đo lường ở hạ nguồn về lại các công cụ và cảm biến ở thượng nguồn gây ra chúng.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1869795320-08-26-black-and-white-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-19T03:39:15.542992+00:00",
+    "publishedAt": "2026-12-18T23:20:02+00:00"
   }
 ]
