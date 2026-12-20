@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/
+Title: The Places Where Silicon Valley Was Born: Then and Now
+Summary: <p><strong>Part 2: The Birth of Intel and Silicon Valley’s Entrepreneurial Culture</strong></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Vintage-Mountain-View_-birth-of-Intel.jpg
+Author: Sunil Mehta
+Published date: Sun, 20 Dec 2026 20:00:14 +0000
+
+Article: https://semiwiki.com/ceo-interviews/377460-ceo-interview-with-dr-gordon-keeler-of-beacon-photonics/
+Title: CEO Interview with Dr. Gordon Keeler of Beacon Photonics
+Summary: <p>Dr. Gordon Keeler is the co-founder and CEO of <a href="https://www.beaconphotonics.com/">Beacon Photonics</a>, where he leads the development of next-generation photonic technologies for commun...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Beacon-Photonics_-Silicon-light-in-focus.jpg
+Author: Daniel Nenni
+Published date: Sun, 20 Dec 2026 18:00:04 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

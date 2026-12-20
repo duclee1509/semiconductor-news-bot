@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Row-Parallel DRAM Computing Cuts Data-Reorganization Overhead (Syracuse, FAU, TU Dresden)",
-    "title_vietnamese": "Điện toán DRAM song song theo hàng giúp giảm chi phí tái tổ chức dữ liệu (Syracuse, FAU, TU Dresden)",
-    "summary_org": "Researchers from Syracuse University, FAU, and TU Dresden have introduced RAPID, a novel Row-Parallel Arithmetic Processing in DRAM architecture. This approach addresses the limitation of existing PUM architectures by reducing the high overhead associated with column-oriented, bit-serial data reorganization.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Syracuse, FAU và TU Dresden đã giới thiệu RAPID, một kiến trúc Xử lý số học song song theo hàng mới trong DRAM. Phương pháp này giải quyết hạn chế của các kiến trúc PUM hiện có bằng cách giảm chi phí vận hành tốn kém liên quan đến việc tái tổ chức dữ liệu dạng chuỗi bit theo cột.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/row-parallel-dram-computing-cuts-data-reorganization-overhead-syracuse-fau-tu-dresden/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_1887001471-02-27-2026-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-06T04:30:51.846492+00:00",
-    "publishedAt": "2026-10-05T16:16:28+00:00"
-  },
-  {
-    "title_org": "Chip Industry Technical Paper Roundup: Oct. 6",
-    "title_vietnamese": "Tổng hợp tài liệu kỹ thuật ngành công nghiệp chip: Ngày 6 tháng 10",
-    "summary_org": "This article summarizes key technical papers covering innovations such as low-contact-resistance WSe2 transistors, backside clock meshes for 2nm GAAFETs, and row-parallel processing in DRAM. It also highlights advancements in high-throughput LLM serving, formal security analysis for CAN XL, and validation methodologies from physical devices to RTL.",
-    "summary_vietnamese": "Bài viết này tổng hợp các tài liệu kỹ thuật quan trọng về các đổi mới như transistor WSe₂ điện trở tiếp xúc thấp, mạng lưới xung nhịp mặt sau cho GAAFET 2nm, và xử lý song song theo hàng trong DRAM. Ngoài ra, bài viết cũng nổi bật các tiến bộ trong phục vụ LLM thông lượng cao, phân tích bảo mật hình thức cho CAN XL, và các phương pháp xác thực từ thiết bị vật lý đến RTL.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-oct-6/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_1017253461-March-26-2025.jpeg?fit=1200%2C608&ssl=1",
-    "author": "Linda Christensen",
-    "createdAt": "2026-10-06T14:40:55.945123+00:00",
-    "publishedAt": "2026-10-06T07:01:55+00:00"
-  },
-  {
     "title_org": "Advancing The CFET-Based Device Roadmap: Novel Integration Modules And Standard Cell Configurations",
     "title_vietnamese": "Thúc đẩy lộ trình thiết bị dựa trên CFET: Các mô-đun tích hợp mới và cấu hình ô chuẩn",
     "summary_org": "This article, part 2 of the series, explores scalable sCFET standard cell architectures including split-gate devices, a 5T+1 CFET SRAM bit cell, and enhanced back-end-of-line (BEOL) routability. It discusses novel integration modules and standard cell configurations to advance the CFET-based device roadmap.",
@@ -6998,5 +6970,33 @@
     "author": "Moh Kolb",
     "createdAt": "2026-12-20T16:43:41.072217+00:00",
     "publishedAt": "2026-12-20T16:00:31+00:00"
+  },
+  {
+    "title_org": "The Places Where Silicon Valley Was Born: Then and Now",
+    "title_vietnamese": "Những địa danh khai sinh ra Thung lũng Silicon: Xưa và Nay",
+    "summary_org": "This article is the second part of a photographic series exploring the historical locations where Silicon Valley was born. It highlights the founding of Intel and the emergence of the region's unique entrepreneurial culture in the semiconductor industry.",
+    "summary_vietnamese": "Bài viết này là phần thứ hai trong chuỗi phóng sự ảnh khám phá các địa điểm lịch sử nơi Thung lũng Silicon ra đời. Nội dung nhấn mạnh sự thành lập của Intel và sự trỗi dậy của văn hóa khởi nghiệp đặc trưng trong ngành công nghiệp bán dẫn tại khu vực này.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/377630-the-places-where-silicon-valley-was-born-then-and-now-2/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Vintage-Mountain-View_-birth-of-Intel.jpg",
+    "author": "Sunil Mehta",
+    "createdAt": "2026-12-20T23:00:59.163767+00:00",
+    "publishedAt": "2026-12-20T20:00:14+00:00"
+  },
+  {
+    "title_org": "CEO Interview with Dr. Gordon Keeler of Beacon Photonics",
+    "title_vietnamese": "Phỏng vấn CEO Dr. Gordon Keeler của Beacon Photonics",
+    "summary_org": "Dr. Gordon Keeler, co-founder and CEO of Beacon Photonics, is leading the development of advanced photonic technologies for communications, computing, defense, and quantum applications. With a background as a DARPA program manager, he previously managed R&D portfolios focused on microelectronics advancement.",
+    "summary_vietnamese": "Tiến sĩ Gordon Keeler, đồng sáng lập kiêm CEO của Beacon Photonics, đang dẫn dắt việc phát triển các công nghệ quang tử thế hệ tiếp theo cho các ứng dụng truyền thông, điện toán, quốc phòng và lượng tử. Với nền tảng là cựu quản lý chương trình tại DARPA, trước đây ông từng quản lý các danh mục R&D tập trung vào việc thúc đẩy sự phát triển của vi điện tử.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/ceo-interviews/377460-ceo-interview-with-dr-gordon-keeler-of-beacon-photonics/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Beacon-Photonics_-Silicon-light-in-focus.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-20T23:01:03.234785+00:00",
+    "publishedAt": "2026-12-20T18:00:04+00:00"
   }
 ]
