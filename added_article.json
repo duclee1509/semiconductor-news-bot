@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Reducing Contact Resistance Pushes 2D Transistors Toward Advanced CMOS (HUST, PolyU, UCSB, NUS)",
-    "title_vietnamese": "Giảm điện trở tiếp xúc đưa transistor 2D tiến gần hơn tới công nghệ CMOS tiên tiến (HUST, PolyU, UCSB, NUS)",
-    "summary_org": "Researchers from multiple prestigious universities published a study on achieving low contact resistance and high current density in ballistic p-type transistors using oxygen-doped WSe2 monolayers. This breakthrough addresses a critical challenge in developing high-performance p-type monolayer transistors for advanced CMOS technology. The advancement paves the way for integrating 2D materials into next-generation semiconductor devices.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ nhiều trường đại học danh tiếng đã công bố một nghiên cứu về việc đạt được điện trở tiếp xúc thấp và mật độ dòng điện cao trong các transistor loại p đạn đạo sử dụng lớp đơn WSe2 pha tạp oxy. Bước đột phá này giải quyết một thách thức quan trọng trong việc phát triển transistor lớp đơn loại p hiệu suất cao cho công nghệ CMOS tiên tiến. Sự tiến bộ này mở đường cho việc tích hợp vật liệu 2D vào các thiết bị bán dẫn thế hệ tiếp theo.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/reducing-contact-resistance-pushes-2d-transistors-toward-advanced-cmos-hust-polyu-ucsb-nus/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/01/AdobeStock_338899292-Jan-1-2026-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-06T04:30:48.414653+00:00",
-    "publishedAt": "2026-10-05T17:25:40+00:00"
-  },
-  {
     "title_org": "Row-Parallel DRAM Computing Cuts Data-Reorganization Overhead (Syracuse, FAU, TU Dresden)",
     "title_vietnamese": "Điện toán DRAM song song theo hàng giúp giảm chi phí tái tổ chức dữ liệu (Syracuse, FAU, TU Dresden)",
     "summary_org": "Researchers from Syracuse University, FAU, and TU Dresden have introduced RAPID, a novel Row-Parallel Arithmetic Processing in DRAM architecture. This approach addresses the limitation of existing PUM architectures by reducing the high overhead associated with column-oriented, bit-serial data reorganization.",
@@ -6998,5 +6984,19 @@
     "author": "Technical Paper Link",
     "createdAt": "2026-12-19T03:39:15.542992+00:00",
     "publishedAt": "2026-12-18T23:20:02+00:00"
+  },
+  {
+    "title_org": "Hybrid Bonding: Beyond Interconnect Density",
+    "title_vietnamese": "Kết nối lai (Hybrid Bonding): Vượt xa mật độ kết nối",
+    "summary_org": "Hybrid bonding is emerging as a critical enabling technology for advanced high-performance computing, AI accelerators, and 3D semiconductor integration. By replacing traditional solder-based connections with direct copper-to-copper and dielectric bonding, it unlocks unprecedented performance and density for next-generation chips.",
+    "summary_vietnamese": "Kết nối lai (Hybrid bonding) đang nổi lên như một công nghệ cốt lõi cho các hệ thống điện toán hiệu năng cao, bộ tăng tốc AI và tích hợp bán dẫn 3D thế hệ mới. Bằng cách thay thế các kết nối hàn truyền thống bằng liên kết đồng-với-đồng trực tiếp, công nghệ này mở ra hiệu suất và mật độ chưa từng có cho các dòng chip tương lai.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Hybrid_bonding_interconnect_density_Semi_Dec_9.jpg",
+    "author": "Moh Kolb",
+    "createdAt": "2026-12-20T16:43:41.072217+00:00",
+    "publishedAt": "2026-12-20T16:00:31+00:00"
   }
 ]

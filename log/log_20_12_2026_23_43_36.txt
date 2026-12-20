@@ -1,0 +1,8 @@
+Article: https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/
+Title: Hybrid Bonding: Beyond Interconnect Density
+Summary: <p>Hybrid bonding is emerging as an important enabling technology for the next generation of high-performance computing, AI accelerators, and three-dimensional semiconductor integration.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Hybrid_bonding_interconnect_density_Semi_Dec_9.jpg
+Author: Moh Kolb
+Published date: Sun, 20 Dec 2026 16:00:31 +0000
+
+Completed! Added a total of 1 new news items to Firebase.
