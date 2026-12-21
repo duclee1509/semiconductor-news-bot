@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/five-levels-of-agentic-ai-autonomy/
+Title: Five Levels of Agentic AI Autonomy (eBook)
+Summary: <p>Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2018/10/AI.jpg?fit=792%2C519&ssl=1
+Author: Cadence
+Published date: Mon, 21 Dec 2026 08:04:59 +0000
+
+Article: https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/
+Title: Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging
+Summary: <p>How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_1887001471-02-27-2026-scaled.jpeg?fit=2560%2C1280&ssl=1
+Author: Keysight
+Published date: Mon, 21 Dec 2026 08:03:22 +0000
+
+Article: https://semiengineering.com/agentic-coverage-closure/
+Title: Agentic Coverage Closure
+Summary: <p>Accelerating functional verification with multi-agent AI.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_532528757-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: ChipAgents
+Published date: Mon, 21 Dec 2026 08:02:39 +0000
+
+Article: https://semiengineering.com/limiters-to-an-ai-flow/
+Title: Limiters To An AI Flow
+Summary: <p>If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_373262549-scaled.jpeg?fit=2560%2C1713&ssl=1
+Author: Brian Bailey
+Published date: Mon, 21 Dec 2026 08:01:51 +0000
+
+Article: https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/
+Title: Foundry Technologies For AI-Driven Mobile Devices
+Summary: <p>Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation mobile devices.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Intel_Foundry-Tech-AI-Driven-Mobile-fig2.webp?fit=1045%2C625&ssl=1
+Author: Ming-Xu Liu
+Published date: Mon, 21 Dec 2026 08:01:49 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
