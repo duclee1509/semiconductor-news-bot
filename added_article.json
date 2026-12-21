@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "From Simulation to Deployment: Why Physical AI Matters",
-    "title_vietnamese": "Từ mô phỏng đến triển khai: Tại sao AI vật lý lại quan trọng",
-    "summary_org": "Artificial intelligence is transitioning from digital-only generation of text, images, and code to physical AI systems that perceive and interact with their surroundings. These embodied AI technologies are set to power advanced robotics, autonomous vehicles, factory automation, and critical infrastructure.",
-    "summary_vietnamese": "Trí tuệ nhân tạo đang chuyển dịch từ việc chỉ tạo ra văn bản, hình ảnh và mã nguồn trên không gian số sang các hệ thống AI vật lý có khả năng nhận thức và tương tác với môi trường xung quanh. Các công nghệ AI thực thể này được định hướng để cung cấp năng lượng cho người máy tiên tiến, xe tự hành, tự động hóa nhà máy và cơ sở hạ tầng trọng yếu.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/eda/synopsys/373937-from-simulation-to-deployment-why-physical-ai-matters/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/09/AI-is-Leaving-the-Screen-Synopsys-Nvidia-SemiWiki.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-06T20:45:14.583662+00:00",
-    "publishedAt": "2026-10-05T15:00:13+00:00"
-  },
-  {
-    "title_org": "Ultra-Compact Photonic Bends Reduce Loss While Meeting Foundry Rules (Georgia Tech)",
-    "title_vietnamese": "Khúc cua quang tử siêu nhỏ gọn giúp giảm tổn thất nhưng vẫn tuân thủ quy tắc của foundry (Georgia Tech)",
-    "summary_org": "Researchers at the Georgia Institute of Technology have published a study on low-loss, ultra-compact photonic waveguide bends with a radius of just 2.3 µm. The methodology improves fabrication tolerance, making it suitable for commercial foundry processes while maintaining high performance.",
-    "summary_vietnamese": "Các nhà nghiên cứu tại Viện Công nghệ Georgia đã công bố một nghiên cứu về các khúc cua ống dẫn sóng quang tử siêu nhỏ gọn, có tổn thất thấp với bán kính chỉ 2,3 µm. Phương pháp này giúp cải thiện dung sai chế tạo, rất phù hợp cho các quy trình foundry thương mại trong khi vẫn duy trì hiệu suất cao.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/ultra-compact-photonic-bends-reduce-loss-while-meeting-foundry-rules-georgia-tech/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/wafer-06-26-AdobeStock_414995950-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-07T03:56:55.208743+00:00",
-    "publishedAt": "2026-10-06T21:45:13+00:00"
-  },
-  {
-    "title_org": "Monolithic 3D Memristor-TFT Stack For Programmable Neuromorphic Computing (SNU, Yonsei)",
-    "title_vietnamese": "Ngăn xếp Memristor-TFT 3D nguyên khối cho điện toán thần kinh khả trình (SNU, Yonsei)",
-    "summary_org": "Researchers from Seoul National University and Yonsei University have published a paper on a monolithically integrated memristor-thin-film transistor (TFT) structure. This innovation addresses the limitation of conventional hardware reservoirs, which typically have fixed or narrowly tunable dynamics. The technology enables electrically programmable multimode reservoir computing for more efficient temporal information processing.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Quốc gia Seoul và Đại học Yonsei đã công bố một bài báo kỹ thuật về cấu trúc memristor kết hợp bóng bán dẫn màng mỏng (TFT) tích hợp nguyên khối 3D. Đổi mới này khắc phục hạn chế của các reservoir phần cứng thông thường vốn có động lực học cố định hoặc khó điều chỉnh. Công nghệ này cho phép điện toán reservoir đa chế độ có thể lập trình bằng điện để xử lý thông tin thời gian hiệu quả hơn.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/monolithic-3d-memristor-tft-stack-for-programmable-neuromorphic-computing-snu-yonsei/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-07T03:57:02.700310+00:00",
-    "publishedAt": "2026-10-06T21:29:31+00:00"
-  },
-  {
     "title_org": "Programmable Memory Controller Eases Adoption of New DRAM Techniques (ETH Zürich, CISPA, NYU)",
     "title_vietnamese": "Bộ điều khiển bộ nhớ lập trình giúp đơn giản hóa việc ứng dụng các kỹ thuật DRAM mới (ETH Zürich, CISPA, NYU)",
     "summary_org": "Researchers from ETH Zürich, CISPA, and New York University have published a paper on 'Terracotta', a flexible DRAM interface and memory controller. This innovation aims to address how traditional DRAM limits modern system performance, energy efficiency, and robustness by facilitating the adoption of new DRAM techniques such as in-DRAM computation.",
@@ -6998,5 +6956,47 @@
     "author": "Ming-Xu Liu",
     "createdAt": "2026-12-21T11:28:52.097673+00:00",
     "publishedAt": "2026-12-21T08:01:49+00:00"
+  },
+  {
+    "title_org": "China’s Memory-Chip Makers Will Take on the World in 2027",
+    "title_vietnamese": "Các nhà sản xuất chip nhớ Trung Quốc sẽ vươn tầm thế giới vào năm 2027",
+    "summary_org": "Chinese memory chipmakers CXMT and YMTC are rapidly expanding their global market share in DRAM and NAND flash, driven by long-term government investments and the AI boom. Despite lacking access to advanced EUV lithography equipment due to U.S.-led export controls, these companies are leveraging DUV tools and alternative designs to scale production and challenge industry leaders by 2027.",
+    "summary_vietnamese": "Các nhà sản xuất chip nhớ Trung Quốc như CXMT và YMTC đang mở rộng nhanh chóng thị phần toàn cầu trong lĩnh vực DRAM và NAND flash, nhờ các khoản đầu tư dài hạn của chính phủ và cơn sốt AI. Mặc dù thiếu quyền tiếp cận thiết bị quang khắc EUV tiên tiến do các lệnh kiểm soát xuất khẩu do Mỹ dẫn đầu, các công ty này đang tận dụng các công cụ DUV và thiết kế thay thế để mở rộng sản xuất nhằm thách thức các doanh nghiệp dẫn đầu ngành vào năm 2027.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/chinese-memory-industry",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://spectrum.ieee.org/media-library/image.jpg?id=68908422&width=1200&height=600&coordinates=0%2C366%2C0%2C367",
+    "author": "Matthew S. Smith",
+    "createdAt": "2026-12-21T20:43:28.055649+00:00",
+    "publishedAt": "2026-12-21T15:00:02+00:00"
+  },
+  {
+    "title_org": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0",
+    "title_vietnamese": "Mở rộng hệ thống Chiplet đồng nhất với CXL 4.0 trên nền tảng UCIe 3.0",
+    "summary_org": "Chiplet architectures enable the integration of diverse components like processors, GPUs, and memory within a single package. Compute Express Link (CXL) provides a coherent protocol model for these advanced systems, enhancing their scalability and performance. This article discusses scaling coherent chiplet systems using CXL 4.0 over UCIe 3.0.",
+    "summary_vietnamese": "Kiến trúc chiplet cho phép tích hợp các thành phần đa dạng như bộ vi xử lý, GPU và bộ nhớ trong một gói duy nhất. Compute Express Link (CXL) cung cấp mô hình giao thức đồng nhất cho các hệ thống tiên tiến này, giúp nâng cao khả năng mở rộng và hiệu năng. Bài viết thảo luận về việc mở rộng quy mô các hệ thống chiplet đồng nhất bằng cách sử dụng CXL 4.0 trên nền tảng UCIe 3.0.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Scaling-Coherent-Chiplet-Systems-image-1-scaled.png",
+    "author": "Admin",
+    "createdAt": "2026-12-21T20:43:35.771585+00:00",
+    "publishedAt": "2026-12-21T16:00:33+00:00"
+  },
+  {
+    "title_org": "Why Chiplet Packaging Matters for UCIe",
+    "title_vietnamese": "Lý do đóng gói Chiplet đóng vai trò quan trọng đối với UCIe",
+    "summary_org": "The performance of a chiplet-based system heavily relies on the speed and efficiency of data exchange between its dies. Breaking a monolithic chip into smaller dies allows designers to use optimal manufacturing processes for different functions and reuse components across various products, thereby easing manufacturing constraints.",
+    "summary_vietnamese": "Hiệu suất của hệ thống dựa trên chiplet phụ thuộc phần lớn vào tốc độ và hiệu quả trao đổi dữ liệu giữa các die. Việc chia một con chip lớn thành các die nhỏ hơn cho phép các nhà thiết kế sử dụng quy trình sản xuất tối ưu cho từng chức năng và tái sử dụng linh kiện trên nhiều sản phẩm, từ đó giảm bớt các hạn chế trong quá trình sản xuất.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/synopsys/377129-why-chiplet-packaging-matters-for-ucie/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/2.5D-and-3D-chiplet-packaging.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-21T20:43:38.685367+00:00",
+    "publishedAt": "2026-12-21T14:00:54+00:00"
   }
 ]

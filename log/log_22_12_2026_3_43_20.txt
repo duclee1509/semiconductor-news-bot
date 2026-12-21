@@ -1,0 +1,43 @@
+Article: https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/
+Title: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)
+Summary: <p>Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for th...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/01/AdobeStock_322890385-01-01-26-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 21 Dec 2026 18:37:33 +0000
+
+Article: https://spectrum.ieee.org/top-tech-policy-news-2026
+Title: The Top 6 Tech Policy Stories of 2026
+Summary: <img src="https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&amp;width=1200&amp;height=800&amp;coordinates=150...
+Thumbnail: https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=1200&height=600&coordinates=0%2C382%2C0%2C218
+Author: Lucas Laursen
+Published date: Mon, 21 Dec 2026 16:00:02 +0000
+
+Article: https://spectrum.ieee.org/chinese-memory-industry
+Title: China’s Memory-Chip Makers Will Take on the World in 2027
+Summary: <img src="https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&amp;width=1200&amp;height=800&amp;coordinates=0%2C122%2C0%2C122" />...
+Thumbnail: https://spectrum.ieee.org/media-library/image.jpg?id=68908422&width=1200&height=600&coordinates=0%2C366%2C0%2C367
+Author: Matthew S. Smith
+Published date: Mon, 21 Dec 2026 15:00:02 +0000
+
+Article: https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/
+Title: How Deep a Moat Does PDF Solutions Have?
+Summary: <p><em>Examining the Moats Protecting PDF Solutions&#8217; Infrastructure for Semiconductor Autonomy</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Inside-the-semiconductor-autonomy-stack.jpg
+Author: Niles Moser
+Published date: Mon, 21 Dec 2026 18:00:42 +0000
+
+Article: https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/
+Title: Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0
+Summary: <p><em>By Kartik Sahajpal and Karan Tiwari, Siemens EDA</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Scaling-Coherent-Chiplet-Systems-image-1-scaled.png
+Author: Admin
+Published date: Mon, 21 Dec 2026 16:00:33 +0000
+
+Article: https://semiwiki.com/eda/synopsys/377129-why-chiplet-packaging-matters-for-ucie/
+Title: Why Chiplet Packaging Matters for UCIe
+Summary: <p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/2.5D-and-3D-chiplet-packaging.jpg
+Author: Daniel Nenni
+Published date: Mon, 21 Dec 2026 14:00:54 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
