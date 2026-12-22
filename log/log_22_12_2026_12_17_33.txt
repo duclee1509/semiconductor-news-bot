@@ -1,0 +1,29 @@
+Article: https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/
+Title: Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)
+Summary: <p>Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for th...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/01/AdobeStock_322890385-01-01-26-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 21 Dec 2026 18:37:33 +0000
+
+Article: https://spectrum.ieee.org/top-tech-policy-news-2026
+Title: The Top 6 Tech Policy Stories of 2026
+Summary: <img src="https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&amp;width=1200&amp;height=800&amp;coordinates=150...
+Thumbnail: https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=1200&height=600&coordinates=0%2C382%2C0%2C218
+Author: Lucas Laursen
+Published date: Mon, 21 Dec 2026 16:00:02 +0000
+
+Article: https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/
+Title: How Deep a Moat Does PDF Solutions Have?
+Summary: <p><em>Examining the Moats Protecting PDF Solutions&#8217; Infrastructure for Semiconductor Autonomy</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Inside-the-semiconductor-autonomy-stack.jpg
+Author: Niles Moser
+Published date: Mon, 21 Dec 2026 18:00:42 +0000
+
+Article: https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm
+Title: Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE
+Summary: Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển đã có đơn hàng từ Ấn Độ, Mỹ và UAE, trong khi mạng 5G trong nước phủ sóng 93,4% dân số.
+Thumbnail: https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-179-0-1032-1630-crop-17979081291491781778524.jpg
+Author: Nguyên Bảo
+Published date: Tue, 22 Dec 2026 12:03:00 +0000
+
+Completed! Added a total of 3 new news items to Firebase.

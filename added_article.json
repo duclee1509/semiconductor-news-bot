@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Programmable Memory Controller Eases Adoption of New DRAM Techniques (ETH Zürich, CISPA, NYU)",
-    "title_vietnamese": "Bộ điều khiển bộ nhớ lập trình giúp đơn giản hóa việc ứng dụng các kỹ thuật DRAM mới (ETH Zürich, CISPA, NYU)",
-    "summary_org": "Researchers from ETH Zürich, CISPA, and New York University have published a paper on 'Terracotta', a flexible DRAM interface and memory controller. This innovation aims to address how traditional DRAM limits modern system performance, energy efficiency, and robustness by facilitating the adoption of new DRAM techniques such as in-DRAM computation.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ ETH Zürich, CISPA và Đại học New York đã công bố một bài báo nghiên cứu về 'Terracotta', một giao diện DRAM linh hoạt và bộ điều khiển bộ nhớ. Giải pháp này nhằm giải quyết hạn chế của DRAM truyền thống đối với hiệu năng, hiệu quả năng lượng và độ bền của hệ thống hiện đại bằng cách thúc đẩy việc áp dụng các kỹ thuật DRAM mới như tính toán trong DRAM.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/programmable-memory-controller-eases-adoption-of-new-dram-techniques-eth-zurich-cispa-nyu/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2025/08/AdobeStock_596228503-wafer-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-07T03:57:08.359250+00:00",
-    "publishedAt": "2026-10-06T20:58:05+00:00"
-  },
-  {
-    "title_org": "Chứng khoán Mỹ lập kỷ lục mới",
-    "title_vietnamese": "",
-    "summary_org": "Các chỉ số chứng khoán Mỹ gồm S&P 500 và Nasdaq Composite đã thiết lập mức cao kỷ lục mới trong phiên giao dịch vừa qua. Động lực tăng trưởng đến từ việc giá dầu thô ổn định và lợi suất trái phiếu chính phủ Mỹ hạ nhiệt, hỗ trợ tích cực cho nhóm cổ phiếu công nghệ và toàn thị trường.",
-    "summary_vietnamese": "",
-    "source": "VnExpress",
-    "url": "https://vnexpress.net/chung-khoan-my-lap-ky-luc-moi-5129255.html",
-    "category": "VietNam",
-    "isPolicy": false,
-    "thumbnail": "https://vcdn1-kinhdoanh.vnecdn.net/2026/10/07/image1775694812623-1791329899-8065-1791329909.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-eDTKkKeXK7lGoU8tU13cg",
-    "author": "Hà Thu",
-    "createdAt": "2026-10-07T03:57:27.766556+00:00",
-    "publishedAt": "2026-10-06T23:48:17+00:00"
-  },
-  {
-    "title_org": "Trung Quốc có thể đã mua 343 máy quang khắc DUV",
-    "title_vietnamese": "",
-    "summary_org": "Các công ty Trung Quốc được ước tính đã mua tổng cộng 343 máy quang khắc cực tím sâu (DUV). Thiết bị này đóng vai trò tối quan trọng trong dây chuyền sản xuất chip bán dẫn. Việc mua sắm diễn ra bất chấp các biện pháp kiểm soát xuất khẩu và công nghệ đang được áp dụng.",
-    "summary_vietnamese": "",
-    "source": "VnExpress",
-    "url": "https://vnexpress.net/trung-quoc-co-the-da-mua-343-may-quang-khac-duv-5129240.html",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://i2-vnexpress.vnecdn.net/2026/10/06/semiconductors1770282993445917-7478-4186-1791305043.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=AcoPINLzgtF-vl8S1TH4qw",
-    "author": "Thu Thảo",
-    "createdAt": "2026-10-07T03:57:32.701091+00:00",
-    "publishedAt": "2026-10-06T23:09:37+00:00"
-  },
-  {
     "title_org": "Thermal Complexity Grows With AI Chips And Photonics",
     "title_vietnamese": "Độ phức tạp nhiệt gia tăng cùng chip AI và quang tử",
     "summary_org": "Increasing power density in modern semiconductor designs leads to severe heat, stress, and aging challenges that are harder to predict. Addressing these thermal complexities has become critical and must be integrated earlier in the design flow to ensure chip reliability.",
@@ -6998,5 +6956,47 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-21T20:43:38.685367+00:00",
     "publishedAt": "2026-12-21T14:00:54+00:00"
+  },
+  {
+    "title_org": "The Top 6 Tech Policy Stories of 2026",
+    "title_vietnamese": "6 Câu chuyện chính sách công nghệ hàng đầu năm 2026",
+    "summary_org": "IEEE Spectrum highlights the top technology policy stories of 2026, focusing on critical mineral sovereignty, tracking AI chips, the spread of facial recognition, adversarial fashion, AI chatbot regulations in China, and the use of JudgeGPT by Pakistani judges. These topics reflect the growing intersection of emerging technologies, geopolitical tensions, and societal impacts.",
+    "summary_vietnamese": "IEEE Spectrum điểm lại các câu chuyện chính sách công nghệ hàng đầu năm 2026, tập trung vào chủ quyền khoáng sản quan trọng, theo dõi chip AI, sự lan rộng của nhận diện khuôn mặt, thời trang phản kháng (adversarial fashion), quy định về chatbot AI tại Trung Quốc và việc các thẩm phán Pakistan sử dụng JudgeGPT. Những chủ đề này phản ánh sự giao thoa ngày càng lớn giữa các công nghệ mới nổi, căng thẳng địa chính trị và tác động xã hội.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-hand-using-a-fountain-pen-to-draw-circuitry-patterns.jpg?id=68943781&width=1200&height=600&coordinates=0%2C382%2C0%2C218",
+    "author": "Lucas Laursen",
+    "createdAt": "2026-12-22T05:17:39.884656+00:00",
+    "publishedAt": "2026-12-21T16:00:02+00:00"
+  },
+  {
+    "title_org": "How Deep a Moat Does PDF Solutions Have?",
+    "title_vietnamese": "Hào kinh tế của PDF Solutions sâu đến mức nào?",
+    "summary_org": "This article examines the competitive advantages protecting PDF Solutions' infrastructure in the semiconductor sector. It addresses investor concerns about AI disrupting traditional software businesses by analyzing the company's defensive moats.",
+    "summary_vietnamese": "Bài viết này kiểm tra các lợi thế cạnh tranh bảo vệ cơ sở hạ tầng của PDF Solutions trong lĩnh vực bán dẫn. Nó giải quyết những lo ngại của nhà đầu tư về việc AI phá vỡ các doanh nghiệp phần mềm truyền thống bằng cách phân tích các hào kinh tế mang tính phòng thủ của công ty.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Inside-the-semiconductor-autonomy-stack.jpg",
+    "author": "Niles Moser",
+    "createdAt": "2026-12-22T05:17:45.138383+00:00",
+    "publishedAt": "2026-12-21T18:00:42+00:00"
+  },
+  {
+    "title_org": "Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE",
+    "title_vietnamese": "",
+    "summary_org": "Thiết bị mạng 5G do doanh nghiệp Việt Nam tự phát triển đã đạt cột mốc quan trọng khi nhận được các đơn hàng từ thị trường quốc tế gồm Mỹ, Ấn Độ và UAE. Đồng thời, hạ tầng mạng 5G trong nước cũng đã mở rộng phủ sóng đạt 93,4% dân số. Thành tựu này khẳng định năng lực làm chủ công nghệ vi mạch và thiết bị viễn thông của Việt Nam trên trường quốc tế.",
+    "summary_vietnamese": "",
+    "source": "Báo Tuổi Trẻ",
+    "url": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-179-0-1032-1630-crop-17979081291491781778524.jpg",
+    "author": "Nguyên Bảo",
+    "createdAt": "2026-12-22T05:18:04.406927+00:00",
+    "publishedAt": "2026-12-22T12:03:00+00:00"
   }
 ]
