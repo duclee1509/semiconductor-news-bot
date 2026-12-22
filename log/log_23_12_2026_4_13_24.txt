@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/a-link-is-not-architecture/
+Title: A Link Is Not Architecture
+Summary: <p>Why multi-die systems need more than die-to-die connectivity.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_621801039-10-7-25-scaled.jpeg?fit=2560%2C1435&ssl=1
+Author: Andy Nightingale
+Published date: Tue, 22 Dec 2026 08:05:01 +0000
+
+Article: https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/
+Title: AI Interconnect: Scale-Up Vs. Scale-Out Explained
+Summary: <p>Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Cadence_AI-Interconnect-Scale-Up-vs-Out-fig1.webp?fit=1536%2C1024&ssl=1
+Author: Reela Samuel
+Published date: Tue, 22 Dec 2026 08:02:23 +0000
+
+Article: https://semiwiki.com/ceo-interviews/377482-cto-interview-with-dr-far/
+Title: CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies
+Summary: <p style="font-weight: 400;">Dr. Farimah Farahmandi is the Co-Founder of Caspia Technologies, a company with the mission to ensure the security and trustworthiness of the chips that power our incre...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/CTO-Interview-with-Dr.-Farimah-Farahmandi-of-Caspia-Technologies-1200x675.png
+Author: Mike Gianfagna
+Published date: Tue, 22 Dec 2026 20:00:42 +0000
+
+Article: https://semiwiki.com/eda/yieldwerx/377650-yieldwerx-iq-reengineering-semiconductor-yield-intelligence-for-the-multi-die-era/
+Title: yieldWerx IQ Reengineering Semiconductor Yield Intelligence for the Multi-Die Era
+Summary: <p>The semiconductor industry is undergoing one of its most significant architectural transformations in decades. As conventional transistor scaling becomes increasingly expensive and technically c...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Yield-intelligence-for-the-multi-die-era.jpg
+Author: Daniel Nenni
+Published date: Tue, 22 Dec 2026 18:00:38 +0000
+
+Article: https://semiwiki.com/chiplet/377465-chiplet-integration-from-architectural-ambition-to-manufacturing-reality/
+Title: Chiplet Integration: From Architectural Ambition to Manufacturing Reality
+Summary: <p>Chiplet technology offers the semiconductor industry an opportunity to develop increasingly sophisticated systems through functional specialization, technology-node optimization, intellectual pr...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Chiplet_integrationsei_dec8.jpg
+Author: Moh Kolb
+Published date: Tue, 22 Dec 2026 16:00:52 +0000
+
+Completed! Added a total of 5 new news items to Firebase.
