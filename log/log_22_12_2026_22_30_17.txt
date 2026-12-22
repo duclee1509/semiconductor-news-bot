@@ -1,0 +1,43 @@
+Article: https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/
+Title: Monotonic Machine Learning Improves Full-Chip Inverse Lithography
+Summary: <p>Replace rule tables for better wafer uniformity.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Siemens_Monotonic-ML-Full-Chip-ILT-fig1-mml-ilt-flow.jpg?fit=1155%2C470&ssl=1
+Author: Sagar Saxena
+Published date: Tue, 22 Dec 2026 08:08:11 +0000
+
+Article: https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/
+Title: 2026 In Review: Faster Design, Harder To Trust
+Summary: <p>Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on security. </p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_660575817-08-26-wafers-scaled.jpeg?fit=2560%2C1709&ssl=1
+Author: Liz Allan
+Published date: Tue, 22 Dec 2026 08:05:24 +0000
+
+Article: https://semiengineering.com/a-link-is-not-architecture/
+Title: A Link Is Not Architecture
+Summary: <p>Why multi-die systems need more than die-to-die connectivity.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/10/AdobeStock_621801039-10-7-25-scaled.jpeg?fit=2560%2C1435&ssl=1
+Author: Andy Nightingale
+Published date: Tue, 22 Dec 2026 08:05:01 +0000
+
+Article: https://semiengineering.com/can-ai-capture-chip-design-expertise/
+Title: Can AI Capture Chip Design Expertise?
+Summary: <p>AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts?</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_1661858452-08-26-scaled.jpeg?fit=2560%2C1280&ssl=1
+Author: Brian Bailey
+Published date: Tue, 22 Dec 2026 08:03:10 +0000
+
+Article: https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/
+Title: AI Interconnect: Scale-Up Vs. Scale-Out Explained
+Summary: <p>Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Cadence_AI-Interconnect-Scale-Up-vs-Out-fig1.webp?fit=1536%2C1024&ssl=1
+Author: Reela Samuel
+Published date: Tue, 22 Dec 2026 08:02:23 +0000
+
+Article: https://semiwiki.com/semiconductor-services/alchip/377540-alchips-3-nm-ai-ramp-powers-record-revenue-as-tsmc-2-nm-tape-out-nears/
+Title: Alchip’s 3 nm AI Ramp Powers Record Revenue as TSMC 2 nm Tape-Out Nears
+Summary: <p>Alchip Technologies’ 3 nm AI accelerator reached high-volume shipments in the third quarter of 2026, pushing revenue, net income, and earnings per share to record levels. Revenue climbed to $819...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/3-nm-AI-Ramp-Fuels-Record-Revenue.jpg
+Author: Daniel Nenni
+Published date: Tue, 22 Dec 2026 14:00:09 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
