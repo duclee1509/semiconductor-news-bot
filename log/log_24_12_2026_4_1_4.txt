@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/
+Title: ADEPT FV in the AI Era: Who Checks the Proof Statement?
+Summary: <p>AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-7.58.19-AM-1.png
+Author: Ashish Darbari
+Published date: Wed, 23 Dec 2026 16:04:32 +0000
+
+Article: https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/
+Title: Chip Industry Technical Paper Roundup: Dec. 23
+Summary: <p>Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crossta...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_532528757-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: Linda Christensen
+Published date: Wed, 23 Dec 2026 08:01:46 +0000
+
+Article: https://semiwiki.com/ip/chipsmedia/377789-cxo-interview-with-gilligan-choe-of-chipsmedia/
+Title: CXO Interview with Gilligan Choe of Chips&Media
+Summary: <p>Gilligan Choe is Head of Sales at Chips&#38;Media, with more than 20 years of experience in semiconductor and silicon IP licensing, marketing, and sales. He holds a Bachelor&#8217;s degree in Ch...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Gilligan-Choe_-AI-Video-Systems.jpg
+Author: Daniel Nenni
+Published date: Wed, 23 Dec 2026 18:00:12 +0000
+
+Article: https://semiwiki.com/security/pqshield/377645-did-ai-break-cryptography-as-we-know-it/
+Title: Did AI Break Cryptography As We Know It?
+Summary: <p><em>“Classical cryptography was already living on borrowed time. AI has just shortened it. This is not a moment for panic. It is a moment for action.”</em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/AI-and-the-post-quantum-cryptography-shift.jpg
+Author: Daniel Nenni
+Published date: Wed, 23 Dec 2026 16:00:03 +0000
+
+Article: https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/
+Title: Building a SystemVerilog Simulator within an IDE
+Summary: <p>In my last <a href="https://semiwiki.com/eda/amiq-eda/375732-using-ai-for-root-cause-analysis-of-simulation-failures/">post</a>, I discussed how AMIQ EDA was using AI technology to perform root ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/article_sim_snap.png
+Author: Tom Anderson
+Published date: Wed, 23 Dec 2026 14:00:06 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
