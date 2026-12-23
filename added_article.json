@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Data Center Energy Trends Force a Rethink of Chip Power Delivery",
-    "title_vietnamese": "Xu hướng năng lượng trung tâm dữ liệu buộc phải thay đổi cách cung cấp nguồn cho chip",
-    "summary_org": "Intel Foundry published a two-part article series highlighting how artificial intelligence is transforming semiconductor power delivery requirements. As transistors become faster and packaging denser, innovative power delivery engineering is increasingly vital for future chip performance in data centers.",
-    "summary_vietnamese": "Intel Foundry đã xuất bản một loạt bài viết gồm hai phần nhấn mạnh cách trí tuệ nhân tạo đang thay đổi các yêu cầu về cung cấp nguồn cho chất bán dẫn. Khi các transistor trở nên nhanh hơn và đóng gói dày đặc hơn, kỹ thuật cung cấp nguồn cải tiến ngày càng đóng vai trò quan trọng đối với hiệu năng chip trong tương lai tại các trung tâm dữ liệu.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/374308-data-center-energy-trends-force-a-rethink-of-chip-power-delivery/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Data-Center-Energy-Trends-Force-a-Rethink-of-Chip-Power-Delivery.png",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-08T20:59:22.891439+00:00",
-    "publishedAt": "2026-10-08T17:00:53+00:00"
-  },
-  {
-    "title_org": "Finding Critical Defects Before They Become Costly Failures: Process Control For Hybrid Bonding And Advanced Packaging",
-    "title_vietnamese": "Phát hiện lỗi quan trọng trước khi gây hỏng hóc tốn kém: Kiểm soát quy trình cho Hybrid Bonding và Advanced Packaging",
-    "summary_org": "The article discusses how complementary inspection and metrology techniques can detect smaller defects in semiconductor manufacturing. It emphasizes the importance of distinguishing among a wide range of defect types within a unified workflow for advanced packaging and hybrid bonding.",
-    "summary_vietnamese": "Bài viết thảo luận về cách các kỹ thuật đo lường và kiểm tra bổ trợ có thể phát hiện các lỗi nhỏ hơn trong quá trình sản xuất chất bán dẫn. Nó nhấn mạnh tầm quan trọng của việc phân biệt giữa nhiều loại lỗi trong một quy trình thống nhất dành cho advanced packaging và hybrid bonding.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/finding-critical-defects-before-they-become-costly-failures-process-control-for-hybrid-bonding-and-advanced-packaging/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Onto_Process-Control-for-Hybrid-Bonding-fig1.webp",
-    "author": "Yong Gao",
-    "createdAt": "2026-10-09T04:15:14.962685+00:00",
-    "publishedAt": "2026-10-08T07:06:04+00:00"
-  },
-  {
-    "title_org": "Demonstrating Plasma As A Viable Alternative To KOH For LCP Metallization Applications",
-    "title_vietnamese": "Chứng minh plasma là giải pháp thay thế khả thi cho KOH trong các ứng dụng mạ kim loại LCP",
-    "summary_org": "This article discusses how optimized plasma processing can achieve effective surface roughening and activation as an alternative to KOH. It highlights plasma as a viable method for LCP metallization applications in semiconductor manufacturing.",
-    "summary_vietnamese": "Bài viết thảo luận về cách quy trình xử lý bằng plasma được tối ưu hóa có thể đạt hiệu quả cao trong việc làm nhám bề mặt và kích hoạt, đóng vai trò thay thế cho KOH. Nội dung nhấn mạnh plasma là một phương pháp khả thi cho các ứng dụng mạ kim loại LCP trong sản xuất chất bán dẫn.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/demonstrating-plasma-as-a-viable-alternative-to-koh-for-lcp-metallization-applications/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Nordson_Plasma-for-LCP-Metallization-fig12.webp",
-    "author": "Kobe Zhang",
-    "createdAt": "2026-10-09T04:15:19.710066+00:00",
-    "publishedAt": "2026-10-08T07:05:11+00:00"
-  },
-  {
     "title_org": "Closing The Visibility Gap",
     "title_vietnamese": "Thu hẹp khoảng cách tầm nhìn trong thiết kế vi mạch",
     "summary_org": "Modern semiconductor devices suffer from visibility gaps where traditional measurement techniques only capture partial views of the chip. Increasing the number of measurements does not eliminate these blind spots, as each perspective remains isolated. Advanced EDA and metrology solutions are required to gain a holistic view of the device.",
@@ -6998,5 +6956,47 @@
     "author": "Moh Kolb",
     "createdAt": "2026-12-22T21:13:56.693576+00:00",
     "publishedAt": "2026-12-22T16:00:52+00:00"
+  },
+  {
+    "title_org": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+    "title_vietnamese": "Học máy đơn điệu cho quá trình tổng hợp mặt nạ bán dẫn",
+    "summary_org": "This article discusses the application of monotonic machine learning to accelerate inverse lithography and curvilinear retargeting at advanced semiconductor process nodes. These advanced techniques help improve mask synthesis accuracy and efficiency in modern chip manufacturing.",
+    "summary_vietnamese": "Bài viết thảo luận về việc ứng dụng học máy đơn điệu nhằm tăng tốc quá trình quang khắc ngược (inverse lithography) và chỉnh sửa hình dạng mặt nạ cong (curvilinear retargeting) ở các nút tiến trình bán dẫn tiên tiến. Những kỹ thuật tiên tiến này giúp cải thiện độ chính xác và hiệu quả tổng hợp mặt nạ trong sản xuất chip hiện đại.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/12/Siemens_Monotonic-ML-Full-Chip-ILT-fig2-grid-map-scaled.jpg?fit=2560%2C1213&ssl=1",
+    "author": "Siemens EDA",
+    "createdAt": "2026-12-23T15:27:33.287637+00:00",
+    "publishedAt": "2026-12-23T08:01:51+00:00"
+  },
+  {
+    "title_org": "Blog Review: Dec. 23",
+    "title_vietnamese": "Điểm tin Blog: Ngày 23 tháng 12",
+    "summary_org": "This blog review highlights key semiconductor topics including curvilinear mask checks, die-to-die connectivity, and advancements in AI agent autonomy. It also covers open chiplets, post-quantum migration, and evolving industry standards.",
+    "summary_vietnamese": "Bài điểm tin blog này tổng hợp các chủ đề quan trọng trong ngành bán dẫn bao gồm kiểm tra mặt nạ cong (curvilinear mask), kết nối die-to-die, và sự tiến bộ trong tính tự chủ của AI agent. Nội dung cũng đề cập đến chiplet mở, quá trình chuyển đổi hậu lượng tử và các tiêu chuẩn công nghệ đang phát triển.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/blog-review-dec-23-2/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_205182431-08-26-Quantum-scaled.jpeg?fit=2560%2C1575&ssl=1",
+    "author": "Jesse Allen",
+    "createdAt": "2026-12-23T15:27:46.232434+00:00",
+    "publishedAt": "2026-12-23T08:01:00+00:00"
+  },
+  {
+    "title_org": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
+    "title_vietnamese": "",
+    "summary_org": "Năm 2026 đánh dấu bước tiến quan trọng của Việt Nam trong việc làm chủ các công nghệ chiến lược và nâng cao vị thế trên bản đồ đổi mới sáng tạo toàn cầu. Đặc biệt, tốc độ Internet của Việt Nam đã vươn lên top 10 thế giới, thể hiện sự chuyển động mạnh mẽ trong lĩnh vực khoa học công nghệ.",
+    "summary_vietnamese": "",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://i2-vnexpress.vnecdn.net/2026/12/23/KHCN-1797984907-9947-1797991358.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=lbvdv6GUmXmhMGxjx3txCg",
+    "author": "VnExpress",
+    "createdAt": "2026-12-23T15:27:57.894658+00:00",
+    "publishedAt": "2026-12-23T02:00:00+00:00"
   }
 ]

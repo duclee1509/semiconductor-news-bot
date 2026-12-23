@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/
+Title: Monotonic Machine Learning For Semiconductor Mask Synthesis
+Summary: <p>Accelerating inverse lithography and curvilinear retargeting at advanced nodes.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/12/Siemens_Monotonic-ML-Full-Chip-ILT-fig2-grid-map-scaled.jpg?fit=2560%2C1213&ssl=1
+Author: Siemens EDA
+Published date: Wed, 23 Dec 2026 08:01:51 +0000
+
+Article: https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/
+Title: Chip Industry Technical Paper Roundup: Dec. 23
+Summary: <p>Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crossta...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/06/AdobeStock_532528757-scaled.jpeg?fit=2560%2C1440&ssl=1
+Author: Linda Christensen
+Published date: Wed, 23 Dec 2026 08:01:46 +0000
+
+Article: https://semiengineering.com/blog-review-dec-23-2/
+Title: Blog Review: Dec. 23
+Summary: <p>Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/08/AdobeStock_205182431-08-26-Quantum-scaled.jpeg?fit=2560%2C1575&ssl=1
+Author: Jesse Allen
+Published date: Wed, 23 Dec 2026 08:01:00 +0000
+
+Article: https://semiwiki.com/eda/amiq-eda/377762-building-a-systemverilog-simulator-within-an-ide/
+Title: Building a SystemVerilog Simulator within an IDE
+Summary: <p>In my last <a href="https://semiwiki.com/eda/amiq-eda/375732-using-ai-for-root-cause-analysis-of-simulation-failures/">post</a>, I discussed how AMIQ EDA was using AI technology to perform root ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/article_sim_snap.png
+Author: Tom Anderson
+Published date: Wed, 23 Dec 2026 14:00:06 +0000
+
+Article: https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html
+Title: 8 dấu ấn khoa học công nghệ Việt Nam 2026
+Summary: Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa h...
+Thumbnail: https://i2-vnexpress.vnecdn.net/2026/12/23/KHCN-1797984907-9947-1797991358.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=lbvdv6GUmXmhMGxjx3txCg
+Author: VnExpress
+Published date: Wed, 23 Dec 2026 02:00:00 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
