@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "CASPA CEO Summit and Why it Matters",
-    "title_vietnamese": "Hội nghị thượng đỉnh CEO CASPA và tầm quan trọng của sự kiện",
-    "summary_org": "The author expresses excitement about attending the CASPA CEO Summit and moderating a panel discussion with three prominent AI startup CEOs. They also invite attendees to join the upcoming banquet event.",
-    "summary_vietnamese": "Tác giả bày tỏ sự hào hứng khi tham gia Hội nghị thượng đỉnh CEO CASPA và đóng vai trò điều phối một phiên thảo luận với CEO của ba startup AI nổi bật. Họ cũng gửi lời mời khách tham dự buổi tiệc chiêu đãi sắp diễn ra.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/events/374362-caspa-ceo-summit-and-why-it-matters/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/400x400-block.png",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-09T14:54:44.172661+00:00",
-    "publishedAt": "2026-10-09T13:00:18+00:00"
-  },
-  {
     "title_org": "TSMC 2026 OIP Ecosystem Forum Summary",
     "title_vietnamese": "Tóm tắt Diễn đàn Hệ sinh thái OIP 2026 của TSMC",
     "summary_org": "TSMC's 2026 Open Innovation Platform Forum highlighted artificial intelligence as the primary driver transforming semiconductor design. The event emphasized that achieving faster chips demands holistic advancements across logic, memory, advanced packaging, interconnects, power delivery, and design methodologies. TSMC positioned its partner ecosystem as central to tackling these complex system-level challenges.",
@@ -6998,5 +6984,19 @@
     "author": "Tom Anderson",
     "createdAt": "2026-12-23T21:01:25.321090+00:00",
     "publishedAt": "2026-12-23T14:00:06+00:00"
+  },
+  {
+    "title_org": "CXO Interview with Gilligan Choe of Chips&Media",
+    "title_vietnamese": "Phỏng vấn CXO: Gilligan Choe từ Chips&Media",
+    "summary_org": "This article features an interview with Gilligan Choe, Head of Sales at Chips&Media, who brings over 20 years of experience in the semiconductor and silicon IP licensing industry. The interview highlights his extensive background, including his long-standing tenure at Chips&Media and education from Seoul National University.",
+    "summary_vietnamese": "Bài viết này nổi bật với cuộc phỏng vấn ông Gilligan Choe, Giám đốc Kinh doanh tại Chips&Media, người có hơn 20 năm kinh nghiệm trong ngành bán dẫn và cấp phép silicon IP. Cuộc phỏng vấn nhấn mạnh bề dày kinh nghiệm của ông, bao gồm thời gian gắn bó lâu năm với Chips&Media và nền tảng học vấn từ Đại học Quốc gia Seoul.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/ip/chipsmedia/377789-cxo-interview-with-gilligan-choe-of-chipsmedia/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Gilligan-Choe_-AI-Video-Systems.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-24T04:40:10.565881+00:00",
+    "publishedAt": "2026-12-23T18:00:12+00:00"
   }
 ]
