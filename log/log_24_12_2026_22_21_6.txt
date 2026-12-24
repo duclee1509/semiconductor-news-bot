@@ -1,0 +1,8 @@
+Article: https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/
+Title: No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster
+Summary: <p>When a program can&#8217;t hit its dates, we reach for the shortcuts. Add headcount. Spend money. Raise the goal. Roll out a new framework from the top.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/article_sim_snap.png
+Author: Joel Jorgensen
+Published date: Thu, 24 Dec 2026 14:00:10 +0000
+
+Completed! Added a total of 1 new news items to Firebase.
