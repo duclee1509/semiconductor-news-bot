@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/
+Title: CTO Interview with Graeme Hickey of PQShield
+Summary: <div dir="ltr"></div>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Graeme-Hickey-on-Post-Quantum-Security.jpg
+Author: Daniel Nenni
+Published date: Thu, 24 Dec 2026 18:00:44 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/
+Title: Agentic AI is Making Memory and Packaging Part of the Compute Problem
+Summary: <p>IEDM 2026 broke another record this year with both papers submitted and registrations. This has been an amazing year for the semiconductor industry, absolutely. In addition to the conference the...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/IMG_2019-scaled.jpeg
+Author: Daniel Nenni
+Published date: Thu, 24 Dec 2026 16:00:38 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

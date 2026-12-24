@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Hyper-NA EUV: The Next Frontier in Chipmaking Could Arrive in 2036",
-    "title_vietnamese": "Hyper-NA EUV: Kỷ nguyên tiếp theo trong chế tạo chip có thể đến vào năm 2036",
-    "summary_org": "The article discusses the ongoing advancements in EUV lithography, highlighting insights from the premier SPIE lithography conference in Silicon Valley. It introduces the concept of Hyper-NA EUV as the next potential frontier in chipmaking, projected to arrive around 2036.",
-    "summary_vietnamese": "Bài viết thảo luận về những tiến bộ liên tục trong công nghệ quang khắc EUV, đồng thời làm nổi bật những thông tin từ hội nghị quang khắc hàng đầu SPIE tại Thung lũng Silicon. Bài viết cũng giới thiệu khái niệm Hyper-NA EUV như một cột mốc tiềm năng tiếp theo trong ngành chế tạo chip, dự kiến sẽ ra mắt vào khoảng năm 2036.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/lithography/374764-hyper-na-euv-the-next-frontier-in-chipmaking-could-arrive-in-2036/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Hyper-NA-The-Next-Frontier-in-Chipmaking-and-When-It-Could-Arrive.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-10T16:50:51.232107+00:00",
-    "publishedAt": "2026-10-10T12:00:54+00:00"
-  },
-  {
-    "title_org": "Ngành bán dẫn, logistics vào ‘tầm ngắm’ đào tạo nhân lực của TP.HCM",
-    "title_vietnamese": "",
-    "summary_org": "TP.HCM đang nghiên cứu bổ sung ngành công nghệ bán dẫn, logistics và quản lý chuỗi cung ứng vào đề án đào tạo nhân lực trình độ quốc tế. Bên cạnh đó, các lĩnh vực như công nghệ số, robot - tự động hóa và năng lượng tái tạo cũng được đưa vào nhóm ngành ưu tiên nghiên cứu phát triển.",
-    "summary_vietnamese": "",
-    "source": "Báo Tuổi Trẻ",
-    "url": "https://tuoitre.vn/nganh-ban-dan-logistics-vao-tam-ngam-dao-tao-nhan-luc-cua-tphcm-100261011140348941.htm",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/10/11/rachthuduc-chautuan-65-1791701818295761197405-222-0-1562-2560-crop-17917019342092066582940.jpg",
-    "author": "Châu Tuấn",
-    "createdAt": "2026-10-11T10:31:37.578177+00:00",
-    "publishedAt": "2026-10-11T15:10:00+00:00"
-  },
-  {
     "title_org": "CEO Interview with Alex Higginbottom of Zenithon",
     "title_vietnamese": "Phỏng vấn CEO Alex Higginbottom của Zenithon",
     "summary_org": "Alex Higginbottom is the co-founder and CEO of Zenithon, a company established in July 2025 to develop the world's first models for extreme physics. With a background in deeptech commercialization and fusion research, he left his PhD studies after one year to launch the startup.",
@@ -6998,5 +6970,33 @@
     "author": "Joel Jorgensen",
     "createdAt": "2026-12-24T15:21:13.905667+00:00",
     "publishedAt": "2026-12-24T14:00:10+00:00"
+  },
+  {
+    "title_org": "CTO Interview with Graeme Hickey of PQShield",
+    "title_vietnamese": "Phỏng vấn CTO Graeme Hickey của PQShield",
+    "summary_org": "This article features an interview with Graeme Hickey, the Chief Technology Officer at post-quantum cryptography company PQShield. He brings over 30 years of experience in the semiconductor industry, specializing in the development, productization, and commercialization of silicon and intellectual property across the full technology lifecycle.",
+    "summary_vietnamese": "Bài viết này giới thiệu cuộc phỏng vấn với Graeme Hickey, Giám đốc Công nghệ (CTO) tại công ty mật mã hậu lượng tử PQShield. Ông mang lại hơn 30 năm kinh nghiệm trong ngành bán dẫn, chuyên gia về phát triển, thương mại hóa silicon và sở hữu trí tuệ trong toàn bộ vòng đời công nghệ.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Graeme-Hickey-on-Post-Quantum-Security.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-24T20:59:29.101047+00:00",
+    "publishedAt": "2026-12-24T18:00:44+00:00"
+  },
+  {
+    "title_org": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
+    "title_vietnamese": "AI chủ động (Agentic AI) đang biến bộ nhớ và công nghệ đóng gói thành một phần của bài toán điện toán",
+    "summary_org": "The article discusses highlights from IEDM 2026, which broke records in both paper submissions and registrations, reflecting a remarkable year for the semiconductor industry. It also highlights an exclusive dinner panel sponsored by Applied Materials, which focused on how agentic AI is transforming memory and packaging within the compute landscape.",
+    "summary_vietnamese": "Bài viết đề cập đến những điểm nổi bật từ hội nghị IEDM 2026 khi phá vỡ các kỷ lục về số lượng bài báo gửi về và lượt đăng ký, phản ánh một năm tuyệt vời của ngành công nghiệp bán dẫn. Sự kiện cũng nhấn mạnh buổi thảo luận bàn tiệc do Applied Materials tài trợ, tập trung vào cách AI chủ động (agentic AI) đang biến đổi bộ nhớ và công nghệ đóng gói trong hệ sinh thái điện toán.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/IMG_2019-scaled.jpeg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-24T20:59:35.868138+00:00",
+    "publishedAt": "2026-12-24T16:00:38+00:00"
   }
 ]
