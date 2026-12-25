@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/eda/synopsys/377888-synopsys-at-40-four-decades-of-technology-innovation/
+Title: Synopsys at 40: Four Decades of Technology Innovation
+Summary: <p>As the son of a pilot, all I ever wanted was to become one myself—until I discovered the technology that made aviation possible. That fascination led me to explore the technology behind the tech...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Synopsys-at-40_-From-silicon-to-systems.jpg
+Author: Daniel Nenni
+Published date: Fri, 25 Dec 2026 14:00:06 +0000
+
+Article: https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html
+Title: Nỗi lo sinh viên ngành bán dẫn khó tìm việc
+Summary: Số lượng tuyển dụng chưa nhiều, trong khi AI có thể làm thay một số công đoạn, khiến các chuyên gia lo sinh viên bán dẫn khó tìm việc.
+Thumbnail: https://i2-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-03792-1798182855-5867-1798183156.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=t_RtmPdHpJTIf0HvFNFrcw
+Author: Lưu Quý
+Published date: Fri, 25 Dec 2026 07:30:38 +0000
+
+Completed! Added a total of 2 new news items to Firebase.
