@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/
+Title: Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration
+Summary: <p>The semiconductor industry is undergoing a fundamental transformation driven by the rapid advancement of artificial intelligence (AI). For more than five decades, Moore’s Law has guided technolo...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Intel-inspired-blue-technology-infographic.jpg
+Author: Daniel Nenni
+Published date: Fri, 25 Dec 2026 16:00:36 +0000
+
+Article: https://vnexpress.net/trung-quoc-doa-tra-dua-khi-ong-trump-noi-se-ky-du-luat-siet-ban-chip-5160012.html
+Title: Trung Quốc dọa trả đũa khi ông Trump nói sẽ ký dự luật siết bán chip
+Summary: Bắc Kinh tuyên bố sẽ đáp trả nếu Tổng thống Mỹ ký dự luật hạn chế bán chip và thiết bị sản xuất chip sang nước này.
+Thumbnail: https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/Screenshot20261225101653-17981-6154-8387-1798168636.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=LcJtRTI9Lc4YDzCjOJKCHg
+Author: Hà Thu
+Published date: Fri, 25 Dec 2026 05:00:00 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

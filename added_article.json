@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "CEO Interview with Lieuwke de Jong of Sweet Atoms",
-    "title_vietnamese": "Phỏng vấn CEO Lieuwke de Jong của Sweet Atoms",
-    "summary_org": "This article features a CEO interview with Lieuwke de Jong, a globally experienced executive operating at the intersection of industry, government, and innovation. His extensive career spans sectors such as defense, aerospace, energy, life sciences, and advanced materials, connecting stakeholders across various fields.",
-    "summary_vietnamese": "Bài viết này giới thiệu cuộc phỏng vấn với Lieuwke de Jong, một nhà điều hành có kinh nghiệm toàn cầu hoạt động tại giao điểm giữa công nghiệp, chính phủ và đổi mới sáng tạo. Sự nghiệp của ông trải dài qua các lĩnh vực như quốc phòng, hàng không vũ trụ, năng lượng, khoa học đời sống và vật liệu tiên tiến, kết nối các bên liên quan trên nhiều lĩnh vực.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/ceo-interviews/374595-ceo-interview-with-lieuwke-de-jong-of-sweet-atoms/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Lieuwke-de-Jong.jpeg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-11T17:14:39.164090+00:00",
-    "publishedAt": "2026-10-11T13:00:11+00:00"
-  },
-  {
-    "title_org": "DAC 2027 Opens Call for Contributions as AI Reshapes Chip Design",
-    "title_vietnamese": "DAC 2027 chính thức nhận bài tham luận trong bối cảnh AI định hình lại thiết kế chip",
-    "summary_org": "The Design Automation Conference (DAC) has officially opened its call for contributions for the 2027 event. A long-time attendee reflects on his decades of experience attending the premier semiconductor ecosystem conference as artificial intelligence continues to transform chip design.",
-    "summary_vietnamese": "Hội nghị Tự động hóa Thiết kế (DAC) đã chính thức mở cổng nhận bài tham luận cho sự kiện năm 2027. Một người tham dự lâu năm chia sẻ những hồi tưởng về hành trình hàng chục năm tham gia hội nghị hệ sinh thái bán dẫn hàng đầu này trong bối cảnh trí tuệ nhân tạo tiếp tục chuyển đổi phương thức thiết kế chip.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/events/374512-dac-2027-opens-call-for-contributions-as-ai-reshapes-chip-design/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/DAC-2027-AI-reshapes-chip-design.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-11T23:24:53.641608+00:00",
-    "publishedAt": "2026-10-11T19:00:56+00:00"
-  },
-  {
     "title_org": "Startup Funding: Q3 2026",
     "title_vietnamese": "Đầu tư khởi nghiệp: Quý 3 năm 2026",
     "summary_org": "In the third quarter of 2026, 80 semiconductor startups successfully raised a total of $8.5 billion. Major funding rounds were predominantly secured by companies focusing on data movement and memory technologies.",
@@ -6998,5 +6970,33 @@
     "author": "Lưu Quý",
     "createdAt": "2026-12-25T15:26:07.141055+00:00",
     "publishedAt": "2026-12-25T07:30:38+00:00"
+  },
+  {
+    "title_org": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
+    "title_vietnamese": "Đổi mới chất bán dẫn thúc đẩy bởi AI của Intel: Từ thu nhỏ linh kiện đến tích hợp hệ thống",
+    "summary_org": "The semiconductor industry is experiencing a fundamental transformation driven by rapid advancements in artificial intelligence. For over five decades, Moore's Law has directed technological progress through transistor scaling, enhancing performance and integration. The article explores how Intel leverages AI-driven innovations to advance from traditional device scaling to advanced system integration.",
+    "summary_vietnamese": "Ngành công nghiệp bán dẫn đang trải qua sự chuyển đổi căn bản được thúc đẩy bởi những tiến bộ nhanh chóng của trí tuệ nhân tạo. Trong hơn năm thập kỷ, định luật Moore đã dẫn dắt tiến bộ công nghệ thông qua việc thu nhỏ bóng bán dẫn, nâng cao hiệu năng và độ tích hợp. Bài viết khám phá cách Intel tận dụng các đổi mới do AI điều hướng để tiến1 từ việc thu nhỏ thiết bị truyền thống sang tích hợp hệ thống nâng cao.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Intel-inspired-blue-technology-infographic.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-25T21:03:45.649823+00:00",
+    "publishedAt": "2026-12-25T16:00:36+00:00"
+  },
+  {
+    "title_org": "Trung Quốc dọa trả đũa khi ông Trump nói sẽ ký dự luật siết bán chip",
+    "title_vietnamese": "",
+    "summary_org": "Bắc Kinh tuyên bố sẽ có biện pháp đáp trả nếu Mỹ thông qua dự luật mới siết chặt việc xuất khẩu chip và thiết bị sản xuất chip sang Trung Quốc. Động thái này làm gia tăng căng thẳng địa chính trị trong chuỗi cung ứng bán dẫn toàn cầu.",
+    "summary_vietnamese": "",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/trung-quoc-doa-tra-dua-khi-ong-trump-noi-se-ky-du-luat-siet-ban-chip-5160012.html",
+    "category": "VietNam",
+    "isPolicy": true,
+    "thumbnail": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/Screenshot20261225101653-17981-6154-8387-1798168636.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=LcJtRTI9Lc4YDzCjOJKCHg",
+    "author": "Hà Thu",
+    "createdAt": "2026-12-25T21:04:05.170705+00:00",
+    "publishedAt": "2026-12-25T05:00:00+00:00"
   }
 ]
