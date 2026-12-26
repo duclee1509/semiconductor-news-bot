@@ -1,8 +1,0 @@
-Article: https://semiengineering.com/chip-industry-week-in-review-168/
-Title: Chip Industry Week In Review
-Summary: <p> IEDM pushes scaling limits; US chip investments surge; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage ...
-Thumbnail: https://semiengineering.com/wp-content/uploads/2019/09/iStock-822081298.jpg?fit=788%2C443&ssl=1
-Author: The SE Staff
-Published date: Fri, 18 Dec 2026 08:01:34 +0000
-
-Completed! Added a total of 1 new news items to Firebase.
