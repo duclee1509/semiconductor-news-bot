@@ -1,0 +1,8 @@
+Article: https://spectrum.ieee.org/analog-ai-chips
+Title: Power-Hungry Data Centers Welcome Analog Chips in 2027
+Summary: <img src="https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&amp;width=1200&amp;height=800&amp;coordinates=0%2C2...
+Thumbnail: https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1200&height=600&coordinates=0%2C446%2C0%2C446
+Author: Rahul Rao
+Published date: Sat, 26 Dec 2026 15:00:02 +0000
+
+Completed! Added a total of 1 new news items to Firebase.

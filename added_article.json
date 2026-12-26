@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Startup Funding: Q3 2026",
-    "title_vietnamese": "Đầu tư khởi nghiệp: Quý 3 năm 2026",
-    "summary_org": "In the third quarter of 2026, 80 semiconductor startups successfully raised a total of $8.5 billion. Major funding rounds were predominantly secured by companies focusing on data movement and memory technologies.",
-    "summary_vietnamese": "Trong quý 3 năm 2026, 80 startup trong lĩnh vực bán dẫn đã huy động thành công tổng cộng 8,5 tỷ USD. Các vòng gọi vốn lớn chủ yếu thuộc về các công ty tập trung vào công nghệ di chuyển dữ liệu và bộ nhớ.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/startup-funding-q3-2026/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_125364811-startup-funding-03-23-23-scaled.jpeg?fit=2560%2C1707&ssl=1",
-    "author": "Jesse Allen",
-    "createdAt": "2026-10-12T11:48:48.401052+00:00",
-    "publishedAt": "2026-10-12T07:01:27+00:00"
-  },
-  {
     "title_org": "CTO Interview with Dr. Zakir Syed of ClockEdge",
     "title_vietnamese": "Phỏng vấn CTO Dr. Zakir Syed của ClockEdge",
     "summary_org": "This article features an interview with Dr. Zakir Syed, Co-founder and CTO of ClockEdge, discussing his over 30 years of experience in electronic design automation (EDA) and semiconductor verification. He shares insights into the development of specialized simulation technology for advanced semiconductor clock networks.",
@@ -6998,5 +6984,19 @@
     "author": "Hà Thu",
     "createdAt": "2026-12-25T21:04:05.170705+00:00",
     "publishedAt": "2026-12-25T05:00:00+00:00"
+  },
+  {
+    "title_org": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "title_vietnamese": "Trung tâm dữ liệu khát điện chào đón chip analog vào năm 2027",
+    "summary_org": "In 2027, chipmakers like Mythic AI and EnCharge AI plan to introduce hybrid analog-digital chips to tackle the hefty workloads of large language models. By performing computations directly within memory to bypass the von Neumann bottleneck, these analog solutions promise to drastically reduce the massive power consumption plaguing modern data centers. Although facing challenges with accuracy and scalability, these advancements could pave the way for energy-efficient AI computing at the edge and in data centers.",
+    "summary_vietnamese": "Vào năm 2027, các nhà sản xuất chip như Mythic AI và EnCharge AI dự định ra mắt các dòng chip lai analog-số nhằm xử lý khối lượng công việc nặng nhọc của các mô hình ngôn ngữ lớn (LLM). Bằng cách thực hiện các phép tính trực tiếp trong bộ nhớ để vượt qua nút cổ chai von Neumann, các giải pháp analog này hứa hẹn sẽ giảm đáng kể mức tiêu thụ điện năng khổng lồ đang gây khó khăn cho các trung tâm dữ liệu hiện đại. Dù vẫn đối mặt với các thách thức về độ chính xác và khả năng mở rộng, những tiến bộ này có thể mở đường cho điện toán AI tiết kiệm năng lượng tại biên và trong trung tâm dữ liệu.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/analog-ai-chips",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1200&height=600&coordinates=0%2C446%2C0%2C446",
+    "author": "Rahul Rao",
+    "createdAt": "2026-12-26T19:53:37.189267+00:00",
+    "publishedAt": "2026-12-26T15:00:02+00:00"
   }
 ]
