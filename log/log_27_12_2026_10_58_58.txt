@@ -1,0 +1,8 @@
+Article: https://vnexpress.net/bo-tang-toc-suy-luan-ai-doat-giai-nhat-thiet-ke-vi-mach-tp-hcm-5160571.html
+Title: Bộ tăng tốc suy luận AI đoạt giải nhất thiết kế vi mạch TP HCM
+Summary: Phalanx, bộ tăng tốc suy luận cho các mô hình Transformer dựa trên kiến trúc Google TPU v2, đoạt giải nhất cuộc thi thiết kế vi mạch tại TP HCM.
+Thumbnail: https://i2-vnexpress.vnecdn.net/2026/12/27/img-1798335008-4264-1798335308.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=T5WW-A_wlHTdISwgOVJ0QQ
+Author: Bảo Lâm
+Published date: Sun, 27 Dec 2026 01:35:40 +0000
+
+Completed! Added a total of 1 new news items to Firebase.

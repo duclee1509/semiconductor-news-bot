@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "CTO Interview with Dr. Zakir Syed of ClockEdge",
-    "title_vietnamese": "Phỏng vấn CTO Dr. Zakir Syed của ClockEdge",
-    "summary_org": "This article features an interview with Dr. Zakir Syed, Co-founder and CTO of ClockEdge, discussing his over 30 years of experience in electronic design automation (EDA) and semiconductor verification. He shares insights into the development of specialized simulation technology for advanced semiconductor clock networks.",
-    "summary_vietnamese": "Bài viết này là cuộc phỏng vấn với Tiến sĩ Zakir Syed, Đồng sáng lập kiêm Giám đốc Công nghệ (CTO) của ClockEdge, thảo luận về hơn 30 năm kinh nghiệm của ông trong lĩnh vực tự động hóa thiết kế điện tử (EDA) và kiểm tra vi mạch bán dẫn. Ông chia sẻ những góc nhìn chuyên sâu về việc phát triển công nghệ mô phỏng chuyên specialized dành cho các mạng lưới xung nhịp bán dẫn tiên tiến.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/eda/clockedge/374633-cto-interview-with-dr-zakir-syed-of-clockedge/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Photo-Zakir-960x1200.png",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-12T20:48:35.007958+00:00",
-    "publishedAt": "2026-10-12T19:00:28+00:00"
-  },
-  {
     "title_org": "Chips&Media targets AI memory bottlenecks with new compression IP",
     "title_vietnamese": "Chips&Media giải quyết bài toán nghẽn cổ chai bộ nhớ AI bằng IP nén mới",
     "summary_org": "Chips&Media has introduced a new Feature Map Compression IP designed to overcome data movement bottlenecks in artificial intelligence hardware. This technology marks the South Korean semiconductor IP supplier's strategic expansion beyond traditional video applications.",
@@ -6998,5 +6984,19 @@
     "author": "Rahul Rao",
     "createdAt": "2026-12-26T19:53:37.189267+00:00",
     "publishedAt": "2026-12-26T15:00:02+00:00"
+  },
+  {
+    "title_org": "Bộ tăng tốc suy luận AI đoạt giải nhất thiết kế vi mạch TP HCM",
+    "title_vietnamese": "",
+    "summary_org": "Bộ tăng tốc suy luận AI mang tên Phalanx, dựa trên kiến trúc Google TPU v2 dành cho các mô hình Transformer, đã xuất sắc giành giải nhất tại cuộc thi thiết kế vi mạch TP.HCM. Thành tựu này đánh dấu bước tiến quan trọng trong năng lực thiết kế vi mạch tiên tiến của cộng đồng công nghệ địa phương, thu hút sự quan tâm lớn của thị trường bán dẫn. Sản phẩm minh chứng cho khả năng làm chủ các công nghệ phần cứng phức tạp phục vụ trí tuệ nhân tạo.",
+    "summary_vietnamese": "",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/bo-tang-toc-suy-luan-ai-doat-giai-nhat-thiet-ke-vi-mach-tp-hcm-5160571.html",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://i2-vnexpress.vnecdn.net/2026/12/27/img-1798335008-4264-1798335308.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=T5WW-A_wlHTdISwgOVJ0QQ",
+    "author": "Bảo Lâm",
+    "createdAt": "2026-12-27T03:59:07.893850+00:00",
+    "publishedAt": "2026-12-27T01:35:40+00:00"
   }
 ]
