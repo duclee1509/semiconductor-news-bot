@@ -1,0 +1,43 @@
+Article: https://spectrum.ieee.org/top-semiconductor-news-2026
+Title: The Top 5 Semiconductor Stories of 2026
+Summary: <img src="https://spectrum.ieee.org/media-library/close-up-of-a-patterned-microchip-die-with-intricate-gold-circuitry-on-a-dark-background.jpg?id=68963293&amp;width=1245&amp;height=700&amp;coordina...
+Thumbnail: https://spectrum.ieee.org/media-library/close-up-of-a-patterned-microchip-die-with-intricate-gold-circuitry-on-a-dark-background.jpg?id=68963293&width=1200&height=600&coordinates=0%2C341%2C0%2C271
+Author: Samuel K. Moore
+Published date: Mon, 28 Dec 2026 14:00:02 +0000
+
+Article: https://semiwiki.com/security/377704-post-quantum-cryptography-in-the-hardware-root-of-trust/
+Title: Post-Quantum Cryptography in the Hardware Root of Trust
+Summary: <p><em><strong>By Dr. Paul Lo</strong></em></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Silicon-roots-of-post-quantum-security-768x432-1.jpg
+Author: Admin
+Published date: Mon, 28 Dec 2026 18:00:19 +0000
+
+Article: https://semiwiki.com/eda/377848-chinas-ai-agents-take-on-chip-verification-challenging-u-s-eda-dominance/
+Title: China’s AI Agents Take on Chip Verification, Challenging U.S. EDA Dominance
+Summary: <p>In 1994, an undetected error in the division logic of the Pentium processor cost Intel $475 million. It only occurred in about one in nine billion calculations. Simulation-based testing missed i...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Designer-3.png
+Author: Jonah McLeod
+Published date: Mon, 28 Dec 2026 16:00:02 +0000
+
+Article: https://semiwiki.com/eda/chipagents-ai/377774-chipagents-named-startup-of-the-year-from-agentic-ai-to-the-future-of-semiconductor-engineering/
+Title: ChipAgents Named Startup of the Year: From Agentic AI to the Future of Semiconductor Engineering
+Summary: <p>The semiconductor industry&#8217;s transition toward artificial intelligence-native engineering has reached another important milestone. On December 9, 2026, ChipAgents announced that it had bee...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/ChipAgents-Named-Startup-of-the-Year.jpg
+Author: Daniel Nenni
+Published date: Mon, 28 Dec 2026 14:00:34 +0000
+
+Article: https://semiwiki.com/ceo-interviews/377719-ceo-interview-with-kevin-berghoff-of-quantumdiamonds/
+Title: CEO Interview with Kevin Berghoff of QuantumDiamonds
+Summary: <p>Kevin Berghoff is co-founder and CEO of QuantumDiamonds, where he leads commercial strategy, fundraising and partnerships. Before starting the company he was a consultant at McKinsey &#38; Compa...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Seeing-Current-in-3D.jpg
+Author: Daniel Nenni
+Published date: Sun, 27 Dec 2026 16:00:00 +0000
+
+Article: https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html
+Title: Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện
+Summary: Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu Vinachem phát triển hóa chất tinh khiết phục vụ công nghiệp bán dẫn, vật liệu mới, pin và ắc quy cho xe điện.
+Thumbnail: https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm31-wm31-base641798462681624473831-3299-3616-1798468597.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=tPyh0s2ajk2vQqcratvL5g
+Author: Phương Dung
+Published date: Mon, 28 Dec 2026 17:00:00 +0000
+
+Completed! Added a total of 6 new news items to Firebase.
