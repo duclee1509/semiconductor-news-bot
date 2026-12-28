@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/
+Title: PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy
+Summary: <p>Why PDF Solutions should increasingly be valued as infrastructure for autonomous semiconductor manufacturing.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Midnight-navy-corporate-wafer-infographic.jpg
+Author: Niles Moser
+Published date: Sun, 27 Dec 2026 18:00:21 +0000
+
+Article: https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/
+Title: How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads
+Summary: <p><span style="font-weight: 400;"></span></p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Gemini_Generated_Image_7bd53b5f6c8bc87f-scaled.jpeg
+Author: Piyush Bag
+Published date: Sun, 27 Dec 2026 14:00:15 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

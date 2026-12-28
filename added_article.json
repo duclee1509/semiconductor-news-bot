@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Chips&Media targets AI memory bottlenecks with new compression IP",
-    "title_vietnamese": "Chips&Media giải quyết bài toán nghẽn cổ chai bộ nhớ AI bằng IP nén mới",
-    "summary_org": "Chips&Media has introduced a new Feature Map Compression IP designed to overcome data movement bottlenecks in artificial intelligence hardware. This technology marks the South Korean semiconductor IP supplier's strategic expansion beyond traditional video applications.",
-    "summary_vietnamese": "Chips&Media đã giới thiệu một IP nén Feature Map mới được thiết kế để khắc phục tình trạng nghẽn cổ chai trong việc truyền tải dữ liệu trên phần cứng trí tuệ nhân tạo. Công nghệ này đánh dấu bước mở rộng chiến lược của nhà cung cấp IP bán dẫn Hàn Quốc này vượt ra ngoài các ứng dụng video truyền thống.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/ip/chipsmedia/374498-chipsmedia-targets-ai-memory-bottlenecks-with-new-compression-ip/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/ChipsMedia-targets-AI-memory-bottlenecks-with-new-compression-IP.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-12T20:48:38.841749+00:00",
-    "publishedAt": "2026-10-12T17:00:08+00:00"
-  },
-  {
-    "title_org": "Overcoming the Edge AI Power Wall with Low-Voltage Foundation IP",
-    "title_vietnamese": "Vượt qua rào cản năng lượng của Edge AI bằng IP nền tảng điện áp thấp",
-    "summary_org": "As AI workloads shift to endpoint hardware, edge AI devices struggle to meet real-time inference demands within strict power and thermal limits. With traditional silicon scaling slowing down, engineering teams are increasingly turning to innovative solutions like low-voltage foundation IP to overcome this power wall.",
-    "summary_vietnamese": "Khi khối lượng công việc AI chuyển dịch sang phần cứng đầu cuối, các thiết bị edge AI gặp khó khăn trong việc đáp ứng nhu cầu suy luận thời gian thực trong giới hạn nghiêm ngặt về năng lượng và nhiệt. Do việc thu nhỏ silicon truyền thống đang chậm lại, các kỹ sư đang ngày càng chuyển sang các giải pháp đổi mới như IP nền tảng điện áp thấp để vượt qua rào cản năng lượng này.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/artificial-intelligence/374757-overcoming-the-edge-ai-power-wall-with-low-voltage-foundation-ip/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Voltage-Regions-and-Impact-of-Voltage-Scaling.png",
-    "author": "Kalar Rajendiran",
-    "createdAt": "2026-10-12T20:48:41.772921+00:00",
-    "publishedAt": "2026-10-12T15:00:42+00:00"
-  },
-  {
     "title_org": "Keysight Advances its Design Software with Agentic AI",
     "title_vietnamese": "Keysight tích hợp Trí tuệ nhân tạo tác tử (Agentic AI) vào phần mềm thiết kế vi mạch",
     "summary_org": "Keysight Technologies has updated its Advanced Design System (ADS) 2027 software to support integration with custom AI agents and large language models. This new capability allows radio frequency engineers to leverage AI for generating and optimizing complex circuits. The advancement marks a significant step in bringing modern AI automation to RF engineering workflows.",
@@ -6998,5 +6970,33 @@
     "author": "Bảo Lâm",
     "createdAt": "2026-12-27T03:59:07.893850+00:00",
     "publishedAt": "2026-12-27T01:35:40+00:00"
+  },
+  {
+    "title_org": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
+    "title_vietnamese": "PDF Solutions: Từ một công ty phần mềm cải thiện năng suất ngách đến 'người thu phí' đối với sự tự chủ ngành bán dẫn",
+    "summary_org": "This article discusses the evolution of PDF Solutions, arguing that the company is transitioning from a niche yield-improvement software provider into essential infrastructure for autonomous semiconductor manufacturing. The author reflects on past investment theses involving IYR and Gainshare to highlight the company's long-term upside potential.",
+    "summary_vietnamese": "Bài viết thảo luận về sự chuyển mình của PDF Solutions, cho rằng công ty đang chuyển đổi từ một nhà cung cấp phần mềm cải thiện năng suất ngách thành cơ sở hạ tầng thiết yếu cho sản xuất bán dẫn tự động. Tác giả nhìn lại các luận điểm đầu tư trước đây liên quan đến IYR và Gainshare để làm nổi bật tiềm năng tăng trưởng dài hạn của công ty.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Midnight-navy-corporate-wafer-infographic.jpg",
+    "author": "Niles Moser",
+    "createdAt": "2026-12-28T04:27:47.404219+00:00",
+    "publishedAt": "2026-12-27T18:00:21+00:00"
+  },
+  {
+    "title_org": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads",
+    "title_vietnamese": "Phòng thí nghiệm phần cứng sử dụng bộ giả lập lưu lượng mạng để kiểm thử khối lượng công việc AI như thế nào",
+    "summary_org": "Power measurements and thermal simulations are critical steps for validation engineers when evaluating data center network switches. To test these devices under realistic conditions, hardware labs utilize network traffic emulators such as those from Keysight to handle complex AI network workloads.",
+    "summary_vietnamese": "Đo lường công suất và mô phỏng nhiệt là những bước quan trọng đối với các kỹ sư kiểm định khi đánh giá switch mạng trung tâm dữ liệu. Để kiểm tra các thiết bị này trong điều kiện thực tế, các phòng thí nghiệm phần cứng sử dụng các bộ giả lập lưu lượng mạng như của Keysight nhằm xử lý các khối lượng công việc mạng AI phức tạp.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Gemini_Generated_Image_7bd53b5f6c8bc87f-scaled.jpeg",
+    "author": "Piyush Bag",
+    "createdAt": "2026-12-28T04:27:51.492807+00:00",
+    "publishedAt": "2026-12-27T14:00:15+00:00"
   }
 ]
