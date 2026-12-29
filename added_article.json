@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "U.S. Chip Firms Bet Big on R&D",
-    "title_vietnamese": "Các hãng sản xuất chip Mỹ đầu tư mạnh tay vào hoạt động R&D",
-    "summary_org": "U.S. semiconductor firms and international giants are pouring billions into private R&D facilities, driven heavily by soaring demand and revenue growth from the artificial intelligence boom. Companies like Applied Materials are also leveraging AI tools to accelerate material discovery and inviting key industry partners directly into their labs to shorten the time from discovery to commercialization.",
-    "summary_vietnamese": "Các công ty bán dẫn Mỹ và các gã khổng lồ quốc tế đang rót hàng tỷ USD vào các cơ sở R&D tư nhân, được thúc đẩy mạnh mẽ bởi nhu cầu và doanh thu bùng nổ từ làn sóng trí tuệ nhân tạo (AI). Các doanh nghiệp như Applied Materials cũng đang tận dụng các công cụ AI để đẩy nhanh quá trình khám phá vật liệu và mời các đối tác lớn trong ngành vào trực tiếp phòng thí nghiệm của họ nhằm rút ngắn thời gian từ khâu nghiên cứu đến thương mại hóa.",
-    "source": "IEEE Spectrum - Semiconductors",
-    "url": "https://spectrum.ieee.org/semiconductor-research",
-    "category": "International",
-    "isPolicy": true,
-    "thumbnail": "https://spectrum.ieee.org/media-library/a-worker-in-a-clean-suit-using-a-front-opening-unified-pod-for-semiconductor-wafers.jpg?id=68417267&width=1200&height=600&coordinates=0%2C326%2C0%2C299",
-    "author": "Lucas Laursen",
-    "createdAt": "2026-10-13T20:57:23.100526+00:00",
-    "publishedAt": "2026-10-13T11:00:05+00:00"
-  },
-  {
     "title_org": "Interview with Eric Hong, VP of Engineering at Mixel, a Silvaco Company",
     "title_vietnamese": "Phỏng vấn Eric Hong, Phó Chủ tịch Kỹ thuật tại Mixel, một công ty thuộc Silvaco",
     "summary_org": "This article introduces Eric Hong, Vice President of Engineering at Mixel (a Silvaco company), who leads the development of analog and mixed-signal IP such as high-speed PHY and SerDes solutions. Before joining Mixel, he held key technical and leadership positions at major technology companies including Nvidia, eSilicon, Samsung Electro-Mechanics, and Intel.",
@@ -6998,5 +6984,19 @@
     "author": "Technical Paper Link",
     "createdAt": "2026-12-29T02:44:57.998153+00:00",
     "publishedAt": "2026-12-28T22:16:42+00:00"
+  },
+  {
+    "title_org": "Semiconductor Engineering’s Top Tech Videos",
+    "title_vietnamese": "Các video công nghệ tiêu biểu của Semiconductor Engineering",
+    "summary_org": "Industry experts discuss the technological transition toward chiplets and innovative approaches to memory and data movement. The discussions also highlight the expanding role of artificial intelligence across semiconductor design, manufacturing, and testing processes.",
+    "summary_vietnamese": "Các chuyên gia trong ngành thảo luận về quá trình chuyển đổi công nghệ sang chiplet và các cách tiếp cận sáng tạo đối với bộ nhớ cũng như việc truyền tải dữ liệu. Các nội dung trao đổi cũng nhấn mạnh vai trò ngày càng mở rộng của trí tuệ nhân tạo trong các quy trình thiết kế, sản xuất và kiểm thử chất bán dẫn.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_617037143-scaled.jpeg?fit=2560%2C1707&ssl=1",
+    "author": "Linda Christensen",
+    "createdAt": "2026-12-29T11:57:22.918487+00:00",
+    "publishedAt": "2026-12-29T08:01:00+00:00"
   }
 ]
