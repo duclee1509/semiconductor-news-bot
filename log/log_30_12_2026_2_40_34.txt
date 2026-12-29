@@ -1,0 +1,29 @@
+Article: https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/
+Title: Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)
+Summary: <p>A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abst...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_175523179-01-29-25-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:32:18 +0000
+
+Article: https://semiwiki.com/ceo-interviews/377477-377477/
+Title: Executive Interview with Christophe Lacroix of Motul
+Summary: <p>Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the ene...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Motuls-liquid-cooling-for-AI-data-centers.jpg
+Author: Daniel Nenni
+Published date: Tue, 29 Dec 2026 18:00:43 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/377781-high-na-euv-patterning-and-electrical-validation-of-18-nm-pitch-ruthenium-interconnects/
+Title: High-NA EUV Patterning and Electrical Validation of 18 nm-Pitch Ruthenium Interconnects
+Summary: <p><strong>At IEDM 2026</strong>, researchers led by imec demonstrated a significant advancement in back-end-of-line (BEOL) interconnect scaling through the integration of high-numerical-aperture e...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/High-NA-EUV-ruthenium-interconnects.jpg
+Author: Admin
+Published date: Tue, 29 Dec 2026 16:00:20 +0000
+
+Article: https://semiwiki.com/efpga/menta/377570-ceo-interview-with-vincent-markus-of-menta/
+Title: CEO Interview with Vincent Markus of Menta
+Summary: <p style="font-weight: 400;">Vincent Markus is President of Menta, a pioneer in embedded FPGA technology and a leading advocate for the evolution of programmable semiconductor architectures.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Embedded-FPGA-meets-fixed-function-silicon.jpg
+Author: Daniel Nenni
+Published date: Tue, 29 Dec 2026 14:00:43 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
