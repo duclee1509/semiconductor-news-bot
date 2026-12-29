@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "Intel’s Open Software Blueprint: Why Production AI Needs More Than GPUs",
-    "title_vietnamese": "Bản thiết kế phần mềm mở của Intel: Vì sao AI trong sản xuất cần nhiều hơn thế hệ GPU",
-    "summary_org": "Intel argues that enterprise AI requires an integrated ecosystem where open software acts as the crucial connective tissue linking CPUs, GPUs, data, and business applications. According to company executives, the true value of a model relies heavily on the surrounding system rather than hardware accelerators alone.",
-    "summary_vietnamese": "Intel lập luận rằng AI doanh nghiệp đòi hỏi một hệ sinh thái tích hợp, trong đó phần mềm mở đóng vai trò là chất kết nối quan trọng liên kết CPU, GPU, dữ liệu và các ứng dụng kinh doanh. Theo các giám đốc điều hành của công ty, giá trị thực sự của một mô hình phụ thuộc phần lớn vào hệ thống xung quanh chứ không chỉ riêng các bộ gia tốc phần cứng.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-manufacturers/intel/374536-intels-open-software-blueprint-why-production-ai-needs-more-than-gpus/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Open-software-unites-chips-and-AI.jpg",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-13T15:35:27.814313+00:00",
-    "publishedAt": "2026-10-13T13:00:25+00:00"
-  },
-  {
-    "title_org": "Xuất khẩu bán dẫn của Việt Nam tăng gần 32% mỗi năm",
-    "title_vietnamese": "",
-    "summary_org": "Xuất khẩu bán dẫn của Việt Nam ghi nhận mức tăng trưởng bình quân ấn tượng đạt 31,8% mỗi năm trong giai đoạn từ 2006 đến 2025. Số liệu này dựa trên báo cáo nghiên cứu từ tổ chức Frost & Sullivan, phản ánh sự phát triển mạnh mẽ của ngành công nghiệp vi mạch bán dẫn trong nước.",
-    "summary_vietnamese": "",
-    "source": "VnExpress",
-    "url": "https://vnexpress.net/xuat-khau-ban-dan-cua-viet-nam-tang-gan-32-moi-nam-5131644.html",
-    "category": "VietNam",
-    "isPolicy": false,
-    "thumbnail": "https://vcdn1-kinhdoanh.vnecdn.net/2026/10/13/ipv-png-1791869307-8223-1791869961.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Sig-AraiDONeD0Z8nD4q6A",
-    "author": "Viễn Thông",
-    "createdAt": "2026-10-13T15:36:54.759444+00:00",
-    "publishedAt": "2026-10-13T08:58:19+00:00"
-  },
-  {
-    "title_org": "Agentic AI Automates RTL Waveform Analysis And Debugging (Columbia, Google)",
-    "title_vietnamese": "AI chủ động tự động hóa phân tích và gỡ lỗi dạng sóng RTL (Columbia, Google)",
-    "summary_org": "Researchers from Columbia University, Google DeepMind, and Google have published a paper on using agentic AI to automate RTL waveform analysis and debugging in chip verification. The research addresses the challenge that while modern AI relies on complex SoCs, verification workflows remain largely manual. The proposed agentic EDA infrastructure aims to fundamentally rethink chip design verification processes.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Columbia, Google DeepMind và Google đã công bố một bài báo về việc ứng dụng AI chủ động để tự động hóa quá trình phân tích dạng sóng RTL và gỡ lỗi trong xác thực chip. Nghiên cứu này giải quyết thực trạng rằng trong khi các hệ thống AI hiện đại phụ thuộc vào các SoC phức tạp, quy trình xác thực vẫn mang tính thủ công cao. Hạ tầng EDA chủ động được đề xuất nhằm định hình lại triệt để các quy trình xác thực thiết kế chip.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/agentic-ai-automates-rtl-waveform-analysis-and-debugging-columbia-google/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/wafer-06-26-AdobeStock_414995950-scaled.jpeg",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-13T20:57:19.625237+00:00",
-    "publishedAt": "2026-10-13T20:20:40+00:00"
-  },
-  {
     "title_org": "U.S. Chip Firms Bet Big on R&D",
     "title_vietnamese": "Các hãng sản xuất chip Mỹ đầu tư mạnh tay vào hoạt động R&D",
     "summary_org": "U.S. semiconductor firms and international giants are pouring billions into private R&D facilities, driven heavily by soaring demand and revenue growth from the artificial intelligence boom. Companies like Applied Materials are also leveraging AI tools to accelerate material discovery and inviting key industry partners directly into their labs to shorten the time from discovery to commercialization.",
@@ -6998,5 +6956,47 @@
     "author": "Phương Dung",
     "createdAt": "2026-12-28T18:27:52.451410+00:00",
     "publishedAt": "2026-12-28T17:00:00+00:00"
+  },
+  {
+    "title_org": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+    "title_vietnamese": "Bản sao số hỗ trợ bởi AI để giám sát quy trình lắng đọng nguyên tử (Nhóm nghiên cứu Purdue và cộng sự)",
+    "summary_org": "Researchers from Purdue University and S2 Labs have published a paper introducing ALDTwin, a hybrid physics-based and data-driven digital twin for Atomic Layer Deposition (ALD) processes. The system features an LLM agent-coordinated workflow designed to handle weakly labeled data in semiconductor manufacturing and innovation.",
+    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Purdue và S2 Labs đã công bố một bài báo giới thiệu ALDTwin, một bản sao số (digital twin) lai kết hợp giữa vật lý và dữ liệu cho quy trình Lắng đọng lớp nguyên tử (ALD). Hệ thống này tích hợp quy trình làm việc được điều phối bởi tác nhân LLM, được thiết kế để xử lý dữ liệu được gán nhãn yếu trong sản xuất và đổi mới chất bán dẫn.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2025/08/AdobeStock_790988626-wafer-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-29T02:44:43.968253+00:00",
+    "publishedAt": "2026-12-28T22:41:38+00:00"
+  },
+  {
+    "title_org": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+    "title_vietnamese": "Định lượng sự hòa trộn hạt đồng cho liên kết lai bằng phương pháp đo lường dựa trên hình ảnh (Lam Research)",
+    "summary_org": "Researchers at Lam Research published a new technical paper addressing the quantification of Cu-Cu grain intermixing for hybrid bonding applications. The study highlights that while hybrid bonding at reduced thermal budgets relies on reliable grain intermixing, interfacial evolution has traditionally been assessed only qualitatively. This new image-based metrology approach enables objective comparison across different copper microstructures and process conditions.",
+    "summary_vietnamese": "Các nhà nghiên cứu tại Lam Research vừa công bố một tài liệu kỹ thuật mới về việc định lượng sự hòa trộn hạt đồng (Cu-Cu) cho các ứng dụng liên kết lai (hybrid bonding). Nghiên cứu chỉ ra rằng mặc dù liên kết lai ở nhiệt độ thấp phụ thuộc rất nhiều vào quá trình hòa trộn hạt đồng đáng tin cậy, nhưng sự tiến hóa của bề mặt tiếp xúc trước đây chủ yếu chỉ được đánh giá định tính. Phương pháp đo lường dựa trên hình ảnh mới này cho phép so sánh khách quan giữa các cấu trúc vi mô của đồng và các điều kiện quy trình khác nhau.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_617037593-02-27-2026-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-29T02:44:53.198454+00:00",
+    "publishedAt": "2026-12-28T22:22:59+00:00"
+  },
+  {
+    "title_org": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+    "title_vietnamese": "Phát hiện rò rỉ kênh kề bộ nhớ đệm thông qua mô hình hóa vi kiến trúc (UCLA)",
+    "summary_org": "Researchers at UCLA have published a new technical paper introducing CMACS, a framework designed for concrete microarchitecture-aware cache side-channel analysis. This framework addresses the ongoing security risks posed by cache-based side channels in modern computer systems by closely examining software-hardware interactions within the cache hierarchy.",
+    "summary_vietnamese": "Các nhà nghiên cứu tại UCLA đã công bố một bài báo kỹ thuật mới giới thiệu CMACS, một framework được thiết kế để phân tích kênh kề bộ nhớ đệm có nhận thức về vi kiến trúc cụ thể. Giải pháp này giải quyết các rủi ro bảo mật tiềm ẩn từ các kênh kề dựa trên bộ nhớ đệm trong hệ thống máy tính hiện đại bằng cách kiểm tra chặt chẽ sự tương tác giữa phần mềm và phần cứng trong hệ thống phân cấp bộ nhớ đệm.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_166578942-lock-03-09-22-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-29T02:44:57.998153+00:00",
+    "publishedAt": "2026-12-28T22:16:42+00:00"
   }
 ]

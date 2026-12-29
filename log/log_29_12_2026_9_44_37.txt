@@ -1,0 +1,36 @@
+Article: https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/
+Title: AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)
+Summary: <p>A new technical paper titled “ALDTwin &#8211; A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2025/08/AdobeStock_790988626-wafer-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:41:38 +0000
+
+Article: https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/
+Title: Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)
+Summary: <p>A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abst...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_175523179-01-29-25-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:32:18 +0000
+
+Article: https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/
+Title: Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)
+Summary: <p>A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced the...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_617037593-02-27-2026-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:22:59 +0000
+
+Article: https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/
+Title: Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)
+Summary: <p>A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA). Abstrac...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_166578942-lock-03-09-22-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:16:42 +0000
+
+Article: https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/
+Title: Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)
+Summary: <p>A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decod...
+Thumbnail: https://semiengineering.com/wp-content/uploads/2026/02/AdobeStock_1887001471-02-27-2026-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:08:54 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
