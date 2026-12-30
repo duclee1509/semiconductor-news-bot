@@ -1,47 +1,5 @@
 [
   {
-    "title_org": "How To Define CPU And Software Stack Performance For Agentic AI",
-    "title_vietnamese": "Cách xác định hiệu năng CPU và phần mềm cho AI tác nhân (Agentic AI)",
-    "summary_org": "The article discusses how to measure the performance demands of agentic AI, assessing CPU bottlenecks, software stack efficiency, and system-level tradeoffs. It provides insights into understanding the hardware and software requirements necessary for running advanced autonomous AI agents.",
-    "summary_vietnamese": "Bài viết thảo luận về cách đo lường các yêu cầu hiệu năng của AI tác nhân, đánh giá các điểm nghẽn của CPU, hiệu suất của software stack và các đánh đổi ở cấp độ hệ thống. Bài viết cung cấp cái nhìn sâu sắc về việc hiểu rõ các yêu cầu phần cứng và phần mềm cần thiết để vận hành các tác nhân AI tự trị nâng cao.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/how-to-define-cpu-and-software-stack-performance-for-agentic-ai/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Screenshot-2026-10-13-at-10.29.28-AM.png?fit=1738%2C1146&ssl=1",
-    "author": "Arm",
-    "createdAt": "2026-10-14T09:14:13.411040+00:00",
-    "publishedAt": "2026-10-14T07:04:19+00:00"
-  },
-  {
-    "title_org": "Generative AI On A General-Purpose Neural Processor (GPNPU)",
-    "title_vietnamese": "AI Tạo Sinh Trên Bộ Xử Lý Nơ-ron Đa Mục Đích (GPNPU)",
-    "summary_org": "The article introduces a single processor architecture that unifies scalar, vector, and matrix execution into one Instruction Set Architecture (ISA) and a single C++ programming model. This General-Purpose Neural Processor (GPNPU) is designed to handle Generative AI workloads efficiently.",
-    "summary_vietnamese": "Bài viết giới thiệu một kiến trúc bộ xử lý đơn nhất tích hợp khả năng thực thi dạng vô hướng (scalar), véc-tơ (vector) và ma trận vào một Kiến trúc Tập lệnh (ISA) duy nhất cùng một mô hình lập trình C++. Bộ Xử Lý Nơ-ron Đa Mục Đích (GPNPU) này được thiết kế để xử lý hiệu quả các khối lượng công việc AI tạo sinh.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/generative-ai-on-a-general-purpose-neural-processor-gpnpu/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Screenshot-2026-10-13-at-12.21.05-PM.png?fit=1468%2C660&ssl=1",
-    "author": "Quadric.io",
-    "createdAt": "2026-10-14T09:14:18.621149+00:00",
-    "publishedAt": "2026-10-14T07:03:02+00:00"
-  },
-  {
-    "title_org": "Simplify Electronic-Photonic Design Workflows: eBook",
-    "title_vietnamese": "Đơn giản hóa quy trình thiết kế điện tử-quang tử: Sách điện tử",
-    "summary_org": "This article introduces an eBook focusing on the natural evolution of EDA, which extends proven design methodologies to encompass photonic devices, circuits, and systems. It highlights how integrating photonics into electronic design workflows is becoming essential for advanced semiconductor technologies.",
-    "summary_vietnamese": "Bài viết giới thiệu một cuốn sách điện tử tập trung vào sự tiến hóa tự nhiên của EDA, mở rộng các phương pháp thiết kế đã được chứng minh để bao gồm các thiết bị, mạch và hệ thống quang tử. Tài liệu này nhấn mạnh việc tích hợp công nghệ quang tử vào quy trình thiết kế điện tử đang trở nên thiết yếu đối với các công nghệ bán dẫn tiên tiến.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/simplify-electronic-photonic-design-workflows/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/01/AdobeStock_322890385-01-01-26-scaled.jpeg?fit=2560%2C1350&ssl=1",
-    "author": "Synopsys",
-    "createdAt": "2026-10-14T09:14:22.480847+00:00",
-    "publishedAt": "2026-10-14T07:02:41+00:00"
-  },
-  {
     "title_org": "Accelerating Advanced IC Package Design: A Methodology for Early and Iterative Optimization of Chiplet Integration",
     "title_vietnamese": "Tăng tốc thiết kế vi mạch tiên tiến: Phương pháp tối ưu hóa sớm và lặp lại đối với việc tích hợp Chiplet",
     "summary_org": "This article discusses methodologies for optimizing chiplet integration, power integrity, and overall performance through early-stage IC package design and analysis. It highlights the importance of iterative optimization to accelerate the development of advanced semiconductor packaging. The content serves as an overview from Semiconductor Engineering regarding modern IC design flows.",
@@ -6998,5 +6956,47 @@
     "author": "Daniel Nenni",
     "createdAt": "2026-12-29T19:41:01.672587+00:00",
     "publishedAt": "2026-12-29T14:00:43+00:00"
+  },
+  {
+    "title_org": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+    "title_vietnamese": "Nâng cao hiệu suất phục vụ LLM trên GPU dựa trên kiến trúc Chiplet (UW-Madison, UC Davis)",
+    "summary_org": "Researchers from the University of Wisconsin–Madison and UC Davis have published a paper characterizing and optimizing LLM serving on chiplet GPUs. The study identifies four key architectural root causes affecting concurrent computation and communication, including cross-die synchronization and shared I/O contention.",
+    "summary_vietnamese": "Các nhà nghiên cứu từ Đại học Wisconsin–Madison và UC Davis đã công bố một bài báo về việc đặc tả và tối ưu hóa quá trình phục vụ LLM trên GPU kiến trúc chiplet. Nghiên cứu này xác định bốn nguyên nhân gốc rễ về mặt kiến trúc ảnh hưởng đến quá trình tính toán và truyền thông đồng thời, bao gồm đồng bộ hóa giữa các die và tranh chấp I/O chia sẻ.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_175523179-01-29-25-scaled.jpeg",
+    "author": "Technical Paper Link",
+    "createdAt": "2026-12-30T01:08:06.943884+00:00",
+    "publishedAt": "2026-12-28T22:32:18+00:00"
+  },
+  {
+    "title_org": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+    "title_vietnamese": "AI tăng tốc quá trình điều tra trong Fab, nhưng các kỹ sư vẫn đóng vai trò quyết định nguyên nhân gốc rễ",
+    "summary_org": "Root-cause analysis (RCA) in semiconductor fabs is increasingly constrained by complex, fragmented data and a shortage of experienced engineers. While AI and analytics tools can accelerate investigations by connecting data and recognizing spatial defect patterns, human engineers remain essential for interpreting results and making final decisions.",
+    "summary_vietnamese": "Quá trình phân tích nguyên nhân gốc rễ (RCA) trong các nhà máy sản xuất wafer (fab) ngày càng bị hạn chế bởi dữ liệu phức tạp, phân mảnh và tình trạng thiếu hụt kỹ sư giàu kinh nghiệm. Mặc dù các công cụ phân tích và AI có thể tăng tốc điều tra bằng cách kết nối dữ liệu và nhận diện các mẫu lỗi không gian, các kỹ sư con người vẫn đóng vai trò cốt lõi trong việc diễn giải kết quả và đưa ra quyết định cuối cùng.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=1200&height=600&coordinates=0%2C80%2C0%2C81",
+    "author": "Spotfire",
+    "createdAt": "2026-12-30T01:08:10.536398+00:00",
+    "publishedAt": "2026-12-29T23:09:36+00:00"
+  },
+  {
+    "title_org": "Executive Interview with Christophe Lacroix of Motul",
+    "title_vietnamese": "Phỏng vấn cấp cao với Christophe Lacroix từ Motul",
+    "summary_org": "Christophe Lacroix, Chief Innovation and Sustainability Officer at Motul, discusses the brand's journey toward the energy transition. He focuses on guiding the historical heritage brand through technical and cultural impacts associated with sustainability.",
+    "summary_vietnamese": "Christophe Lacroix, Giám đốc Đổi mới và Bền vững tại Motul, thảo luận về hành trình chuyển dịch năng lượng của thương hiệu. Ông tập trung định hướng cho thương hiệu có bề dày lịch sử này vượt qua các tác động về mặt kỹ thuật và văn hóa liên quan đến sự phát triển bền vững.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/ceo-interviews/377477-executive-interview-with-christophe-lacroix-of-motul/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Motuls-liquid-cooling-for-AI-data-centers.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-30T01:08:13.358935+00:00",
+    "publishedAt": "2026-12-29T18:00:43+00:00"
   }
 ]

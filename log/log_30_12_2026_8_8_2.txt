@@ -1,0 +1,22 @@
+Article: https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/
+Title: Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)
+Summary: <p>A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abst...
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_175523179-01-29-25-scaled.jpeg
+Author: Technical Paper Link
+Published date: Mon, 28 Dec 2026 22:32:18 +0000
+
+Article: https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
+Title: AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause
+Summary: <img src="https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&amp;width=1245&amp;height=700&amp;coordinates...
+Thumbnail: https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=1200&height=600&coordinates=0%2C80%2C0%2C81
+Author: Spotfire
+Published date: Tue, 29 Dec 2026 23:09:36 +0000
+
+Article: https://semiwiki.com/ceo-interviews/377477-executive-interview-with-christophe-lacroix-of-motul/
+Title: Executive Interview with Christophe Lacroix of Motul
+Summary: <p>Christophe Lacroix is Chief Innovation and Sustainability Officer at Motul. His focus now is to draw the pathway of an established and recognized brand with a historical heritage towards the ene...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Motuls-liquid-cooling-for-AI-data-centers.jpg
+Author: Daniel Nenni
+Published date: Tue, 29 Dec 2026 18:00:43 +0000
+
+Completed! Added a total of 3 new news items to Firebase.
