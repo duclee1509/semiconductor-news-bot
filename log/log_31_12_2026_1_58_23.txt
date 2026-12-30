@@ -1,0 +1,29 @@
+Article: https://spectrum.ieee.org/engineering-milestones-in-2027
+Title: 11 Engineering Milestones to Expect in 2027
+Summary: <img src="https://spectrum.ieee.org/media-library/colorful-tech-and-science-icons-robot-earth-car-fish-circuit-wind-farm.png?id=68942351&amp;width=980" /><br /><br /><p class="shortcode-media short...
+Thumbnail: https://spectrum.ieee.org/media-library/image.png?id=68942355&width=1200&height=600&coordinates=0%2C77%2C0%2C77
+Author: Gwendolyn Rak
+Published date: Wed, 30 Dec 2026 15:00:03 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/377794-could-todays-semiconductor-shortages-become-tomorrows-overcapacity/
+Title: Could Today’s Semiconductor Shortages Become Tomorrow’s Overcapacity?
+Summary: <p>Semiconductor CAPEX is a leading indicator for semiconductor analysts like myself. TSMC CAPEX is the number one indicator for the semiconductor ecosystem given TSMC&#8217;s number one position i...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Global-Semiconductor-Manufacturing-Equipment-Sales-Forecast-2026.jpg
+Author: Daniel Nenni
+Published date: Wed, 30 Dec 2026 18:00:23 +0000
+
+Article: https://semiwiki.com/3dic/377920-can-a-supercomputer-in-a-package-be-secure-by-design/
+Title: Can a Supercomputer in a Package Be Secure by Design?
+Summary: <p>The semiconductor industry is moving beyond transistor scaling toward the integration of complete computational subsystems within advanced packages. Logic, high-bandwidth memory, photonics and a...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Supercomputer_in_pkg_Security_Semi_dec23.jpg
+Author: Moh Kolb
+Published date: Wed, 30 Dec 2026 16:00:47 +0000
+
+Article: https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/
+Title: Retrospective and a Farewell. Innovation in Verification
+Summary: <p>We’re pulling in our retrospective by a month. Paul Cunningham (GM, Verification at Cadence), Raúl Camposano (Silicon Catalyst, entrepreneur, former Synopsys CTO and lecturer at Stanford, EE292A...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Innovation-New.jpeg
+Author: Bernard Murphy
+Published date: Wed, 30 Dec 2026 14:00:39 +0000
+
+Completed! Added a total of 4 new news items to Firebase.
