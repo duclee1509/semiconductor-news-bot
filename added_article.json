@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "A Migration Feasibility Study Can Turn an Uncertain Re-Design into a Measurable Engineering Project",
-    "title_vietnamese": "Nghiên cứu tính khả thi về di dời IP có thể biến việc tái thiết kế đầy rủi ro thành một dự án kỹ thuật có thể đo lường",
-    "summary_org": "Moving semiconductor IP to a new process technology is often treated as a complex redesign problem. However, for analog and mixed-signal designs, a migration feasibility study leverages the valuable engineering knowledge already embedded in the existing physical layout instead of starting from scratch.",
-    "summary_vietnamese": "Việc chuyển đổi IP bán dẫn sang công nghệ quy trình mới thường được coi là một bài toán thiết kế lại phức tạp. Mặc dù vậy, đối với các thiết kế tương tự và hỗn hợp, một nghiên cứu tính khả thi về di dời giúp tận dụng tối đa kiến thức kỹ thuật có sẵn trong bố trí vật lý thay vì phải bắt đầu lại từ đầu.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/semiconductor-services/in2fab/374736-migration-feasibility-study/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/A-Migration-Feasibility-Study-Can-Turn-an-Uncertain-Re-Design-into-a-Measurable-Engineering-Project.png",
-    "author": "Mike Gianfagna",
-    "createdAt": "2026-10-14T16:23:03.184441+00:00",
-    "publishedAt": "2026-10-14T13:00:02+00:00"
-  },
-  {
     "title_org": "Apple, Intel và Meta muốn mở rộng sản xuất công nghệ cao, phát triển công nghiệp bán dẫn",
     "title_vietnamese": "",
     "summary_org": "Phó thủ tướng thường trực Phạm Gia Túc đã tiếp Đại sứ Mỹ cùng các tập đoàn công nghệ lớn như Apple, Intel và Meta. Cuộc họp tập trung thảo luận về định hướng mở rộng sản xuất công nghệ cao và phát triển chuỗi cung ứng ngành bán dẫn tại thị trường Việt Nam.",
@@ -6998,5 +6984,19 @@
     "author": "Bernard Murphy",
     "createdAt": "2026-12-30T18:58:49.975449+00:00",
     "publishedAt": "2026-12-30T14:00:39+00:00"
+  },
+  {
+    "title_org": "Chip Industry Two Weeks In Review",
+    "title_vietnamese": "Điểm tin ngành chip hai tuần qua",
+    "summary_org": "Google challenges Nvidia and Intel eyes China's AI chip market amidst sweeping U.S. export controls. Meanwhile, SK hynix ramps up HBM4E development and silicon photonics gains significant industry momentum.",
+    "summary_vietnamese": "Google thách thức Nvidia và Intel hướng tới thị trường chip AI của Trung Quốc trong bối cảnh các biện pháp kiểm soát xuất khẩu diện rộng của Mỹ gây xáo trộn. Trong khi đó, SK hynix đẩy mạnh phát triển HBM4E và công nghệ quang tử silicon đang tạo được đà tăng trưởng mạnh mẽ trong ngành.",
+    "source": "Semiconductor Engineering",
+    "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://semiengineering.com/wp-content/uploads/AdobeStock_490561109-wafers-05-21-2024.jpeg?fit=1200%2C800&ssl=1",
+    "author": "The SE Staff",
+    "createdAt": "2026-12-31T11:53:03.291166+00:00",
+    "publishedAt": "2026-12-31T08:01:40+00:00"
   }
 ]

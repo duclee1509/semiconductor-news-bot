@@ -1,0 +1,8 @@
+Article: https://semiengineering.com/chip-industry-two-weeks-in-review/
+Title: Chip Industry Two Weeks In Review
+Summary: <p>Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum.</p>
+Thumbnail: https://semiengineering.com/wp-content/uploads/AdobeStock_490561109-wafers-05-21-2024.jpeg?fit=1200%2C800&ssl=1
+Author: The SE Staff
+Published date: Thu, 31 Dec 2026 08:01:40 +0000
+
+Completed! Added a total of 1 new news items to Firebase.
