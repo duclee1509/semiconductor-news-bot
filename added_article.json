@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "Apple, Intel và Meta muốn mở rộng sản xuất công nghệ cao, phát triển công nghiệp bán dẫn",
-    "title_vietnamese": "",
-    "summary_org": "Phó thủ tướng thường trực Phạm Gia Túc đã tiếp Đại sứ Mỹ cùng các tập đoàn công nghệ lớn như Apple, Intel và Meta. Cuộc họp tập trung thảo luận về định hướng mở rộng sản xuất công nghệ cao và phát triển chuỗi cung ứng ngành bán dẫn tại thị trường Việt Nam.",
-    "summary_vietnamese": "",
-    "source": "Báo Tuổi Trẻ",
-    "url": "https://tuoitre.vn/apple-intel-va-meta-muon-mo-rong-san-xuat-cong-nghe-cao-phat-trien-cong-nghiep-ban-dan-100261014161411471.htm",
-    "category": "VietNam",
-    "isPolicy": true,
-    "thumbnail": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/10/14/base64-1791957230248190063650-17919684718901274789995-174-0-1221-2000-crop-179196902011654133741.png",
-    "author": "Ngọc An",
-    "createdAt": "2026-10-14T16:23:21.448199+00:00",
-    "publishedAt": "2026-10-14T16:28:00+00:00"
-  },
-  {
-    "title_org": "Simulations Pinpoint Leakage Pathway In GAAFETs (Sandia, Luxembourg)",
-    "title_vietnamese": "Mô phỏng xác định chính xác đường rò rỉ dòng điện trong GAAFET (Sandia, Luxembourg)",
-    "summary_org": "Researchers from Sandia National Laboratories and the Luxembourg Institute of Science and Technology published a paper on using predictive first-principles simulations to reveal new leakage paths in Gate-All-Around Field-Effect Transistors (GAAFETs). This research addresses critical challenges in advanced semiconductor nodes as GAAFETs succeed FinFETs for continued scaling.",
-    "summary_vietnamese": "Các nhà nghiên cứu từ Phòng thí nghiệm Quốc gia Sandia và Viện Khoa học và Công nghệ Luxembourg đã công bố một bài báo về việc sử dụng mô phỏng nguyên lý đầu tiên mang tính dự đoán để làm rõ các đường rò rỉ mới trong Transistor hiệu ứng trường cổng toàn diện (GAAFET). Nghiên cứu này giải quyết các thách thức quan trọng ở các nút bán dẫn tiên tiến khi GAAFET kế nhiệm FinFET để tiếp tục thu nhỏ kích thước.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/simulations-pinpoint-leakage-pathway-in-gaafets-sandia-luxembourg/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/10/Screenshot-2026-10-14-at-10.44.39-AM.png",
-    "author": "Technical Paper Link",
-    "createdAt": "2026-10-14T22:56:49.016420+00:00",
-    "publishedAt": "2026-10-14T17:44:17+00:00"
-  },
-  {
     "title_org": "CTO Interview with Sirish Munipalli of Moores Lab AI",
     "title_vietnamese": "Phỏng vấn CTO Sirish Munipalli của Moores Lab AI",
     "summary_org": "Sirish Munipalli, Co-Founder and CTO of Moores Lab AI, discusses the development of agentic AI for chip design verification, highlighting the company's SpecAgent(tm) platform. With about 15 years of experience in complex silicon design and verification, including FPGA prototyping at Intel, he shares insights into modern hardware validation.",
@@ -6998,5 +6970,33 @@
     "author": "The SE Staff",
     "createdAt": "2026-12-31T11:53:03.291166+00:00",
     "publishedAt": "2026-12-31T08:01:40+00:00"
+  },
+  {
+    "title_org": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology",
+    "title_vietnamese": "Vượt qua Định luật Moore: Công nghệ LogicFolding ba chiều của Huawei",
+    "summary_org": "Huawei's Kirin 9050 Pro introduces LogicFolding, a 3D semiconductor integration technology designed to overcome traditional planar scaling limits. Developed by HiSilicon, the technology increases integration density through vertical stacking rather than relying solely on transistor miniaturization.",
+    "summary_vietnamese": "Chip Kirin 9050 Pro của Huawei giới thiệu LogicFolding, một công nghệ tích hợp bán dẫn 3D được thiết kế để vượt qua các giới hạn thu nhỏ phẳng truyền thống. Được phát triển bởi HiSilicon, công nghệ này tăng mật độ tích hợp thông qua việc xếp chồng theo chiều dọc thay vì chỉ dựa vào việc thu nhỏ bóng bán dẫn.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/Kirin-9050-Pro-3D-chip-architecture.jpg",
+    "author": "Daniel Nenni",
+    "createdAt": "2026-12-31T19:26:22.360977+00:00",
+    "publishedAt": "2026-12-31T18:00:24+00:00"
+  },
+  {
+    "title_org": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
+    "title_vietnamese": "Không gian thiết kế lớn chỉ có giá trị khi bạn có khả năng khám phá nó",
+    "summary_org": "Synopsys is launching TCAD Sentaurus II, combining physics-based simulation, AI-driven exploration, and intelligent workflows. As semiconductor architectures grow more complex and advanced packaging becomes central, engineers need these advanced tools to effectively explore larger design spaces and optimize device performance.",
+    "summary_vietnamese": "Synopsys đang ra mắt TCAD Sentaurus II, kết hợp mô phỏng dựa trên vật lý, khám phá thúc đẩy bởi AI và các quy trình làm việc thông minh. Khi kiến trúc chất bán dẫn ngày càng phức tạp và packaging tiên tiến trở thành trung tâm, các kỹ sư cần những công cụ này để khai thác hiệu quả không gian thiết kế lớn hơn và tối ưu hóa hiệu suất thiết bị.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/12/sentaurus-ii-social-media-1-1200x675-1.jpg",
+    "author": "Kalar Rajendiran",
+    "createdAt": "2026-12-31T19:26:26.351901+00:00",
+    "publishedAt": "2026-12-31T14:00:30+00:00"
   }
 ]

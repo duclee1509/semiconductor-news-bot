@@ -1,0 +1,15 @@
+Article: https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/
+Title: Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology
+Summary: <p>Huawei’s Kirin 9050 Pro, powering the Mate 90 Pro Max, introduces LogicFolding, a three-dimensional semiconductor integration technology designed to overcome conventional planar scaling limitati...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/Kirin-9050-Pro-3D-chip-architecture.jpg
+Author: Daniel Nenni
+Published date: Thu, 31 Dec 2026 18:00:24 +0000
+
+Article: https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/
+Title: A Bigger Design Space Is Only as Valuable as Your Ability to Explore It
+Summary: <p>How Synopsys is bringing physics-based simulation, AI-driven exploration, and intelligent workflows together in TCAD Sentaurus II.</p>
+Thumbnail: https://semiwiki.com/wp-content/uploads/2026/12/sentaurus-ii-social-media-1-1200x675-1.jpg
+Author: Kalar Rajendiran
+Published date: Thu, 31 Dec 2026 14:00:30 +0000
+
+Completed! Added a total of 2 new news items to Firebase.
