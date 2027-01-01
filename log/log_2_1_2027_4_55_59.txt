@@ -1,0 +1,15 @@
+Article: https://spectrum.ieee.org/rd-spending
+Title: The Trillion-Dollar Dead Heat in R&D Spending
+Summary: <img src="https://spectrum.ieee.org/media-library/colorful-upward-arrows-behind-bold-r-d-letters-on-a-black-chart-background.png?id=68976372&amp;width=1245&amp;height=700&amp;coordinates=88%2C0%2C8...
+Thumbnail: https://spectrum.ieee.org/media-library/image.png?id=68976372&width=1200&height=600&coordinates=0%2C33%2C0%2C34
+Author: Amanda Anderson-You
+Published date: Fri, 01 Jan 2027 14:00:02 +0000
+
+Article: https://semiwiki.com/semiconductor-manufacturers/tsmc/378103-beyond-moores-law-mapping-the-next-five-years-of-chips-and-tsmcs-strategic-dominance/
+Title: Beyond Moore’s Law: Mapping the Next Five Years of Chips and TSMC’s Strategic Dominance
+Summary: <p>The semiconductor industry is undergoing a fundamental architectural transition as conventional transistor scaling encounters increasingly complex physical and economic constraints. Rather than ...
+Thumbnail: https://semiwiki.com/wp-content/uploads/2027/01/Beyond-Moores-Law_-TSMCs-Technology-Roadmap-1200x675.png
+Author: Daniel Nenni
+Published date: Fri, 01 Jan 2027 14:00:28 +0000
+
+Completed! Added a total of 2 new news items to Firebase.

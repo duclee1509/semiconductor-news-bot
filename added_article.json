@@ -1,33 +1,5 @@
 [
   {
-    "title_org": "CTO Interview with Sirish Munipalli of Moores Lab AI",
-    "title_vietnamese": "Phỏng vấn CTO Sirish Munipalli của Moores Lab AI",
-    "summary_org": "Sirish Munipalli, Co-Founder and CTO of Moores Lab AI, discusses the development of agentic AI for chip design verification, highlighting the company's SpecAgent(tm) platform. With about 15 years of experience in complex silicon design and verification, including FPGA prototyping at Intel, he shares insights into modern hardware validation.",
-    "summary_vietnamese": "Sirish Munipalli, Đồng sáng lập kiêm Giám đốc Công nghệ (CTO) của Moores Lab AI, thảo luận về việc phát triển AI tác tử (agentic AI) cho xác thực thiết kế chip, nổi bật với nền tảng SpecAgent(tm) của công ty. Với khoảng 15 năm kinh nghiệm thiết kế và xác thực chip bán dẫn phức tạp, bao gồm cả việc tạo mẫu FPGA tại Intel, ông chia sẻ những góc nhìn sâu sắc về công nghệ xác thực phần cứng hiện đại.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/eda/moores-lab-ai/374851-cto-interview-with-sirish-munipalli-of-moores-lab-ai/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/Sirish-Headshot_small-800x1200.png",
-    "author": "Daniel Nenni",
-    "createdAt": "2026-10-14T22:56:58.020370+00:00",
-    "publishedAt": "2026-10-14T19:00:50+00:00"
-  },
-  {
-    "title_org": "What DARPA Taught Me About Building Trust into Silicon",
-    "title_vietnamese": "Bài học từ DARPA về cách xây dựng lòng tin vào linh kiện bán dẫn",
-    "summary_org": "This article reflects on the author's PhD research funded by DARPA's Automatic Implementation of Secure Silicon (AISS) program. It highlights the unique approach to chip design reviews that emphasize building trust and security directly into silicon. The piece explores the foundational lessons learned about securing hardware from the ground up.",
-    "summary_vietnamese": "Bài viết này phản ánh về nghiên cứu bậc tiến sĩ của tác giả do chương trình Automatic Implementation of Secure Silicon (AISS) của DARPA tài trợ. Nội dung nhấn mạnh cách tiếp cận độc đáo trong việc đánh giá thiết kế chip, trong đó đặt trọng tâm vào việc xây dựng lòng tin và tính bảo mật ngay từ trong silicon. Bài viết khám phá những bài học nền tảng rút ra về việc bảo mật phần cứng từ gốc.",
-    "source": "SemiWiki",
-    "url": "https://semiwiki.com/eda/374529-what-darpa-taught-me-about-building-trust-into-silicon/",
-    "category": "International",
-    "isPolicy": true,
-    "thumbnail": "https://semiwiki.com/wp-content/uploads/2026/10/semiwiki-fig1-pass-tradeoff-scaled.jpg",
-    "author": "Admin",
-    "createdAt": "2026-10-14T22:57:02.447884+00:00",
-    "publishedAt": "2026-10-14T17:00:34+00:00"
-  },
-  {
     "title_org": "Beyond The Specification: What Really Determines PCIe Retimer Reach?",
     "title_vietnamese": "Vượt ngoài thông số kỹ thuật: Yếu tố nào thực sự quyết định tầm với của PCIe Retimer?",
     "summary_org": "The article explores the multiple interacting factors that determine the reach of PCIe retimers in high-speed transmission. It highlights that channel quality, silicon design, controller intelligence, and the transmission medium all play critical roles beyond standard specifications.",
@@ -6998,5 +6970,33 @@
     "author": "Kalar Rajendiran",
     "createdAt": "2026-12-31T19:26:26.351901+00:00",
     "publishedAt": "2026-12-31T14:00:30+00:00"
+  },
+  {
+    "title_org": "The Trillion-Dollar Dead Heat in R&D Spending",
+    "title_vietnamese": "Cuộc đua song mã nghìn tỷ đô la trong chi tiêu R&D",
+    "summary_org": "The U.S. and China spent nearly identical amounts on research and development in 2024, both crossing the US$1 trillion mark when measured in actual dollars. R&D investments heavily influence national productivity and GDP, though the economic returns vary depending on the type of research and government focus, such as defense versus commercial sectors.",
+    "summary_vietnamese": "Mỹ và Trung Quốc đã chi những còn số gần như tương đương cho nghiên cứu và phát triển (R&D) vào năm 2024, đều vượt mốc 1 nghìn tỷ USD tính theo giá trị thực tế. Các khoản đầu tư R&D ảnh hưởng mạnh mẽ đến năng suất quốc gia và GDP, mặc dù lợi ích kinh tế mang lại tùy thuộc vào loại hình nghiên cứu và định hướng của chính phủ, chẳng hạn như lĩnh vực quốc phòng hay thương mại.",
+    "source": "IEEE Spectrum - Semiconductors",
+    "url": "https://spectrum.ieee.org/rd-spending",
+    "category": "International",
+    "isPolicy": true,
+    "thumbnail": "https://spectrum.ieee.org/media-library/image.png?id=68976372&width=1200&height=600&coordinates=0%2C33%2C0%2C34",
+    "author": "Amanda Anderson-You",
+    "createdAt": "2027-01-01T21:56:03.500444+00:00",
+    "publishedAt": "2027-01-01T14:00:02+00:00"
+  },
+  {
+    "title_org": "Beyond Moore’s Law: Mapping the Next Five Years of Chips and TSMC’s Strategic Dominance",
+    "title_vietnamese": "Vượt ngoài định luật Moore: Định hình 5 năm tiếp theo của ngành chip và vị thế thống trị chiến lược của TSMC",
+    "summary_org": "The semiconductor industry is transitioning as traditional transistor scaling faces physical and economic limits. This slowdown of Moore's Law is actually accelerating investments in heterogeneous integration and advanced packaging. TSMC continues to maintain its strategic dominance in navigating this post-Moore era.",
+    "summary_vietnamese": "Ngành công nghiệp bán dẫn đang chuyển mình khi việc thu nhỏ bóng bán dẫn truyền thống đối mặt với các giới hạn về vật lý và kinh tế. Sự chậm lại của định luật Moore thực chất đang thúc đẩy các khoản đầu tư vào tích hợp dị thể (heterogeneous integration) và advanced packaging. TSMC tiếp tục duy trì vị thế thống trị chiến lược trong việc định hướng kỷ nguyên hậu Moore này.",
+    "source": "SemiWiki",
+    "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/378103-beyond-moores-law-mapping-the-next-five-years-of-chips-and-tsmcs-strategic-dominance/",
+    "category": "International",
+    "isPolicy": false,
+    "thumbnail": "https://semiwiki.com/wp-content/uploads/2027/01/Beyond-Moores-Law_-TSMCs-Technology-Roadmap-1200x675.png",
+    "author": "Daniel Nenni",
+    "createdAt": "2027-01-01T21:56:10.267802+00:00",
+    "publishedAt": "2027-01-01T14:00:28+00:00"
   }
 ]
