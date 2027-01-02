@@ -1,0 +1,8 @@
+Article: https://vnexpress.net/ky-thuat-quang-khac-4-nm-khong-can-euv-5162820.html
+Title: Kỹ thuật quang khắc 4 nm không cần EUV
+Summary: Kỹ thuật DEPL, do các nhà nghiên cứu Trung Quốc phát triển, sử dụng chùm electron để tạo cấu trúc siêu nhỏ cỡ 4 nm trong môi trường không khí, mở ra hướng tiếp cận mới trong chế tạo chip.
+Thumbnail: https://i2-vnexpress.vnecdn.net/2027/01/02/DSC03209-JPG-4619-1798869653.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3SoWwEQqVgYQb-W9bUQFWg
+Author: VnExpress
+Published date: Sat, 02 Jan 2027 12:00:00 +0000
+
+Completed! Added a total of 1 new news items to Firebase.

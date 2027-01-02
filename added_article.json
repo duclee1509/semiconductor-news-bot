@@ -1,19 +1,5 @@
 [
   {
-    "title_org": "Beyond The Specification: What Really Determines PCIe Retimer Reach?",
-    "title_vietnamese": "Vượt ngoài thông số kỹ thuật: Yếu tố nào thực sự quyết định tầm với của PCIe Retimer?",
-    "summary_org": "The article explores the multiple interacting factors that determine the reach of PCIe retimers in high-speed transmission. It highlights that channel quality, silicon design, controller intelligence, and the transmission medium all play critical roles beyond standard specifications.",
-    "summary_vietnamese": "Bài viết khám phá các yếu tố tương tác đa chiều quyết định tầm với của PCIe retimer trong truyền dẫn tốc độ cao. Nội dung nhấn mạnh rằng chất lượng kênh truyền, thiết kế silicon, độ thông minh của controller và môi trường truyền dẫn đều đóng vai trò cốt lõi vượt ra ngoài các thông số kỹ thuật tiêu chuẩn.",
-    "source": "Semiconductor Engineering",
-    "url": "https://semiengineering.com/beyond-the-specification-what-really-determines-pcie-retimer-reach/",
-    "category": "International",
-    "isPolicy": false,
-    "thumbnail": "https://semiengineering.com/wp-content/uploads/2026/06/06-26-AdobeStock_143980229-scaled.jpeg",
-    "author": "Paul Karazuba",
-    "createdAt": "2026-10-15T08:46:52.015118+00:00",
-    "publishedAt": "2026-10-15T07:07:45+00:00"
-  },
-  {
     "title_org": "Strengthening Advanced-Node Interconnects Through Automated Via Insertion",
     "title_vietnamese": "Tăng cường kết nối nút tiên tiến thông qua chèn lỗ via tự động",
     "summary_org": "This article discusses how automated short-resilient via insertion techniques can significantly enhance the reliability and performance of advanced-node semiconductor interconnects. By optimizing via placement, designers can mitigate manufacturing defects and improve overall chip durability.",
@@ -6998,5 +6984,19 @@
     "author": "Daniel Nenni",
     "createdAt": "2027-01-01T21:56:10.267802+00:00",
     "publishedAt": "2027-01-01T14:00:28+00:00"
+  },
+  {
+    "title_org": "Kỹ thuật quang khắc 4 nm không cần EUV",
+    "title_vietnamese": "",
+    "summary_org": "Các nhà nghiên cứu Trung Quốc đã phát triển kỹ thuật quang khắc DEPL sử dụng chùm electron để tạo cấu trúc siêu nhỏ cỡ 4 nm trong môi trường không khí. Công nghệ này không cần sử dụng máy EUV đắt đỏ, mở ra hướng tiếp cận mới và tiềm năng trong ngành chế tạo chip bán dẫn.",
+    "summary_vietnamese": "",
+    "source": "VnExpress",
+    "url": "https://vnexpress.net/ky-thuat-quang-khac-4-nm-khong-can-euv-5162820.html",
+    "category": "VietNam",
+    "isPolicy": false,
+    "thumbnail": "https://i2-vnexpress.vnecdn.net/2027/01/02/DSC03209-JPG-4619-1798869653.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3SoWwEQqVgYQb-W9bUQFWg",
+    "author": "VnExpress",
+    "createdAt": "2027-01-02T15:00:30.520486+00:00",
+    "publishedAt": "2027-01-02T12:00:00+00:00"
   }
 ]
